@@ -43,7 +43,13 @@
       background: rgba(255, 255, 255, 0.94);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
-      padding: 10px 14px;
+      padding: 8px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .header-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -51,6 +57,12 @@
     }
 
     .date-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .action-controls {
       display: flex;
       align-items: center;
       gap: 6px;
@@ -81,11 +93,23 @@
       color: var(--text);
     }
 
+    .pill-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
     .toggle-btn {
       border: none;
       background: var(--accent);
       color: #fff;
-      padding: 7px 12px;
+      padding: 6px 12px;
       border-radius: 999px;
       font-size: 13px;
       font-weight: 600;
@@ -95,6 +119,50 @@
     .toggle-btn.is-hidden {
       background: #e2e8f0;
       color: #334155;
+    }
+
+    /* 搜尋面板 */
+    .search-panel {
+      display: none;
+      padding-top: 4px;
+      border-top: 1px solid var(--border);
+    }
+    .search-panel.open { display: block; }
+
+    .search-input {
+      width: 100%;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+
+    .search-results {
+      max-height: 240px;
+      overflow-y: auto;
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .search-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 10px;
+      background: #f8fafc;
+      border: 1px solid #eef2f6;
+      border-radius: 8px;
+      font-size: 13.5px;
+      cursor: pointer;
+    }
+    .search-item:active { background: #e2e8f0; }
+    .search-meta {
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
     }
 
     main {
@@ -266,12 +334,23 @@
 </head>
 <body>
   <header>
-    <div class="date-controls">
-      <button class="icon-btn" id="prevDayBtn" aria-label="前一天">‹</button>
-      <select id="dateSelect"></select>
-      <button class="icon-btn" id="nextDayBtn" aria-label="後一天">›</button>
+    <div class="header-row">
+      <div class="date-controls">
+        <button class="icon-btn" id="prevDayBtn" aria-label="前一天">‹</button>
+        <select id="dateSelect"></select>
+        <button class="icon-btn" id="nextDayBtn" aria-label="後一天">›</button>
+      </div>
+      <div class="action-controls">
+        <button class="icon-btn" id="searchToggleBtn" aria-label="搜尋歷史單字" title="搜尋過去單字">🔍</button>
+        <button class="pill-btn" id="exportAnkiBtn" title="匯出當天 Anki CSV">匯出 Anki</button>
+        <button class="toggle-btn" id="toggleZhBtn">隱藏中文</button>
+      </div>
     </div>
-    <button class="toggle-btn" id="toggleZhBtn">隱藏中文</button>
+
+    <div class="search-panel" id="searchPanel">
+      <input type="text" class="search-input" id="searchInput" placeholder="搜尋過去學過的原型字或組塊（例如：Vorschlag、stellen）..." />
+      <div class="search-results" id="searchResults"></div>
+    </div>
   </header>
 
   <main id="app">
@@ -281,11 +360,18 @@
   <script>
     let availableDates = [];
     let currentIndex = 0;
+    let currentDayData = null;
+    let vocabHistory = null;
 
     const dateSelect = document.getElementById("dateSelect");
     const prevDayBtn = document.getElementById("prevDayBtn");
     const nextDayBtn = document.getElementById("nextDayBtn");
     const toggleZhBtn = document.getElementById("toggleZhBtn");
+    const searchToggleBtn = document.getElementById("searchToggleBtn");
+    const searchPanel = document.getElementById("searchPanel");
+    const searchInput = document.getElementById("searchInput");
+    const searchResults = document.getElementById("searchResults");
+    const exportAnkiBtn = document.getElementById("exportAnkiBtn");
     const app = document.getElementById("app");
 
     // 註冊 Service Worker (PWA)
@@ -293,7 +379,7 @@
       navigator.serviceWorker.register("sw.js").catch(() => {});
     }
 
-    // 隱藏中文開關（記住偏好）
+    // 隱藏中文開關
     const savedHideZh = localStorage.getItem("hideZh") === "true";
     if (savedHideZh) setHideZh(true);
 
@@ -309,7 +395,7 @@
       setHideZh(!document.body.classList.contains("hide-zh"));
     });
 
-    // 隱藏模式下，點擊單一中文句子可暫時顯示
+    // 隱藏模式下，點擊單一中文可暫時偷看
     app.addEventListener("click", (e) => {
       if (document.body.classList.contains("hide-zh") && e.target.classList.contains("zh-text")) {
         e.target.classList.toggle("revealed");
@@ -336,10 +422,169 @@
       return isReview ? `<span class="review-badge">複習</span>` : "";
     }
 
+    // --- 搜尋過去單字（讀取 vocab_history.json） ---
+    const PREFIX_LABEL = { N: "名詞", V: "動詞", A: "形容詞", C: "組塊" };
+
+    async function ensureVocabHistory() {
+      if (vocabHistory) return vocabHistory;
+      try {
+        const res = await fetch(`data/vocab_history.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error();
+        vocabHistory = await res.json();
+      } catch {
+        vocabHistory = {};
+      }
+      return vocabHistory;
+    }
+
+    searchToggleBtn.addEventListener("click", async () => {
+      const isOpen = searchPanel.classList.toggle("open");
+      if (isOpen) {
+        await ensureVocabHistory();
+        searchInput.focus();
+        renderSearchResults(searchInput.value.trim());
+      }
+    });
+
+    function renderSearchResults(query) {
+      if (!vocabHistory) return;
+      const q = query.toLowerCase();
+      const entries = Object.entries(vocabHistory).filter(([key]) => {
+        const word = key.slice(2).toLowerCase();
+        return !q || word.includes(q);
+      });
+
+      if (!entries.length) {
+        searchResults.innerHTML = `<div style="color:var(--muted);font-size:13px;padding:6px;">找不到符合的單字</div>`;
+        return;
+      }
+
+      // 依出現次數多寡或首次日期排序（最新在前）
+      entries.sort((a, b) => (b[1].first_seen || "").localeCompare(a[1].first_seen || ""));
+
+      searchResults.innerHTML = entries.slice(0, 30).map(([key, meta]) => {
+        const prefix = key[0];
+        const word = key.slice(2);
+        const typeLabel = PREFIX_LABEL[prefix] || "";
+        return `
+          <div class="search-item" data-date="${escapeHtml(meta.first_seen || "")}">
+            <div>
+              <strong>${escapeHtml(word)}</strong>
+              <span style="font-size:11px;color:var(--muted);margin-left:4px;">${escapeHtml(typeLabel)}</span>
+            </div>
+            <div class="search-meta">${escapeHtml(meta.first_seen)} · ${meta.count || 1}次</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    searchInput.addEventListener("input", () => {
+      renderSearchResults(searchInput.value.trim());
+    });
+
+    searchResults.addEventListener("click", (e) => {
+      const item = e.target.closest(".search-item");
+      if (!item) return;
+      const targetDate = item.dataset.date;
+      const idx = availableDates.indexOf(targetDate);
+      if (idx !== -1) {
+        currentIndex = idx;
+        loadDate(targetDate);
+        searchPanel.classList.remove("open");
+      }
+    });
+
+    // --- 一鍵匯出 Anki CSV（正面：德文，背面：中文＋句子） ---
+    function csvCell(val) {
+      const s = String(val ?? "").replace(/"/g, '""');
+      return `"${s}"`;
+    }
+
+    function articleColor(article) {
+      const a = (article || "").toLowerCase();
+      if (a === "der") return "#2563eb";
+      if (a === "die") return "#dc2626";
+      if (a === "das") return "#16a34a";
+      return "#0f172a";
+    }
+
+    exportAnkiBtn.addEventListener("click", () => {
+      if (!currentDayData || !currentDayData.articles) return;
+      const dateStr = currentDayData.date || "srf";
+      const rows = [];
+
+      currentDayData.articles.forEach(art => {
+        // 名詞
+        (art.nouns || []).forEach(n => {
+          const front = `<span style="color:${articleColor(n.article)};font-weight:bold;">${escapeHtml(n.article)}</span> ${escapeHtml(n.word)}`;
+          const backParts = [
+            `<b>${escapeHtml(n.zh)}</b>`,
+            n.plural ? `Pl. ${escapeHtml(n.plural)}` : "",
+            n.example_de ? `<br>${escapeHtml(n.example_de)}` : "",
+            n.example_zh ? `<span style="color:#555;">${escapeHtml(n.example_zh)}</span>` : ""
+          ].filter(Boolean);
+          rows.push([csvCell(front), csvCell(backParts.join("<br>")), csvCell(`SRF ${dateStr} Nomen`)].join(","));
+        });
+
+        // 動詞
+        (art.verbs || []).forEach(v => {
+          const front = `${escapeHtml(v.infinitive)}`;
+          const backParts = [
+            `<b>${escapeHtml(v.zh)}</b>`,
+            v.forms ? `<span style="color:#555;">${escapeHtml(v.forms)}</span>` : "",
+            v.example_de ? `<br>${escapeHtml(v.example_de)}` : "",
+            v.example_zh ? `<span style="color:#555;">${escapeHtml(v.example_zh)}</span>` : ""
+          ].filter(Boolean);
+          rows.push([csvCell(front), csvCell(backParts.join("<br>")), csvCell(`SRF ${dateStr} Verb`)].join(","));
+        });
+
+        // 形容詞
+        (art.adjectives || []).forEach(a => {
+          const front = `${escapeHtml(a.word)}`;
+          const backParts = [
+            `<b>${escapeHtml(a.zh)}</b>`,
+            a.forms ? `<span style="color:#555;">${escapeHtml(a.forms)}</span>` : "",
+            a.example_de ? `<br>${escapeHtml(a.example_de)}` : "",
+            a.example_zh ? `<span style="color:#555;">${escapeHtml(a.example_zh)}</span>` : ""
+          ].filter(Boolean);
+          rows.push([csvCell(front), csvCell(backParts.join("<br>")), csvCell(`SRF ${dateStr} Adjektiv`)].join(","));
+        });
+
+        // 高頻組塊
+        (art.chunks || []).forEach(c => {
+          const front = `${escapeHtml(c.de)}`;
+          const backParts = [
+            `<b>${escapeHtml(c.zh)}</b>`,
+            c.example_de ? `<br>${escapeHtml(c.example_de)}` : "",
+            c.example_zh ? `<span style="color:#555;">${escapeHtml(c.example_zh)}</span>` : ""
+          ].filter(Boolean);
+          rows.push([csvCell(front), csvCell(backParts.join("<br>")), csvCell(`SRF ${dateStr} Chunk`)].join(","));
+        });
+      });
+
+      if (!rows.length) {
+        alert("這一天沒有可匯出的單字。");
+        return;
+      }
+
+      // 加上 UTF-8 BOM 確保中文不會亂碼
+      const csvContent = "\uFEFF" + rows.join("\n");
+      const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `srf-anki-${dateStr}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    });
+
+    // --- 畫面渲染 ---
     function renderDay(data) {
+      currentDayData = data;
       let html = "";
 
-      // Podcast 播放器
       if (data.podcasts && data.podcasts.length > 0) {
         data.podcasts.forEach(p => {
           html += `
@@ -352,7 +597,6 @@
         });
       }
 
-      // 新聞卡片
       (data.articles || []).forEach(art => {
         const keyPointsHtml = (art.key_points || []).map(kp => `
           <li>
@@ -458,7 +702,6 @@
     }
 
     function updateNavButtons() {
-      // index 0 是最新日期
       nextDayBtn.disabled = currentIndex <= 0;
       prevDayBtn.disabled = currentIndex >= availableDates.length - 1;
       dateSelect.value = availableDates[currentIndex];
