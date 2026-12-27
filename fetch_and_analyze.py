@@ -160,7 +160,7 @@ def main():
 新聞內容摘要：{news['summary']}
 """
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash-lite",
             contents=prompt,
             config=types.GenerateContentConfig(
                 response_mime_type="application/json",
