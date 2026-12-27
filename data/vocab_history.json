@@ -9,7 +9,7 @@
   },
   "N:Jubiläum": {
     "first_seen": "2026-12-27",
-    "count": 2
+    "count": 3
   },
   "N:Premiere": {
     "first_seen": "2026-12-27",
@@ -69,7 +69,7 @@
   },
   "N:Vorsitz": {
     "first_seen": "2026-12-27",
-    "count": 2
+    "count": 3
   },
   "N:Ende": {
     "first_seen": "2026-12-27",
@@ -97,7 +97,7 @@
   },
   "V:übernehmen": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "A:letzte": {
     "first_seen": "2026-12-27",
@@ -173,19 +173,19 @@
   },
   "N:Wasserknappheit": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "N:Herausforderung": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "N:Wassermangel": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "N:Defizit": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "N:Bedarf": {
     "first_seen": "2026-12-27",
@@ -201,7 +201,7 @@
   },
   "V:umsetzen": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "V:mithelfen": {
     "first_seen": "2026-12-27",
@@ -209,7 +209,7 @@
   },
   "V:reduzieren": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "V:dictieren": {
     "first_seen": "2026-12-27",
@@ -221,7 +221,7 @@
   },
   "A:trocken": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "A:zusätzlich": {
     "first_seen": "2026-12-27",
@@ -229,11 +229,11 @@
   },
   "A:zuversichtlich": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "A:überschüssig": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "C:zum Wassersparen aufrufen": {
     "first_seen": "2026-12-27",
@@ -241,7 +241,7 @@
   },
   "C:Prioritäten setzen": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "C:mit jemandem / etwas auskommen": {
     "first_seen": "2026-12-27",
@@ -249,7 +249,7 @@
   },
   "C:Maßnahmen ergreifen": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "N:Veranstaltung": {
     "first_seen": "2026-12-27",
@@ -257,11 +257,11 @@
   },
   "N:Hoffnung": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "N:Rampenlicht": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "V:zurückkehren": {
     "first_seen": "2026-12-27",
@@ -285,23 +285,23 @@
   },
   "A:legendär": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "A:traditionell": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "A:örtlich": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "C:im Mittelpunkt stehen": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "C:eine Rolle spielen": {
     "first_seen": "2026-12-27",
-    "count": 2
+    "count": 4
   },
   "C:einen Anlauf auf etw. nehmen": {
     "first_seen": "2026-12-27",
@@ -313,27 +313,27 @@
   },
   "N:Konsens": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "N:Budget": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "N:Diplomatie": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "N:Bedingung": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "V:einlenken": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "V:blockieren": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "V:verschlingen": {
     "first_seen": "2026-12-27",
@@ -341,7 +341,7 @@
   },
   "V:aufgleisen": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "V:aussprechen": {
     "first_seen": "2026-12-27",
@@ -349,11 +349,11 @@
   },
   "A:zwingend": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "A:gelähmt": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "A:grundlegend": {
     "first_seen": "2026-12-27",
@@ -365,9 +365,89 @@
   },
   "C:Kritik an etw. üben": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "C:zur Verfügung stehen": {
+    "first_seen": "2026-12-27",
+    "count": 3
+  },
+  "N:Maßnahme": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "V:einschränken": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "V:diktieren": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "V:rechnen mit": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "C:mit etw. auskommen": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "N:Großereignis": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "N:Ausstellung": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "N:Gedenkveranstaltung": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "V:anstehen": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "V:kämpfen": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "V:umfunktionieren": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "V:sich jähren": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "V:plündern": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "V:vereidigen": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "C:einen Anlauf nehmen": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "C:ans Licht kommen": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "N:Kandidatur": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "V:bannen": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "A:verspätet": {
+    "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "C:einen Kompromiss vorschlagen": {
     "first_seen": "2026-12-27",
     "count": 1
   }

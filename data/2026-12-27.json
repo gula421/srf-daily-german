@@ -1,214 +1,116 @@
 {
   "date": "2026-12-27",
-  "podcasts": [],
+  "podcasts": [
+    {
+      "show": "heute morgen",
+      "title": "Israelischer Regierungschef Eisenkot besucht Trump",
+      "duration": "691",
+      "audio_url": "https://download-media.srf.ch/world/audio/HeuteMorgen_radio/2026/12/HeuteMorgen_radio_AUDI20261223_NR_0066_59d646bca3ab42cbbcdec93586696a0d.mp3?d=ap&assetId=46c94d77-1518-3a29-8a86-44b568136cdc"
+    }
+  ],
   "articles": [
     {
       "id": "srf-2026-12-27-01",
       "category": "Schweiz",
       "source_url": "https://www.srf.ch/news/schweiz/wasserknappheit-wengen-muss-vor-lauberhornrennen-wasser-sparen",
-      "title_de": "Wasserknappheit – Wengen muss vor Lauberhornrennen Wasser sparen",
-      "title_zh": "缺水危機——雲根在勞伯角滑雪賽前必須節約用水",
-      "summary_de": "Wegen geringen Schneefalls im Winter und eines trockenen Sommers herrscht in Wengen Wassermangel. Die Gemeinde, Hotels und die Organisatoren der bevorstehenden Lauberhornrennen müssen drastische Sparmaßnahmen ergreifen und Prioritäten setzen.",
-      "summary_zh": "由於冬季降雪量少以及夏季乾旱，雲根（Wengen）目前面臨缺水問題。當地社區、飯店以及即將到來的勞伯角滑雪賽事主辦單位必須採取嚴格的節水措施並設定優先順序。",
+      "title_de": "Wasserknappheit in Wengen – Wassersparen vor den Lauberhornrennen",
+      "title_zh": "溫根面臨缺水危機——勞伯horn滑雪賽前必須節約用水",
+      "summary_de": "Aufgrund von Schneemangel im Winter und einem trockenen Sommer führt Wengen deutlich weniger Wasser. Die Gemeinde, Hotels und die Organisatoren der Lauberhornrennen müssen drastische Sparmaßnahmen treffen und mit den knappen Ressourcen auskommen.",
+      "summary_zh": "由於冬季降雪不足及夏季乾旱，溫根目前面臨嚴重缺水。當地行政區、飯店以及勞伯horn滑雪賽的主辦單位必須採取節約措施，設法在有限的水資源下運作。",
       "key_points": [
         {
-          "de": "Wegen anhaltender Trockenheit führen die Quellen in Wengen deutlich weniger Wasser.",
-          "zh": "由於持續乾旱，雲根的水源水量明顯減少。"
+          "de": "Wengen leidet unter einer akuten Wasserknappheit nach einem trockenen Sommer.",
+          "zh": "溫根在經歷乾旱的夏季後，正遭受嚴重的缺水危機。"
         },
         {
-          "de": "Hotels informieren Gäste über Sparmaßnahmen und haben spezielle Wassersparer eingebaut.",
-          "zh": "飯店向旅客宣導節水措施，並加裝了省水裝置。"
+          "de": "Hotels rufen Gäste zum Wassersparen auf und haben Sparer eingebaut.",
+          "zh": "飯店呼籲旅客節約用水，並已加裝省水裝置。"
         },
         {
-          "de": "Die Lauberhornrennen müssen mit knappen Wasserressourcen für die Pistenbeschneiung auskommen.",
-          "zh": "勞伯角滑雪賽必須在有限的水資源下進行人工造雪。"
+          "de": "Auch die Lauberhornrennen müssen Prioritäten setzen und mit weniger Wasser auskommen.",
+          "zh": "勞伯horn滑雪賽也必須設定優先順序，並在水資源短缺的情況下維持運作。"
         }
       ],
       "nouns": [
         {
           "article": "die",
+          "word": "Maßnahme",
+          "plural": "die Maßnahmen",
+          "zh": "措施、辦法",
+          "example_de": "Die Regierung hat strenge Maßnahmen ergriffen.",
+          "example_zh": "政府已經採取了嚴格的措施。",
+          "is_review": false
+        },
+        {
+          "article": "die",
           "word": "Wasserknappheit",
           "plural": "die Wasserknappheiten",
-          "zh": "缺水，水資源短缺",
-          "example_de": "Die zunehmende Wasserknappheit betrifft immer mehr Regionen weltweit.",
-          "example_zh": "日益嚴重的缺水問題正影響著全球越來越多的地區。",
-          "is_review": false
-        },
-        {
-          "article": "die",
-          "word": "Herausforderung",
-          "plural": "die Herausforderungen",
-          "zh": "挑戰",
-          "example_de": "Dieses Projekt stellt unser Team vor eine große Herausforderung.",
-          "example_zh": "這個專案為我們的團隊帶來了巨大的挑戰。",
-          "is_review": false
-        },
-        {
-          "article": "der",
-          "word": "Wassermangel",
-          "plural": "die Wassermängel",
-          "zh": "缺水，水分不足",
-          "example_de": "In vielen heißen Ländern ist Wassermangel ein alltägliches Problem.",
-          "example_zh": "在許多炎熱的國家，缺水是日常的問題。",
-          "is_review": false
-        },
-        {
-          "article": "das",
-          "word": "Defizit",
-          "plural": "die Defizite",
-          "zh": "赤字，不足",
-          "example_de": "Wir müssen das finanzielle Defizit bis zum Jahresende ausgleichen.",
-          "example_zh": "我們必須在年底前彌補財務赤字。",
-          "is_review": false
-        },
-        {
-          "article": "der",
-          "word": "Bedarf",
-          "plural": "die Bedarfe",
-          "zh": "需求，需要",
-          "example_de": "Die Fabrik produziert genau nach dem aktuellen Bedarf der Kunden.",
-          "example_zh": "這家工廠完全根據客戶的當前需求進行生產。",
-          "is_review": false
-        },
-        {
-          "article": "die",
-          "word": "Unterstützung",
-          "plural": "die Unterstützungen",
-          "zh": "支援，協助",
-          "example_de": "Vielen Dank für Ihre freundliche Unterstützung bei diesem Projekt.",
-          "example_zh": "非常感謝您對這個專案的親切協助。",
-          "is_review": false
+          "zh": "缺水危機",
+          "example_de": "Die zunehmende Wasserknappheit betrifft viele Regionen.",
+          "example_zh": "日益嚴重的缺水危機影響了許多地區。",
+          "is_review": true
         }
       ],
       "verbs": [
         {
-          "infinitive": "sich einschränken",
-          "forms": "schränkt sich ein · schränkte sich ein · hat sich eingeschränkt",
-          "zh": "節省，自我限制",
-          "example_de": "Wegen der Inflation müssen wir uns finanziell etwas einschränken.",
-          "example_zh": "由於通貨膨脹，我們在財務上必須稍微撙節開支。",
+          "infinitive": "einschränken",
+          "forms": "schränkt ein · schränkte ein · hat eingeschränkt",
+          "zh": "限制、節約使用",
+          "example_de": "Wegen der Krise müssen wir unseren Konsum einschränken.",
+          "example_zh": "由於危機，我們必須節制消費。",
           "is_review": false
         },
         {
-          "infinitive": "umsetzen",
-          "forms": "setzt um · setzte um · hat umgesetzt",
-          "zh": "實施，落實",
-          "example_de": "Die neuen Umweltschutzvorgaben müssen schnell umgesetzt werden.",
-          "example_zh": "新的環境保護規定必須迅速落實。",
-          "is_review": false
-        },
-        {
-          "infinitive": "mithelfen",
-          "forms": "hilft mit · half mit · hat mitgeholfen",
-          "zh": "幫忙，協助",
-          "example_de": "Alle Mitarbeiter müssen mithelfen, das Ziel zu erreichen.",
-          "example_zh": "所有員工都必須齊心協力來達成目標。",
-          "is_review": false
-        },
-        {
-          "infinitive": "reduzieren",
-          "forms": "reduziert · reduzierte · hat reduziert",
-          "zh": "減少，降低",
-          "example_de": "Das Unternehmen möchte seine CO2-Emissionen deutlich reduzieren.",
-          "example_zh": "該企業希望顯著減少其碳排放量。",
-          "is_review": false
-        },
-        {
-          "infinitive": "dictieren",
+          "infinitive": "diktieren",
           "forms": "diktiert · diktierte · hat diktiert",
-          "zh": "決定，主導，口述",
-          "example_de": "Oft diktiert der Markt die Preise für die Produkte.",
-          "example_zh": "通常市場決定了產品的價格。",
+          "zh": "支配、主導、口述",
+          "example_de": "Oft diktiert das Wetter den Ablauf unserer Pläne.",
+          "example_zh": "天氣往往主導了我們計畫的流程。",
           "is_review": false
         },
         {
-          "infinitive": "auskommen",
-          "forms": "kommt aus · kam aus · ist ausgekommen",
-          "zh": "勉強應付，過活，夠用",
-          "example_de": "Wir müssen diesen Monat mit weniger Budget auskommen.",
-          "example_zh": "我們這個月必須用較少的預算來度過。",
+          "infinitive": "rechnen mit",
+          "forms": "rechnet mit · rechnete mit · hat gerechnet mit",
+          "zh": "預料、預計發生",
+          "example_de": "Wir müssen im Winter mit starkem Schneefall rechnen.",
+          "example_zh": "冬天我們必須預料會有大雪。",
           "is_review": false
         }
       ],
       "adjectives": [
         {
           "word": "trocken",
-          "forms": "trockener · am trocknesten",
-          "zh": "乾燥的",
-          "example_de": "Nach dem sehr trockenen Sommer leiden viele Pflanzen unter Wassermangel.",
-          "example_zh": "經歷了非常乾燥的夏天後，許多植物都面臨缺水危機。",
-          "is_review": false
-        },
-        {
-          "word": "zusätzlich",
-          "forms": "",
-          "zh": "額外的，附加的",
-          "example_de": "Für diese Aufgabe benötigen wir zusätzliche Informationen.",
-          "example_zh": "為了這項任務，我們需要額外的資訊。",
-          "is_review": false
-        },
-        {
-          "word": "zuversichtlich",
-          "forms": "zuversichtlicher · am zuversichtlichsten",
-          "zh": "有信心的，樂觀的",
-          "example_de": "Trotz der Probleme bin ich für die Zukunft sehr zuversichtlich.",
-          "example_zh": "儘管有這些問題，我對未來依然充滿信心。",
-          "is_review": false
-        },
-        {
-          "word": "überschüssig",
-          "forms": "überschüssiger · am überschüssigsten",
-          "zh": "過剩的，多餘的",
-          "example_de": "Überschüssige Energie kann in das Stromnetz eingespeist werden.",
-          "example_zh": "多餘的能量可以回饋到電網中。",
-          "is_review": false
+          "forms": "trockener · am trockesten",
+          "zh": "乾燥的、枯燥的",
+          "example_de": "Nach dem trockenen Sommer leiden viele Pflanzen.",
+          "example_zh": "在經歷乾燥的夏天後，許多植物都枯萎了。",
+          "is_review": true
         }
       ],
       "article_sentences": [
         {
-          "de": "Wenig Schnee im vergangenen Winter, kaum Regen im Sommer – nun wird in Wengen BE das Wasser knapp.",
-          "zh": "去冬降雪稀少，今夏幾無降雨——如今伯恩州的雲根正面臨水資源短缺。"
+          "de": "Nun führen die Quellen im Dorf rund 60 Prozent weniger Wasser als in normalen Jahren.",
+          "zh": "現在村裡的泉水流量比正常年份減少了約百分之六十。"
         },
         {
           "de": "Das Dorf mit normalerweise rund 1100 Einwohnerinnen und Einwohnern wächst im Winter dank des Tourismus auf bis zu 10’000 Menschen an.",
-          "zh": "這座平時約有 1100 名居民的村莊，冬天時因觀光業繁榮，人口會激增至高達 1 萬人。"
+          "zh": "這個平時約有一千一百名居民的村莊，冬天在觀光業的帶動下，人口會激增至一萬人。"
         },
         {
           "de": "Die Natur hat schon immer diktiert, das war in der Geschichte der Rennen immer so.",
-          "zh": "大自然一直以來都是主宰，這在比賽的歷史中向來如此。"
+          "zh": "大自然一直以來都在主導一切，比賽的歷史上向來如此。"
         },
         {
           "de": "Auf Unterstützung des örtlichen Wasserversorgers können die Lauberhornrennen also in diesem Winter nicht zählen.",
-          "zh": "因此，勞伯角滑雪賽在今年冬天無法指望當地供水單位的支援。"
+          "zh": "因此，勞伯horn滑雪賽今年冬天無法指望當地自來水供應商的支援。"
         }
       ],
       "chunks": [
         {
-          "de": "zum Wassersparen aufrufen",
-          "zh": "呼籲節約用水",
-          "example_de": "Die Stadtverwaltung hat die Bürger zum Wassersparen aufgerufen.",
-          "example_zh": "市政府已呼籲市民節約用水。",
-          "is_review": false
-        },
-        {
-          "de": "Prioritäten setzen",
-          "zh": "設定優先順序",
-          "example_de": "Bei so vielen Aufgaben müssen wir unbedingt Prioritäten setzen.",
-          "example_zh": "面對這麼多任務，我們絕對必須設定優先順序。",
-          "is_review": false
-        },
-        {
-          "de": "mit jemandem / etwas auskommen",
-          "zh": "與...相處 / 以...勉強過活 / 夠用",
-          "example_de": "Wir müssen mit dem vorhandenen Geld gut auskommen.",
-          "example_zh": "我們必須妥善運用現有的資金來過日子。",
-          "is_review": false
-        },
-        {
-          "de": "Maßnahmen ergreifen",
-          "zh": "採取措施",
-          "example_de": "Die Regierung muss sofort wirksame Maßnahmen ergreifen.",
-          "example_zh": "政府必須立即採取有效的措施。",
+          "de": "mit etw. auskommen",
+          "zh": "勉強使用、足夠應付",
+          "example_de": "Wir müssen diesen Monat mit weniger Geld auskommen.",
+          "example_zh": "我們這個月必須靠較少的錢度過。",
           "is_review": false
         }
       ]
@@ -219,90 +121,98 @@
       "source_url": "https://www.srf.ch/news/schweiz/ski-stars-papst-und-heidi-diese-schweizer-grossereignisse-stehen-2027-an",
       "title_de": "Ski-Stars, Papst und Heidi – Diese Schweizer Grossereignisse stehen 2027 an",
       "title_zh": "滑雪明星、教宗與海蒂：2027年備受矚目的瑞士重大活動",
-      "summary_de": "Der Artikel gibt einen Überblick über die kulturellen und sportlichen Höhepunkte in der Schweiz für das Jahr 2027. Dazu gehören die alpine Ski-WM in Crans-Montana, das Kulturhauptstadtjahr in La Chaux-de-Fonds, das 500-jährige Jubiläum der Schweizergarde sowie zahlreiche weitere historische und musikalische Anlässe.",
-      "summary_zh": "這篇文章概述了2027年瑞士各項文化與體育盛事。其中包括在克朗斯莫納舉行的世界高山滑雪錦標賽、拉紹德封的歐洲文化之都年、瑞士近衛隊成立五百週年，以及其他許多歷史與音樂活動。",
+      "summary_de": "Das Jahr 2027 hält in der Schweiz zahlreiche Höhepunkte bereit, darunter die alpine Ski-WM in Crans-Montana, das Kulturhauptstadtjahr in La Chaux-de-Fonds, das 500-jährige Jubiläum der Schweizergarde sowie verschiedene kulturelle und sportliche Meilensteine.",
+      "summary_zh": "2027年瑞士將迎來眾多重頭戲，其中包括克朗姆丹的阿爾卑斯山滑雪世界錦標賽、拉紹德封的文化首都年、瑞士近衛隊成立500週年，以及各項文化與體育的里程碑。",
       "key_points": [
         {
-          "de": "Im Jahr 2027 kehrt die alpine Ski-Weltmeisterschaft nach Crans-Montana zurück.",
-          "zh": "2027年，世界高山滑雪錦標賽將重返克朗斯莫納。"
+          "de": "Vom 1. bis 14. Februar 2027 kehrt die alpine Ski-WM nach Crans-Montana zurück.",
+          "zh": "2027年2月1日至14日，阿爾卑斯山滑雪世界錦標賽將重返克朗姆丹。"
         },
         {
-          "de": "La Chaux-de-Fonds feiert 2027 als erste Schweizer Stadt das Jahr als Kulturhauptstadt.",
-          "zh": "拉紹德封將在2027年作為首座瑞士城市慶祝文化首都年。"
+          "de": "La Chaux-de-Fonds ist 2027 die erste Schweizer Kulturhauptstadt.",
+          "zh": "拉紹德封是2027年瑞士的第一個文化首都。"
         },
         {
-          "de": "Mit verschiedenen Gedenkveranstaltungen wird an den historischen Einsatz der Schweizergarde erinnert.",
-          "zh": "各項紀念活動將一同回顧瑞士近衛隊的歷史任務。"
+          "de": "Zum 500. Jahrestag des Sacco di Roma wird an den historischen Einsatz der Schweizergarde erinnert.",
+          "zh": "為了紀念羅馬之劫500週年，各界將緬懷瑞士近衛隊當時的歷史任務。"
         }
       ],
       "nouns": [
         {
-          "article": "die",
-          "word": "Veranstaltung",
-          "plural": "die Veranstaltungen",
-          "zh": "活動、盛會",
-          "example_de": "Für das kommende Wochenende sind zahlreiche kulturelle Veranstaltungen geplant.",
-          "example_zh": "接下來的週末計劃了許多文化活動。",
-          "is_review": false
-        },
-        {
-          "article": "die",
-          "word": "Hoffnung",
-          "plural": "die Hoffnungen",
-          "zh": "希望",
-          "example_de": "Unsere Hoffnungen auf einen schnellen wirtschaftlichen Aufschwung sind gross.",
-          "example_zh": "我們對經濟迅速復甦抱持著很大的希望。",
-          "is_review": false
-        },
-        {
           "article": "das",
-          "word": "Rampenlicht",
-          "plural": "die Rampenlichter",
-          "zh": "聚光燈、鎂光燈",
-          "example_de": "Nach dem erfolgreichen Projekt stand die junge Forscherin im nationalen Rampenlicht.",
-          "example_zh": "在成功完成專案後，這位年輕的女研究員成為全國關注的焦點。",
+          "word": "Großereignis",
+          "plural": "die Großereignisse",
+          "zh": "重大活動、盛事",
+          "example_de": "Die Olympischen Spiele sind ein internationales Großereignis.",
+          "example_zh": "奧林匹克運動會是一場國際體育盛事。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Ausstellung",
+          "plural": "die Ausstellungen",
+          "zh": "展覽",
+          "example_de": "Im Kunstmuseum besuchen wir heute eine sehr interessante Ausstellung.",
+          "example_zh": "我們今天去美術館參觀一個非常有趣的展覽。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Gedenkveranstaltung",
+          "plural": "die Gedenkveranstaltungen",
+          "zh": "紀念活動",
+          "example_de": "An der Gedenkveranstaltung nehmen viele Politiker teil.",
+          "example_zh": "許多政治人物都參加了這場紀念活動。",
           "is_review": false
         }
       ],
       "verbs": [
         {
-          "infinitive": "zurückkehren",
-          "forms": "kehrt zurück · kehrte zurück · ist zurückgekehrt",
-          "zh": "返回、回來",
-          "example_de": "Nach vielen Jahren im Ausland kehrte er in seine Heimatstadt zurück.",
-          "example_zh": "在國外待了多年後，他回到了自己的家鄉。",
+          "infinitive": "anstehen",
+          "forms": "steht an · stand an · hat angestanden",
+          "zh": "即將到來、迫在眉睫",
+          "example_de": "Im Sommer steht bei uns ein großer Umzug an.",
+          "example_zh": "我們夏天有一場大型搬家即將到來。",
           "is_review": false
         },
         {
-          "infinitive": "einräumen",
-          "forms": "räumt ein · räumte ein · hat eingeräumt",
-          "zh": "承認、給予空間（此處對應內文：verwandeln / umfunktionieren 的動態）",
-          "example_de": "Der Chef hat eingeräumt, dass es bei der Planung Fehler gab.",
-          "example_zh": "主管坦承在規劃過程中出現了失誤。",
+          "infinitive": "kämpfen",
+          "forms": "kämpft · kämpfte · hat gekämpft",
+          "zh": "奮鬥、爭取、競賽",
+          "example_de": "Die Athleten kämpfen hart um die Medaillen.",
+          "example_zh": "運動員們正為了獎牌努力奮戰。",
           "is_review": false
         },
         {
-          "infinitive": "jähren",
+          "infinitive": "umfunktionieren",
+          "forms": "funktioniert um · funktionierte um · hat umfunktioniert",
+          "zh": "改裝、變更用途",
+          "example_de": "Die alte Fabrik wurde zu einem modernen Bürogebäude umfunktioniert.",
+          "example_zh": "這座老工廠被改裝成現代化的辦公大樓。",
+          "is_review": false
+        },
+        {
+          "infinitive": "sich jähren",
           "forms": "jährt sich · jährte sich · hat sich gejährt",
-          "zh": "（週年）屆滿、滿（若干年）",
-          "example_de": "Nächste Woche jährt sich der Tag des Mauerfalls zum sten Mal.",
-          "example_zh": "下週是柏林圍牆倒塌紀念日滿多少週年（此處省略具體數字）。",
+          "zh": "(週年紀念日)屆滿、來臨",
+          "example_de": "Nächstes Jahr jährt sich der Mauerfall zum 40. Mal.",
+          "example_zh": "明年將是柏林圍牆倒塌40週年。",
           "is_review": false
         },
         {
-          "infinitive": "verteidigen",
-          "forms": "verteidigt · verteidigte · hat verteidigt",
-          "zh": "防守、捍衛",
-          "example_de": "Die Anwältin hat ihren Mandanten vor Gericht erfolgreich verteidigt.",
-          "example_zh": "女律師在法庭上成功為她的委託人進行辯護。",
+          "infinitive": "plündern",
+          "forms": "plündert · plünderte · hat geplündert",
+          "zh": "掠奪、劫掠",
+          "example_de": "Die Piraten haben das kleine Küstendorf geplündert.",
+          "example_zh": "海盜掠奪了這個沿海小村莊。",
           "is_review": false
         },
         {
-          "infinitive": "verwandeln",
-          "forms": "verwandelt · verwandelte · hat verwandelt",
-          "zh": "轉變、使變成",
-          "example_de": "Mit ein paar Blumen und Lichtern kann man den Balkon in eine Oase verwandeln.",
-          "example_zh": "只要放幾盆花和燈光，就能把陽台變成一個綠洲。",
+          "infinitive": "vereidigen",
+          "forms": "vereidigt · vereidigte · hat vereidigt",
+          "zh": "為...舉行宣誓就職、使宣誓",
+          "example_de": "Der neue Bundesrat wird heute offiziell vereidigt.",
+          "example_zh": "新任聯邦委員今天將正式宣誓就職。",
           "is_review": false
         }
       ],
@@ -311,68 +221,42 @@
           "word": "legendär",
           "forms": "legendärer · am legendärsten",
           "zh": "傳奇的",
-          "example_de": "Die Band feierte gestern ein absolut legendäres Konzert in Zürich.",
-          "example_zh": "這個樂團昨天在蘇黎世舉辦了一場絕對堪稱傳奇的演唱會。",
-          "is_review": false
-        },
-        {
-          "word": "traditionell",
-          "forms": "traditioneller · am traditionellsten",
-          "zh": "傳統的",
-          "example_de": "Zu diesem Fest essen wir traditionell einen selbstgemachten Kartoffelsalat.",
-          "example_zh": "在這個節慶裡，我們傳統上會吃自製的馬鈴薯沙拉。",
-          "is_review": false
-        },
-        {
-          "word": "örtlich",
-          "forms": "örtlicher · am örtlichsten",
-          "zh": "當地的、地方上的",
-          "example_de": "Bei Fragen wenden Sie sich bitte an die örtlichen Behörden.",
-          "example_zh": "若有疑問，請洽詢當地主管機關。",
-          "is_review": false
+          "example_de": "Das Konzert gestern Abend war absolut legendär.",
+          "example_zh": "昨晚的演唱會簡直太傳奇了。",
+          "is_review": true
         }
       ],
       "article_sentences": [
         {
-          "de": "Vom 1. bis 14. Februar kämpfen die besten Skifahrerinnen und Skifahrer der Welt auf den Pisten Mont Lachaux und Nationale um die Titel.",
-          "zh": "從2月1日至14日，世界頂尖的男女滑雪選手將在蒙拉紹與納蒂納勒滑雪道上爭奪冠軍頭銜。"
+          "de": "Sportliche Großereignisse, kulturelle Premieren und jede Menge Jubiläen: ein Überblick über die Höhepunkte des kommenden Jahres.",
+          "zh": "體育盛事、文化首演與無數的週年紀念：帶您一覽來年的各項亮點。"
         },
         {
-          "de": "Sogar der örtliche Flughafen wird kurzerhand zur Tanzfläche umfunktioniert.",
-          "zh": "甚至連當地的機場也被當機立斷改造成了舞池。"
+          "de": "Ein Jahr lang rückt La Chaux-de-Fonds so ins nationale Rampenlicht.",
+          "zh": "就這樣，拉紹德封有一年的時間成為全國矚目的焦點。"
         },
         {
-          "de": "Die Schweizergarde verteidigte Papst Clemens VII. und ermöglichte ihm die Flucht in die Engelsburg.",
-          "zh": "瑞士近衛隊誓死保衛教宗克勉七世，並協助他逃往聖天使城堡。"
+          "de": "Die berühmteste Schweizer Romanfigur hat zwar selbst auch schon einige Jahre auf dem Buckel, 2027 steht aber ihre Schöpferin im Mittelpunkt.",
+          "zh": "這位瑞士最著名的虛構小說人物雖然本身也有了一定年紀，但在2027年，其創作者將成為關注的核心。"
+        },
+        {
+          "de": "Vom 9. bis 12. September verwandelt sich Altstätten im St. Galler Rheintal in die Hauptstadt der Schweizer Volksmusik.",
+          "zh": "9月9日至12日，聖加倫萊茵河谷的阿爾特斯泰滕將搖身一變，成為瑞士民謠音樂之都。"
         }
       ],
       "chunks": [
         {
-          "de": "im Mittelpunkt stehen",
-          "zh": "成為核心焦點、處於中心地位",
-          "example_de": "Bei dieser Konferenz stehen innovative Umweltschutzthemen im Mittelpunkt.",
-          "example_zh": "這次會議的核心焦點是創新的環境保護議題。",
-          "is_review": false
-        },
-        {
-          "de": "eine Rolle spielen",
-          "zh": "扮演角色、具有重要性",
-          "example_de": "Gute Sprachkenntnisse spielen im Berufsleben eine entscheidende Rolle.",
-          "example_zh": "良好的語言能力在職業生涯中扮演著決定性的角色。",
-          "is_review": false
-        },
-        {
-          "de": "einen Anlauf auf etw. nehmen",
+          "de": "einen Anlauf nehmen",
           "zh": "嘗試、發起新一波衝刺",
-          "example_de": "Nach dem Rückschlag nimmt das Team im nächsten Jahr einen neuen Anlauf auf den Titel.",
-          "example_zh": "經歷挫折後，該團隊將在明年對冠軍發起新一波衝刺。",
+          "example_de": "Nach der Niederlage nimmt das Team im nächsten Turnier einen neuen Anlauf.",
+          "example_zh": "在落敗之後，這支隊伍將在下個賽事中重新發起衝刺。",
           "is_review": false
         },
         {
-          "de": "ans Licht rücken",
-          "zh": "推向鎂光燈下、受到大眾關注",
-          "example_de": "Diese Dokumentation rückt wichtige soziale Probleme ins Licht der Öffentlichkeit.",
-          "example_zh": "這部紀錄片將重要的社會問題推向了大眾的關注焦點。",
+          "de": "ans Licht kommen",
+          "zh": "真相大白、浮現出來",
+          "example_de": "Nach den neuen Untersuchungen kam die Wahrheit ans Licht.",
+          "example_zh": "經過新的調查後，真相終於大白。",
           "is_review": false
         }
       ]
@@ -382,167 +266,91 @@
       "category": "Schweiz",
       "source_url": "https://www.srf.ch/news/schweiz/osze-fuehrungskrise-abgewendet-ein-weihnachtsgeschenk-fuer-die-schweiz",
       "title_de": "OSZE-Führungskrise abgewendet – Ein Weihnachtsgeschenk für die Schweiz",
-      "title_zh": "歐安組織領導危機解除—給瑞士的耶誕禮物",
-      "summary_de": "Die Schweiz hat nach hartem diplomatischem Ringen eine Lösung für die Nachfolge im OSZE-Vorsitz gefunden. Norwegen übernimmt das Amt im Jahr 2027, gefolgt von weiteren Staaten für die darauffolgenden Jahre. Damit ist eine drohende politische Lähmung der Organisation vorerst abgewendet, auch wenn die grundlegenden geopolitischen Probleme weiterbestehen.",
-      "summary_zh": "經過艱苦的外交折衝，瑞士終於為歐安組織主席國的繼任問題找到解方。挪威將於 2027 年接任該職位，隨後幾年由其他國家接替。這暫時化解了該組織面臨的政治癱瘓危機，儘管根本的地緣政治問題依然存在。",
+      "title_zh": "歐安組織領導危機解除——給瑞士的聖誕禮物",
+      "summary_de": "Die Schweiz hat nach harten Verhandlungen eine Lösung für die Führungskrise der OSZE gefunden. Norwegen übernimmt 2027 den Vorsitz, gefolgt von weiteren Staaten, womit die Handlungsfähigkeit der Organisation vorerst gesichert ist.",
+      "summary_zh": "瑞士經過艱苦談判，終於為歐安組織的領導危機找到解決方案。挪威將於 2027 年接任主席國，隨後由其他國家接替，這使得該組織的運作能力暫時得以確保。",
       "key_points": [
         {
-          "de": "Norwegen übernimmt im Jahr 2027 den OSZE-Vorsitz.",
+          "de": "Norwegen übernimmt im Jahr 2027 den Vorsitz der OSZE.",
           "zh": "挪威將於 2027 年接任歐安組織主席國。"
         },
         {
-          "de": "Eine drohende politische Lähmung der Organisation ist vorerst abgewendet.",
-          "zh": "該組織面臨的政治癱瘓危機暫時得以解除。"
+          "de": "Die langwierige Suche nach Nachfolgestaaten hat die Organisation stark geschwächt.",
+          "zh": "長期尋找接替國的過程嚴重削弱了該組織。"
         },
         {
-          "de": "Trotzdem bleiben die grundlegenden Probleme wegen des Ukraine-Kriegs bestehen.",
-          "zh": "儘管如此，由於烏克蘭戰爭，根本的問題仍然存在。"
+          "de": "Ohne politische Führung drohte der weltgrössten Sicherheitsorganisation das Aus.",
+          "zh": "若無政治領導，這個全球最大的安全組織將面臨瓦解危機。"
         }
       ],
       "nouns": [
         {
+          "article": "die",
+          "word": "Kandidatur",
+          "plural": "die Kandidaturen",
+          "zh": "候選資格、參選",
+          "example_de": "Ihre Kandidatur wurde vom gesamten Team unterstützt.",
+          "example_zh": "她的參選資格得到了整個團隊的支持。",
+          "is_review": false
+        },
+        {
           "article": "der",
-          "word": "Konsens",
-          "plural": "die Konsense",
-          "zh": "共識",
-          "example_de": "In dieser schwierigen Frage ist es schwer, einen Konsens zu finden.",
-          "example_zh": "在這個困難的問題上，要達成共識很不容易。",
-          "is_review": false
-        },
-        {
-          "article": "das",
-          "word": "Budget",
-          "plural": "die Budgets",
-          "zh": "預算",
-          "example_de": "Wir müssen unser Budget für das nächste Jahr genau planen.",
-          "example_zh": "我們必須詳細規劃明年的預算。",
-          "is_review": false
-        },
-        {
-          "article": "die",
-          "word": "Diplomatie",
-          "plural": "die Diplomatien",
-          "zh": "外交、外交手腕",
-          "example_de": "Durch geschickte Diplomatie konnte der Konflikt gelöst werden.",
-          "example_zh": "透過巧妙的外交手段，衝突得以解決。",
-          "is_review": false
-        },
-        {
-          "article": "die",
-          "word": "Bedingung",
-          "plural": "die Bedingungen",
-          "zh": "條件",
-          "example_de": "Welche Bedingungen müssen wir für diesen Vertrag erfüllen?",
-          "example_zh": "我們必須達成這份合約的哪些條件？",
-          "is_review": false
+          "word": "Vorsitz",
+          "plural": "die Vorsitze",
+          "zh": "主席職位、領導權",
+          "example_de": "Die Schweiz übernimmt im nächsten Jahr den Vorsitz.",
+          "example_zh": "瑞士將於明年接任主席職位。",
+          "is_review": true
         }
       ],
       "verbs": [
         {
-          "infinitive": "einlenken",
-          "forms": "lenkt ein · lenkte ein · ist eingelenkt",
-          "zh": "讓步、回心轉意",
-          "example_de": "Nach langen Verhandlungen hat die Regierung schließlich eingelenkt.",
-          "example_zh": "經過長時間的談判，政府最終還是讓步了。",
+          "infinitive": "bannen",
+          "forms": "bannt · bannte · hat gebannt",
+          "zh": "排除、化解（危機）",
+          "example_de": "Mit dieser schnellen Maßnahme konnten wir die Krise bannen.",
+          "example_zh": "透過這項迅速的措施，我們化解了危機。",
           "is_review": false
         },
         {
-          "infinitive": "blockieren",
-          "forms": "blockiert · blockierte · hat blockiert",
-          "zh": "封鎖、阻礙",
-          "example_de": "Ein einzelnes Land kann die Entscheidung der EU blockieren.",
-          "example_zh": "單一國家可能會阻礙歐盟的決策。",
-          "is_review": false
-        },
-        {
-          "infinitive": "verschlingen",
-          "forms": "verschlingt · verschlang · hat verschlungen",
-          "zh": "耗費（大量資源、金錢等）、吞噬",
-          "example_de": "Das neue Infrastrukturprojekt verschlingt viel Geld.",
-          "example_zh": "這個新的基礎建設專案耗費了大量資金。",
-          "is_review": false
-        },
-        {
-          "infinitive": "aufgleisen",
-          "forms": "gleist auf · gleiste auf · hat aufgegleist",
-          "zh": "啟動、籌畫（瑞士用語）",
-          "example_de": "Die Stadt hat ein neues Sozialprojekt aufgegleist.",
-          "example_zh": "這座城市啟動了一項新的社會專案。",
-          "is_review": false
-        },
-        {
-          "infinitive": "aussprechen",
-          "forms": "spricht aus · sprach aus · hat ausgesprochen",
-          "zh": "明確表示、表明",
-          "example_de": "Der Experte hat sich klar gegen diesen Vorschlag ausgesprochen.",
-          "example_zh": "這位專家已明確表示反對這項提案。",
-          "is_review": false
+          "infinitive": "übernehmen",
+          "forms": "übernimmt · übernahm · hat übernommen",
+          "zh": "接任、承擔",
+          "example_de": "Sie wird ab nächste Woche die neue Aufgabe übernehmen.",
+          "example_zh": "她將從下週開始接任這項新任務。",
+          "is_review": true
         }
       ],
       "adjectives": [
         {
-          "word": "zwingend",
-          "forms": "zwingender · am zwingendsten",
-          "zh": "強制性的、絕對必要的",
-          "example_de": "Für diesen Kurs sind Vorkenntnisse zwingend erforderlich.",
-          "example_zh": "這門課程絕對需要先備知識。",
-          "is_review": false
-        },
-        {
-          "word": "gelähmt",
-          "forms": "gelähmter · am gelähmtesten",
-          "zh": "癱瘓的",
-          "example_de": "Durch den Streik war der gesamte öffentliche Verkehr gelähmt.",
-          "example_zh": "由於罷工，整個大眾運輸系統都癱瘓了。",
-          "is_review": false
-        },
-        {
-          "word": "grundlegend",
-          "forms": "grundlegender · am grundlegendsten",
-          "zh": "根本的、基礎的",
-          "example_de": "Wir müssen unsere Strategie grundlegend ändern.",
-          "example_zh": "我們必須根本改變我們的策略。",
+          "word": "verspätet",
+          "forms": "verspäteter · am verspätetsten",
+          "zh": "遲來的、延誤的",
+          "example_de": "Vielen Dank für diese verspätete Geburtstagsüberraschung!",
+          "example_zh": "非常感謝這個遲來的生日驚喜！",
           "is_review": false
         }
       ],
       "article_sentences": [
         {
           "de": "Für die Schweizer Diplomatie ist es ein verspätetes Weihnachtsgeschenk.",
-          "zh": "對瑞士外交而言，這是一份遲來的耶誕禮物。"
+          "zh": "對瑞士外交而言，這是一份遲來的聖誕禮物。"
         },
         {
-          "de": "Das ist gut so, denn die Suche nach einem Vorsitzland hat in den vergangenen Jahren stets unnötig viel Energie verschlungen.",
-          "zh": "這很好，因為在過去幾年中，尋找主席國總是耗費了不必要的大量精力。"
+          "de": "Denn Konsens ist in der OSZE stets zwingend.",
+          "zh": "因為在歐安組織中，共識始終是強制且必要的。"
         },
         {
-          "de": "Passiert all das nicht, ist die Organisation politisch gelähmt, kann kein Budget beschliessen, keine neuen Missionen aufgleisen, nicht Stellung beziehen und erst recht nicht als Friedensvermittlerin auftreten.",
-          "zh": "如果這一切都沒有發生，該組織將陷入政治癱瘓，無法通過預算、無法啟動新任務、無法表明立場，更不用說以和平調解者的身分出現了。"
-        },
-        {
-          "de": "Wenigstens diese Gefahr ist nun fürs Erste gebannt.",
-          "zh": "至少這個危機目前暫時解除了。"
+          "de": "Wer die OSZE führt, lädt ein zu Sitzungen, leitet diese, schlägt Kompromisse vor und muss Einigkeit herstellen.",
+          "zh": "領導歐安組織的人必須召集會議、主持會議、提出妥協方案，並建立團結。"
         }
       ],
       "chunks": [
         {
-          "de": "Stellung beziehen",
-          "zh": "表明立場",
-          "example_de": "In dieser brisanten Angelegenheit muss die Regierung klar Stellung beziehen.",
-          "example_zh": "在這個敏感的事項上，政府必須明確表明立場。",
-          "is_review": false
-        },
-        {
-          "de": "Kritik an etw. üben",
-          "zh": "對某事提出批評",
-          "example_de": "Viele Experten haben scharfe Kritik an der neuen Reform geübt.",
-          "example_zh": "許多專家對這項新改革提出了嚴厲的批評。",
-          "is_review": false
-        },
-        {
-          "de": "zur Verfügung stehen",
-          "zh": "可供使用、備用",
-          "example_de": "Für das Projekt stehen ausreichend finanzielle Mittel zur Verfügung.",
-          "example_zh": "該專案有充足的資金可資利用。",
+          "de": "einen Kompromiss vorschlagen",
+          "zh": "提出妥協方案",
+          "example_de": "Um den Streit zu beenden, müssen wir einen Kompromiss vorschlagen.",
+          "example_zh": "為了結束爭端，我們必須提出一個妥協方案。",
           "is_review": false
         }
       ]
