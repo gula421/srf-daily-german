@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-27",
+  "podcasts": [],
+  "articles": [
+    {
+      "id": "srf-2026-12-27-01",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/ski-stars-papst-und-heidi-diese-ereignisse-bringen-die-schweiz-im-jahr-2027-zusammen",
+      "title_de": "Ereignisse in der Schweiz im Jahr 2027",
+      "title_zh": "2027年瑞士的重要活動",
+      "summary_de": "Das Jahr 2027 bringt zahlreiche sportliche Grossereignisse, kulturelle Premieren und wichtige Jubiläen in die Schweiz.",
+      "summary_zh": "2027年將為瑞士帶來眾多大型體育賽事、文化首演和重要的週年紀念活動。",
+      "key_points": [
+        {
+          "de": "Sportliche Grossereignisse prägen das Jahr 2027.",
+          "zh": "大型體育賽事將是2027年的亮點。"
+        },
+        {
+          "de": "Zahlreiche kulturelle Premieren erwarten die Schweiz.",
+          "zh": "瑞士將迎來眾多文化首演。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "das",
+          "word": "Ereignis",
+          "plural": "Ereignisse",
+          "zh": "事件、大事",
+          "example_de": "Das Konzert war ein tolles Ereignis.",
+          "example_zh": "這場音樂會是一件很棒的大事。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Höhepunkt",
+          "plural": "Höhepunkte",
+          "zh": "高潮、亮點",
+          "example_de": "Was war der Höhepunkt deiner Reise?",
+          "example_zh": "你旅行的亮點是什麼？",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Jubiläum",
+          "plural": "Jubiläen",
+          "zh": "週年紀念",
+          "example_de": "Wir feiern heute unser Firmenjubiläum.",
+          "example_zh": "我們今天慶祝公司週年慶。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Premiere",
+          "plural": "Premieren",
+          "zh": "首演、首次登場",
+          "example_de": "Der Film hat heute Abend Premiere.",
+          "example_zh": "這部電影今晚首映。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Überblick",
+          "plural": "Überblicke",
+          "zh": "概覽、總覽",
+          "example_de": "Hier ist ein kurzer Überblick.",
+          "example_zh": "這裡有一個簡短的概覽。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "bringen",
+          "forms": "bringt · brachte · hat gebracht",
+          "zh": "帶來",
+          "example_de": "Der Sommer bringt viel Sonne.",
+          "example_zh": "夏天帶來了許多陽光。",
+          "is_review": false
+        },
+        {
+          "infinitive": "erwarten",
+          "forms": "erwartet · erwartete · hat erwartet",
+          "zh": "期待、預期",
+          "example_de": "Wir erwarten Gäste zum Abendessen.",
+          "example_zh": "我們期待客人來吃晚餐。",
+          "is_review": false
+        },
+        {
+          "infinitive": "prägen",
+          "forms": "prägt · prägte · hat geprägt",
+          "zh": "影響、形塑",
+          "example_de": "Diese Erfahrung hat mein Leben geprägt.",
+          "example_zh": "這段經歷影響了我的一生。",
+          "is_review": false
+        },
+        {
+          "infinitive": "feiern",
+          "forms": "feiert · feierte · hat gefeiert",
+          "zh": "慶祝",
+          "example_de": "Wir feiern am Wochenende eine Party.",
+          "example_zh": "我們週末要舉辦派對慶祝。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "sportlich",
+          "forms": "sportlicher · am sportlichsten",
+          "zh": "體育的、運動的",
+          "example_de": "Er ist ein sehr sportlicher Mensch.",
+          "example_zh": "他是個非常愛運動的人。",
+          "is_review": false
+        },
+        {
+          "word": "kulturell",
+          "forms": "kultureller · am kulturellsten",
+          "zh": "文化的",
+          "example_de": "Die Stadt hat ein reiches kulturelles Leben.",
+          "example_zh": "這座城市有豐富的文化生活。",
+          "is_review": false
+        },
+        {
+          "word": "wichtig",
+          "forms": "wichtiger · am wichtigsten",
+          "zh": "重要的",
+          "example_de": "Gesundheit ist mir am wichtigsten.",
+          "example_zh": "健康對我來說最重要。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Sportliche Grossereignisse, kulturelle Premieren und jede Menge Jubiläen: ein Überblick über die Höhepunkte.",
+          "zh": "大型體育賽事、文化首演和大量的週年紀念：精彩亮點一覽。"
+        },
+        {
+          "de": "Ski-Stars, Papst und Heidi – Diese Ereignisse bringen die Schweiz im Jahr 2027 zusammen.",
+          "zh": "滑雪明星、教宗與海蒂——這些事件將在2027年把瑞士緊密聯繫在一起。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "jede Menge",
+          "zh": "大量的、許多的",
+          "example_de": "Wir haben heute jede Menge Arbeit.",
+          "example_zh": "我們今天有大量的工作。",
+          "is_review": false
+        },
+        {
+          "de": "ein Überblick über",
+          "zh": "關於……的概覽",
+          "example_de": "Das Buch gibt einen Überblick über die Geschichte.",
+          "example_zh": "這本書概述了這段歷史。",
+          "is_review": false
+        }
+      ]
+    },
+    {
+      "id": "srf-2026-12-27-02",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/osze-fuehrungskrise-abgewendet-ein-weihnachtsgeschenk-fuer-die-schweiz",
+      "title_de": "OSZE-Führungskrise abgewendet – Ein Weihnachtsgeschenk für die Schweiz",
+      "title_zh": "欧安组织领导危机避免——给瑞士的圣诞礼物",
+      "summary_de": "In letzter Sekunde konnte eine Krise bei der OSZE vermieden werden. Die Schweiz übergibt Ende des Jahres den Vorsitz.",
+      "summary_zh": "在最后关头，欧安组织的一场危机得以避免。瑞士将在年底卸任主席国。",
+      "key_points": [
+        {
+          "de": "Die Führungskrise bei der OSZE wurde im letzten Moment abgewendet.",
+          "zh": "欧安组织的领导危机在最后关头得以避免。"
+        },
+        {
+          "de": "Die Schweiz gibt Ende des Jahres den Vorsitz ab.",
+          "zh": "瑞士将在年底卸任主席职务。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "die",
+          "word": "Krise",
+          "plural": "Krisen",
+          "zh": "危机",
+          "example_de": "Wir müssen diese Krise gemeinsam bewältigen.",
+          "example_zh": "我们必须共同克服这场危机。",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Weihnachtsgeschenk",
+          "plural": "Weihnachtsgeschenke",
+          "zh": "圣诞礼物",
+          "example_de": "Ich habe ein schönes Weihnachtsgeschenk gekauft.",
+          "example_zh": "我买了一份漂亮的圣诞礼物。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Moment",
+          "plural": "Momente",
+          "zh": "时刻",
+          "example_de": "Einen Moment bitte, ich helfe dir gleich.",
+          "example_zh": "请等一下，我马上帮您。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Vorsitz",
+          "plural": "Vorsitze",
+          "zh": "主席职务",
+          "example_de": "Sie übernimmt im nächsten Monat den Vorsitz.",
+          "example_zh": "她将于下个月接任主席职务。",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Ende",
+          "plural": "Enden",
+          "zh": "结尾，末尾",
+          "example_de": "Wir sehen uns am Ende der Woche.",
+          "example_zh": "我们周末见。",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Jahr",
+          "plural": "Jahre",
+          "zh": "年",
+          "example_de": "Das Jahr geht schnell vorbei.",
+          "example_zh": "这一年过得真快。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "abwenden",
+          "forms": "wendet ab · wendete ab · hat abgewendet",
+          "zh": "避免，转韦",
+          "example_de": "Wir konnten den Unfall noch abwenden.",
+          "example_zh": "我们及时避免了这起事故。",
+          "is_review": false
+        },
+        {
+          "infinitive": "klären",
+          "forms": "klärt · klärte · hat geklärt",
+          "zh": "澄清，解决",
+          "example_de": "Wir müssen dieses Problem heute klären.",
+          "example_zh": "我们今天必须解决这个问题。",
+          "is_review": false
+        },
+        {
+          "infinitive": "abgeben",
+          "forms": "gibt ab · gab ab · hat abgegeben",
+          "zh": "移交，交出",
+          "example_de": "Du kannst deinen Schlüssel hier abgeben.",
+          "example_zh": "你可以把钥匙交在这里。",
+          "is_review": false
+        },
+        {
+          "infinitive": "vermeiden",
+          "forms": "vermeidet · vermied · hat vermieden",
+          "zh": "避免",
+          "example_de": "Ich möchte Fehler vermeiden.",
+          "example_zh": "我想避免犯错。",
+          "is_review": false
+        },
+        {
+          "infinitive": "übernehmen",
+          "forms": "übernimmt · übernahm · hat übernommen",
+          "zh": "接管，承担",
+          "example_de": "Er übernimmt die Verantwortung für das Projekt.",
+          "example_zh": "他承担该项目的责任。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "letzte",
+          "forms": "letzter · am letzten",
+          "zh": "最后的",
+          "example_de": "Das ist meine letzte Chance.",
+          "example_zh": "这是我的最后机会。",
+          "is_review": false
+        },
+        {
+          "word": "weiter",
+          "forms": "",
+          "zh": "更进一步的，其他的",
+          "example_de": "Gibt es noch weitere Fragen?",
+          "example_zh": "还有其他问题吗？",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Im letzten Moment wurde geklärt, wie es bei der OSZE weitergeht.",
+          "zh": "在最后关头，欧安组织接下来将如何发展得以澄清。"
+        },
+        {
+          "de": "Ein Weihnachtsgeschenk für die Schweiz.",
+          "zh": "给瑞士的一份圣诞礼物。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "im letzten Moment",
+          "zh": "在最后关头",
+          "example_de": "Wir haben den Zug im letzten Moment erreicht.",
+          "example_zh": "我们在最后关头赶上了火车。",
+          "is_review": false
+        },
+        {
+          "de": "Ende des Jahres",
+          "zh": "在年底",
+          "example_de": "Ich habe Urlaub Ende des Jahres.",
+          "example_zh": "我年底休假。",
+          "is_review": false
+        },
+        {
+          "de": "den Vorsitz abgeben",
+          "zh": "卸任主席职务",
+          "example_de": "Der Chef wird bald den Vorsitz abgeben.",
+          "example_zh": "老板很快将卸任主席职务。",
+          "is_review": false
+        }
+      ]
+    },
+    {
+      "id": "srf-2026-12-27-03",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/wirtschaft/industriestandort-schweiz-darum-lieben-us-pharmafirmen-die-schweiz-noch",
+      "title_de": "Industriestandort Schweiz – Darum lieben US-Pharmafirmen die Schweiz – noch",
+      "title_zh": "瑞士工業基地 – 美國製藥公司為何喜愛瑞士 – 目前如此",
+      "summary_de": "Über 50 US-Pharmakonzerne operieren in der Schweiz. Die Zukunft dieses Erfolgsmodells hängt jedoch von verschiedenen Faktoren ab.",
+      "summary_zh": "超過 50 家美國製藥集團在瑞士營運。然而，這種成功模式的未來取決於多種因素。",
+      "key_points": [
+        {
+          "de": "Mehr als 50 US-Pharmakonzerne sind in der Schweiz tätig.",
+          "zh": "超過 50 家美國製藥集團在瑞士活躍。"
+        },
+        {
+          "de": "Die Zukunft dieses Standorts hängt von diversen Faktoren ab.",
+          "zh": "這個基地的未來取決於各種因素。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "der",
+          "word": "Standort",
+          "plural": "Standorte",
+          "zh": "地點，基地",
+          "example_de": "Die Firma sucht einen neuen Standort.",
+          "example_zh": "公司正在尋找一個新地點。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Pharmakonzern",
+          "plural": "Pharmakonzerne",
+          "zh": "製藥集團",
+          "example_de": "Der große Pharmakonzern baut ein neues Labor.",
+          "example_zh": "這家大型製藥集團正在建造一座新實驗室。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Faktor",
+          "plural": "Faktoren",
+          "zh": "因素",
+          "example_de": "Das ist ein wichtiger Faktor für den Erfolg.",
+          "example_zh": "這是成功的一個重要因素。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Zukunft",
+          "plural": "Zünfte",
+          "zh": "未來",
+          "example_de": "Niemand kennt die Zukunft genau.",
+          "example_zh": "沒有人確切知道未來。",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Modell",
+          "plural": "Modelle",
+          "zh": "模型，模式",
+          "example_de": "Dieses Modell ist sehr beliebt.",
+          "example_zh": "這種模式非常受歡迎。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "lieben",
+          "forms": "liebt · liebte · hat geliebt",
+          "zh": "愛，喜愛",
+          "example_de": "Ich liebe guten Kaffee am Morgen.",
+          "example_zh": "我愛早晨的好咖啡。",
+          "is_review": false
+        },
+        {
+          "infinitive": "abhängen",
+          "forms": "hängt ab · hing ab · hat abgehangen",
+          "zh": "取決於",
+          "example_de": "Das hängt vom Wetter ab.",
+          "example_zh": "這取決於天氣。",
+          "is_review": false
+        },
+        {
+          "infinitive": "operieren",
+          "forms": "operiert · operierte · hat operiert",
+          "zh": "手術，營運",
+          "example_de": "Viele Firmen operieren international.",
+          "example_zh": "許多公司在國際上營運。",
+          "is_review": false
+        },
+        {
+          "infinitive": "tätig sein",
+          "forms": "ist tätig · war tätig · ist tätig gewesen",
+          "zh": "從事活動，任職",
+          "example_de": "Sie ist als Ärztin tätig.",
+          "example_zh": "她擔任醫生工作。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "divers",
+          "forms": "diverser · am diversesten",
+          "zh": "多種多樣的，不同的",
+          "example_de": "Wir haben diverse Fragen.",
+          "example_zh": "我們有各種不同的問題。",
+          "is_review": false
+        },
+        {
+          "word": "lang",
+          "forms": "länger · am längsten",
+          "zh": "長的",
+          "example_de": "Der Weg ist sehr lang.",
+          "example_zh": "這條路很長。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Mehr als 50 US-Pharmakonzerne sind in der Schweiz tätig.",
+          "zh": "超過 50 家美國製藥集團在瑞士活躍。"
+        },
+        {
+          "de": "Wie lange das noch so ist, hängt von diversen Faktoren ab.",
+          "zh": "這種情況還會持續多久，取決於各種因素。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "abhängen von",
+          "zh": "取決於",
+          "example_de": "Es hängt von dir ab.",
+          "example_zh": "這取決於你。",
+          "is_review": false
+        },
+        {
+          "de": "tätig sein in",
+          "zh": "在...工作/活躍",
+          "example_de": "Er ist in der Branche tätig.",
+          "example_zh": "他在這個行業工作。",
+          "is_review": false
+        }
+      ]
+    }
+  ]
+}
