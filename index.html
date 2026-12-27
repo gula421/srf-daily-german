@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1e293b" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="SRF 德文" />
+  <link rel="manifest" href="manifest.json" />
+  <title>SRF Daily German</title>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #0f172a;
+      --der: #2563eb;
+      --die: #dc2626;
+      --das: #16a34a;
+      --review-bg: #fef3c7;
+      --review-text: #92400e;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 48px;
+    }
+
+    /* 置頂控制列 */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .date-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      border-radius: 8px;
+      width: 34px;
+      height: 34px;
+      font-size: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .icon-btn:disabled { opacity: 0.35; }
+
+    select#dateSelect {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 8px;
+      font-size: 14px;
+      font-weight: 600;
+      background: #fff;
+      color: var(--text);
+    }
+
+    .toggle-btn {
+      border: none;
+      background: var(--accent);
+      color: #fff;
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .toggle-btn.is-hidden {
+      background: #e2e8f0;
+      color: #334155;
+    }
+
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+      border: 1px solid var(--border);
+    }
+
+    /* Podcast 區塊 */
+    .podcast-card {
+      background: #0f172a;
+      color: #f8fafc;
+      border: none;
+    }
+    .podcast-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #94a3b8;
+      margin-bottom: 4px;
+    }
+    .podcast-title {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    audio {
+      width: 100%;
+      height: 40px;
+      border-radius: 8px;
+    }
+
+    /* 文章標題與摘要 */
+    .category-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+    .article-title-de {
+      font-size: 19px;
+      font-weight: 700;
+      margin: 0 0 4px;
+      line-height: 1.3;
+    }
+    .article-summary-de {
+      font-size: 15px;
+      margin: 10px 0 4px;
+      color: #334155;
+    }
+    .source-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--der);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    /* 區段標題 */
+    .section-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin: 18px 0 8px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* 條目卡片 */
+    .item-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .item {
+      padding: 10px 12px;
+      background: #f8fafc;
+      border-radius: 10px;
+      border: 1px solid #eef2f6;
+    }
+    .item-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .item-word {
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .art-der { color: var(--der); }
+    .art-die { color: var(--die); }
+    .art-das { color: var(--das); }
+
+    .item-forms {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .item-example-de {
+      font-size: 14px;
+      margin-top: 6px;
+      color: #0f172a;
+    }
+    .review-badge {
+      font-size: 10px;
+      font-weight: 700;
+      background: var(--review-bg);
+      color: var(--review-text);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    /* 重點條列 */
+    ul.key-points {
+      margin: 6px 0 0;
+      padding-left: 18px;
+    }
+    ul.key-points li {
+      margin-bottom: 8px;
+      font-size: 14.5px;
+    }
+
+    /* 中文隱藏／單點偷看機制 */
+    .zh-text {
+      color: #475569;
+      font-size: 14px;
+      margin-top: 2px;
+      transition: filter 0.15s ease, opacity 0.15s ease;
+    }
+    body.hide-zh .zh-text {
+      filter: blur(6px);
+      opacity: 0.35;
+      user-select: none;
+      cursor: pointer;
+    }
+    body.hide-zh .zh-text.revealed {
+      filter: none;
+      opacity: 1;
+      user-select: text;
+    }
+
+    .status-msg {
+      text-align: center;
+      color: var(--muted);
+      padding: 40px 16px;
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="date-controls">
+      <button class="icon-btn" id="prevDayBtn" aria-label="前一天">‹</button>
+      <select id="dateSelect"></select>
+      <button class="icon-btn" id="nextDayBtn" aria-label="後一天">›</button>
+    </div>
+    <button class="toggle-btn" id="toggleZhBtn">隱藏中文</button>
+  </header>
+
+  <main id="app">
+    <div class="status-msg">載入中...</div>
+  </main>
+
+  <script>
+    let availableDates = [];
+    let currentIndex = 0;
+
+    const dateSelect = document.getElementById("dateSelect");
+    const prevDayBtn = document.getElementById("prevDayBtn");
+    const nextDayBtn = document.getElementById("nextDayBtn");
+    const toggleZhBtn = document.getElementById("toggleZhBtn");
+    const app = document.getElementById("app");
+
+    // 註冊 Service Worker (PWA)
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js").catch(() => {});
+    }
+
+    // 隱藏中文開關（記住偏好）
+    const savedHideZh = localStorage.getItem("hideZh") === "true";
+    if (savedHideZh) setHideZh(true);
+
+    function setHideZh(hide) {
+      document.body.classList.toggle("hide-zh", hide);
+      toggleZhBtn.classList.toggle("is-hidden", hide);
+      toggleZhBtn.textContent = hide ? "顯示中文" : "隱藏中文";
+      localStorage.setItem("hideZh", hide);
+      document.querySelectorAll(".zh-text.revealed").forEach(el => el.classList.remove("revealed"));
+    }
+
+    toggleZhBtn.addEventListener("click", () => {
+      setHideZh(!document.body.classList.contains("hide-zh"));
+    });
+
+    // 隱藏模式下，點擊單一中文句子可暫時顯示
+    app.addEventListener("click", (e) => {
+      if (document.body.classList.contains("hide-zh") && e.target.classList.contains("zh-text")) {
+        e.target.classList.toggle("revealed");
+      }
+    });
+
+    function articleClass(article) {
+      const a = (article || "").toLowerCase();
+      if (a === "der") return "art-der";
+      if (a === "die") return "art-die";
+      if (a === "das") return "art-das";
+      return "";
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderReviewBadge(isReview) {
+      return isReview ? `<span class="review-badge">複習</span>` : "";
+    }
+
+    function renderDay(data) {
+      let html = "";
+
+      // Podcast 播放器
+      if (data.podcasts && data.podcasts.length > 0) {
+        data.podcasts.forEach(p => {
+          html += `
+            <section class="card podcast-card">
+              <div class="podcast-label">${escapeHtml(p.show)}${p.duration ? " · " + escapeHtml(p.duration) : ""}</div>
+              <div class="podcast-title">${escapeHtml(p.title)}</div>
+              <audio controls preload="none" src="${escapeHtml(p.audio_url)}"></audio>
+            </section>
+          `;
+        });
+      }
+
+      // 新聞卡片
+      (data.articles || []).forEach(art => {
+        const keyPointsHtml = (art.key_points || []).map(kp => `
+          <li>
+            <div>${escapeHtml(kp.de)}</div>
+            <div class="zh-text">${escapeHtml(kp.zh)}</div>
+          </li>
+        `).join("");
+
+        const nounsHtml = (art.nouns || []).map(n => `
+          <div class="item">
+            <div class="item-head">
+              <div class="item-word"><span class="${articleClass(n.article)}">${escapeHtml(n.article)}</span> ${escapeHtml(n.word)}</div>
+              ${renderReviewBadge(n.is_review)}
+            </div>
+            <div class="item-forms">Pl. ${escapeHtml(n.plural)}</div>
+            <div class="zh-text">${escapeHtml(n.zh)}</div>
+            <div class="item-example-de">${escapeHtml(n.example_de)}</div>
+            <div class="zh-text">${escapeHtml(n.example_zh)}</div>
+          </div>
+        `).join("");
+
+        const verbsHtml = (art.verbs || []).map(v => `
+          <div class="item">
+            <div class="item-head">
+              <div class="item-word">${escapeHtml(v.infinitive)}</div>
+              ${renderReviewBadge(v.is_review)}
+            </div>
+            <div class="item-forms">${escapeHtml(v.forms)}</div>
+            <div class="zh-text">${escapeHtml(v.zh)}</div>
+            <div class="item-example-de">${escapeHtml(v.example_de)}</div>
+            <div class="zh-text">${escapeHtml(v.example_zh)}</div>
+          </div>
+        `).join("");
+
+        const adjHtml = (art.adjectives || []).map(a => `
+          <div class="item">
+            <div class="item-head">
+              <div class="item-word">${escapeHtml(a.word)}</div>
+              ${renderReviewBadge(a.is_review)}
+            </div>
+            ${a.forms ? `<div class="item-forms">${escapeHtml(a.forms)}</div>` : ""}
+            <div class="zh-text">${escapeHtml(a.zh)}</div>
+            <div class="item-example-de">${escapeHtml(a.example_de)}</div>
+            <div class="zh-text">${escapeHtml(a.example_zh)}</div>
+          </div>
+        `).join("");
+
+        const chunksHtml = (art.chunks || []).map(c => `
+          <div class="item">
+            <div class="item-head">
+              <div class="item-word">${escapeHtml(c.de)}</div>
+              ${renderReviewBadge(c.is_review)}
+            </div>
+            <div class="zh-text">${escapeHtml(c.zh)}</div>
+            <div class="item-example-de">${escapeHtml(c.example_de)}</div>
+            <div class="zh-text">${escapeHtml(c.example_zh)}</div>
+          </div>
+        `).join("");
+
+        const sentencesHtml = (art.article_sentences || []).map(s => `
+          <div class="item">
+            <div class="item-example-de" style="margin-top:0">${escapeHtml(s.de)}</div>
+            <div class="zh-text">${escapeHtml(s.zh)}</div>
+          </div>
+        `).join("");
+
+        html += `
+          <article class="card">
+            <span class="category-tag">${escapeHtml(art.category || "SRF")}</span>
+            <h2 class="article-title-de">${escapeHtml(art.title_de)}</h2>
+            <div class="zh-text">${escapeHtml(art.title_zh)}</div>
+
+            <p class="article-summary-de">${escapeHtml(art.summary_de)}</p>
+            <div class="zh-text">${escapeHtml(art.summary_zh)}</div>
+
+            ${keyPointsHtml ? `<div class="section-title">重點 Key Points</div><ul class="key-points">${keyPointsHtml}</ul>` : ""}
+            ${nounsHtml ? `<div class="section-title">名詞 Nomen</div><div class="item-list">${nounsHtml}</div>` : ""}
+            ${verbsHtml ? `<div class="section-title">動詞 Verben</div><div class="item-list">${verbsHtml}</div>` : ""}
+            ${adjHtml ? `<div class="section-title">形容詞 Adjektive</div><div class="item-list">${adjHtml}</div>` : ""}
+            ${chunksHtml ? `<div class="section-title">高頻組塊 Chunks</div><div class="item-list">${chunksHtml}</div>` : ""}
+            ${sentencesHtml ? `<div class="section-title">原文句子</div><div class="item-list">${sentencesHtml}</div>` : ""}
+
+            ${art.source_url ? `<a class="source-link" href="${escapeHtml(art.source_url)}" target="_blank" rel="noopener">閱讀 SRF 原文 ↗</a>` : ""}
+          </article>
+        `;
+      });
+
+      app.innerHTML = html || `<div class="status-msg">這一天沒有新聞資料。</div>`;
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+
+    async function loadDate(dateStr) {
+      app.innerHTML = `<div class="status-msg">載入 ${escapeHtml(dateStr)}...</div>`;
+      try {
+        const res = await fetch(`data/${dateStr}.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("Not found");
+        const data = await res.json();
+        renderDay(data);
+        updateNavButtons();
+      } catch {
+        app.innerHTML = `<div class="status-msg">無法載入 ${escapeHtml(dateStr)} 的資料。</div>`;
+      }
+    }
+
+    function updateNavButtons() {
+      // index 0 是最新日期
+      nextDayBtn.disabled = currentIndex <= 0;
+      prevDayBtn.disabled = currentIndex >= availableDates.length - 1;
+      dateSelect.value = availableDates[currentIndex];
+    }
+
+    dateSelect.addEventListener("change", () => {
+      currentIndex = availableDates.indexOf(dateSelect.value);
+      loadDate(availableDates[currentIndex]);
+    });
+
+    prevDayBtn.addEventListener("click", () => {
+      if (currentIndex < availableDates.length - 1) {
+        currentIndex++;
+        loadDate(availableDates[currentIndex]);
+      }
+    });
+
+    nextDayBtn.addEventListener("click", () => {
+      if (currentIndex > 0) {
+        currentIndex--;
+        loadDate(availableDates[currentIndex]);
+      }
+    });
+
+    async function init() {
+      try {
+        const res = await fetch(`data/index.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("index.json not found");
+        availableDates = await res.json();
+        if (!availableDates.length) {
+          app.innerHTML = `<div class="status-msg">目前還沒有任何資料。</div>`;
+          return;
+        }
+        dateSelect.innerHTML = availableDates
+          .map(d => `<option value="${escapeHtml(d)}">${escapeHtml(d)}</option>`)
+          .join("");
+        currentIndex = 0;
+        loadDate(availableDates[0]);
+      } catch {
+        app.innerHTML = `<div class="status-msg">找不到 data/index.json，請確認 GitHub Actions 已成功執行。</div>`;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

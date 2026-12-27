@@ -1,0 +1,9 @@
+{
+  "name": "SRF Daily German",
+  "short_name": "SRF 德文",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#1e293b",
+  "lang": "zh-Hant"
+}
