@@ -60,7 +60,7 @@ class ArticleAnalysis(BaseModel):
 
 # --- 2. 抓取 SRF 新聞與 Podcast RSS ---
 NEWS_RSS = "https://www.srf.ch/news/bnf/rss/1890"  # SRF Schweiz
-PODCAST_RSS = "https://www.srf.ch/feed/podcast/sd/68437574-4208-4f48-b55c-888c07232c14.xml"  # SRF heute morgen
+PODCAST_RSS = "https://www.srf.ch/feed/podcast/sd/179ababb-4b36-40b2-951d-92d5c207fe9f.xml"  # SRF heute morgen
 
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 
