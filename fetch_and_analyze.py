@@ -137,7 +137,7 @@ def deduplicate_items(items, key_prefix, key_field, history, today_str, min_keep
 def main():
     os.makedirs(DATA_DIR, exist_ok=True)
     today_str = datetime.date.today().isoformat()
-    client = genai.Client(api_key=os.environ["Gemini API Key news feed"])
+    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 
     podcasts = fetch_latest_podcast()
     news_items = fetch_top_news(limit=3)
