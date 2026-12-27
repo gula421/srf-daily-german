@@ -1,0 +1,33 @@
+name: Daily SRF German Digest
+
+on:
+  schedule:
+    - cron: '0 7 * * *'   # 每天 UTC 07:00 執行
+  workflow_dispatch:       # 允許在 GitHub 網頁上手動觸發測試
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch SRF news and run Gemini analysis
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python fetch_and_analyze.py
+
+      - name: Commit and push updated JSON files
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet || (git commit -m "Update SRF digest for $(date +%Y-%m-%d)" && git push)
