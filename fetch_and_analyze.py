@@ -5,6 +5,8 @@ import feedparser
 from pydantic import BaseModel
 from google import genai
 from google.genai import types
+import urllib.request
+from bs4 import BeautifulSoup
 
 # --- 1. 定義 Structured Output Schema ---
 class BilingualText(BaseModel):
@@ -60,19 +62,36 @@ class ArticleAnalysis(BaseModel):
 NEWS_RSS = "https://www.srf.ch/news/bnf/rss/1890"  # SRF Schweiz
 PODCAST_RSS = "https://www.srf.ch/feed/podcast/sd/68437574-4208-4f48-b55c-888c07232c14.xml"  # SRF heute morgen
 
+HEADERS = {"User-Agent": "Mozilla/5.0"}
+
 def fetch_latest_podcast():
     try:
         feed = feedparser.parse(PODCAST_RSS)
+        print(f"Podcast entries found: {len(feed.entries)}")
         if not feed.entries:
             return []
         entry = feed.entries[0]
         audio_url = ""
-        for link in entry.get("links", []):
-            if link.get("type", "").startswith("audio/"):
-                audio_url = link.get("href", "")
+
+        # 優先檢查 enclosures（標準 Podcast RSS 格式）
+        for enc in entry.get("enclosures", []):
+            url = enc.get("href") or enc.get("url", "")
+            if url:
+                audio_url = url
                 break
+
+        # 備援檢查 links
+        if not audio_url:
+            for link in entry.get("links", []):
+                href = link.get("href", "")
+                if link.get("type", "").startswith("audio/") or href.endswith(".mp3"):
+                    audio_url = href
+                    break
+
+        print(f"Podcast audio_url: {audio_url}")
         if not audio_url:
             return []
+
         return [{
             "show": "heute morgen",
             "title": entry.get("title", ""),
@@ -83,17 +102,37 @@ def fetch_latest_podcast():
         print(f"Podcast fetch error: {e}")
         return []
 
+def fetch_article_full_text(url, max_chars=3500):
+    """抓 SRF 新聞原文段落，讓 LLM 有完整內文可以挑經典用法與句子"""
+    try:
+        req = urllib.request.Request(url, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            html = resp.read().decode("utf-8", errors="ignore")
+        soup = BeautifulSoup(html, "html.parser")
+        paragraphs = [
+            p.get_text(" ", strip=True)
+            for p in soup.find_all("p")
+            if len(p.get_text(strip=True)) > 40  # 過濾掉導覽列與短按鈕文字
+        ]
+        full_text = "\n".join(paragraphs)
+        return full_text[:max_chars]
+    except Exception as e:
+        print(f"Article fetch error ({url}): {e}")
+        return ""
+
 def fetch_top_news(limit=3):
     feed = feedparser.parse(NEWS_RSS)
     articles = []
     for entry in feed.entries[:limit]:
+        link = entry.get("link", "")
+        full_text = fetch_article_full_text(link)
         articles.append({
             "title": entry.get("title", ""),
             "summary": entry.get("summary", ""),
-            "link": entry.get("link", "")
+            "full_text": full_text or entry.get("summary", ""),
+            "link": link
         })
     return articles
-
 
 # --- 3. 載入與更新單字歷史（去重邏輯） ---
 DATA_DIR = "data"
@@ -134,6 +173,13 @@ def deduplicate_items(items, key_prefix, key_field, history, today_str, min_keep
 
 
 # --- 4. 主程式 ---
+SYSTEM_INSTRUCTION = """你是一位專業的德文老師，服務的學生母語是台灣繁體中文，德文程度約在 B1–B2，目標是透過瑞士 SRF 新聞學習「新聞經典用字、道地句型與高頻組塊」。
+
+【語言硬性規定】
+1. 所有中文欄位（包含 zh、summary_zh、example_zh、title_zh）**必須 100% 使用台灣繁體中文**。
+2. 嚴格禁止出現任何簡體字（例如不可出現：信息、视频、通过、实现、经济、讨论、发展、认为、影响、提供、针对、相关、问题、变化、提高、应该、已经、这里、这个、们、个、与、为、对、会、来、说、这、学、读、听）。
+3. 詞彙請用台灣習慣用語（例如：「資訊」而非「信息」、「透過」而非「通过」、「提出」而非「推出」過度濫用）。"""
+
 def main():
     os.makedirs(DATA_DIR, exist_ok=True)
     today_str = datetime.date.today().isoformat()
@@ -147,22 +193,30 @@ def main():
 
     for idx, news in enumerate(news_items, start=1):
         prompt = f"""
-你是一位專業的德文老師，請整理以下這則瑞士 SRF 新聞給母語為繁體中文的學習者。
-要求：
-1. 提供精簡的德文摘要、繁體中文摘要，以及 2–3 個重點短句（key_points）。
-2. 挑選 5–7 個值得學的名詞（nouns）、5–7 個動詞（verbs）、3–4 個形容詞（adjectives）、3–4 個高頻組塊（chunks）。
-3. **非常重要**：每個名詞/動詞/形容詞/組塊的 example_de 與 example_zh，請造一個「日常生活最常用、最短且自然的句子」，不要照抄新聞長句。
-4. 動詞的 forms 寫法範例：stellt vor · stellte vor · hat vorgestellt。
-5. 形容詞的 forms 寫法範例：wichtiger · am wichtigsten（若無比較級留空字串）。
-6. article_sentences 則挑選 2–3 個原文裡最有代表性的句子。
+請深入閱讀以下這則瑞士 SRF 新聞原文，整理成適合 B1–B2 進階學習者的筆記：
+
+【內容要求】
+1. **摘要與重點**：提供精準的德文摘要（summary_de）、台灣繁體中文摘要（summary_zh），以及 3 個核心重點短句（key_points）。
+2. **挑選進階且經典的詞彙**（**避開 A1/A2 過於基礎的字**，如 machen, gehen, groß, Jahr, Land, Mensch 等）：
+   - `nouns`：5–7 個「新聞主題核心、具代表性的 B2–C1 名詞」（含定冠詞 der/die/das 與複數型）。
+   - `verbs`：5–7 個「新聞高頻、具搭配價值的動詞」（forms 格式：`stellt vor · stellte vor · hat vorgestellt`）。
+   - `adjectives`：3–4 個「有表達力、新聞常出現的形容詞」（forms 格式：`wichtiger · am wichtigsten`，無比較級則留空）。
+   - `chunks`：4–5 個「可以直接套用在口說或討論此主題的高頻組塊 / Nomen-Verb-Verbindungen」（例如：`zur Verfügung stehen`, `Kritik an etw. üben`, `eine Rolle spielen`）。
+3. **例句區分**：
+   - 每個單字／動詞／形容詞／組塊的 `example_de` 與 `example_zh`：請造一個**「簡短、自然、日常生活或職場討論最常用的句子」**，讓人可以直接背下來用。
+4. **原文經典句子 (`article_sentences`)**：
+   - 請從下方「新聞原文」中**原封不動挑選 3–5 個最有代表性、包含道地德文用法或經典結構的句子**（不要只挑平淡的陳述句），並附上準確的台灣繁體中文翻譯。
 
 新聞標題：{news['title']}
-新聞內容摘要：{news['summary']}
+新聞原文：
+{news['full_text']}
 """
+
         response = client.models.generate_content(
             model="gemini-3.5-flash-lite",
             contents=prompt,
             config=types.GenerateContentConfig(
+                system_instruction=SYSTEM_INSTRUCTION,
                 response_mime_type="application/json",
                 response_schema=ArticleAnalysis,
                 temperature=0.3,
