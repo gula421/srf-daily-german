@@ -330,6 +330,80 @@
       padding: 40px 16px;
       font-size: 15px;
     }
+
+    /* 已讀按鈕與連續紀錄樣式 */
+    .read-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .read-btn.done {
+      background: #16a34a;
+      border-color: #16a34a;
+      color: #fff;
+    }
+
+    .streak-panel {
+      display: none;
+      padding: 12px 10px 8px;
+      border-top: 1px solid var(--border);
+      background: #f8fafc;
+      border-radius: 10px;
+    }
+    .streak-panel.open { display: block; }
+
+    .streak-stats {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .streak-stats span {
+      color: #16a34a;
+      font-size: 16px;
+      margin: 0 2px;
+    }
+
+    .streak-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px;
+    }
+    .streak-day {
+      aspect-ratio: 1;
+      border-radius: 6px;
+      background: #e2e8f0;
+      color: #475569;
+      font-size: 11px;
+      font-weight: 600;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      line-height: 1.1;
+    }
+    .streak-day.done {
+      background: #16a34a;
+      color: #fff;
+    }
+    .streak-day.today {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
+    .streak-day.no-data {
+      opacity: 0.45;
+      cursor: default;
+    }
   </style>
 </head>
 <body>
@@ -341,8 +415,10 @@
         <button class="icon-btn" id="nextDayBtn" aria-label="後一天">›</button>
       </div>
       <div class="action-controls">
+        <button class="read-btn" id="markReadBtn" title="標記這天已讀">☐ 未讀</button>
+        <button class="icon-btn" id="streakToggleBtn" aria-label="閱讀紀錄" title="閱讀紀錄">🔥</button>
         <button class="icon-btn" id="searchToggleBtn" aria-label="搜尋歷史單字" title="搜尋過去單字">🔍</button>
-        <button class="pill-btn" id="exportAnkiBtn" title="匯出當天 Anki CSV">匯出 Anki</button>
+        <button class="pill-btn" id="exportAnkiBtn" title="匯出當天 Anki CSV">匯出</button>
         <button class="toggle-btn" id="toggleZhBtn">隱藏中文</button>
       </div>
     </div>
@@ -350,6 +426,14 @@
     <div class="search-panel" id="searchPanel">
       <input type="text" class="search-input" id="searchInput" placeholder="搜尋過去學過的原型字或組塊（例如：Vorschlag、stellen）..." />
       <div class="search-results" id="searchResults"></div>
+    </div>
+
+    <div class="streak-panel" id="streakPanel">
+      <div class="streak-stats">
+        <div>🔥 連續 <span id="streakCount">0</span> 天</div>
+        <div>✅ 累計 <span id="totalReadCount">0</span> 天</div>
+      </div>
+      <div class="streak-grid" id="streakGrid"></div>
     </div>
   </header>
 
@@ -705,6 +789,7 @@
       nextDayBtn.disabled = currentIndex <= 0;
       prevDayBtn.disabled = currentIndex >= availableDates.length - 1;
       dateSelect.value = availableDates[currentIndex];
+      updateReadUI();
     }
 
     dateSelect.addEventListener("change", () => {
@@ -746,6 +831,115 @@
     }
 
     init();
+    // --- 今日已讀打卡與連續紀錄表（localStorage） ---
+    const READ_KEY = "srf_read_dates";
+    const markReadBtn = document.getElementById("markReadBtn");
+    const streakToggleBtn = document.getElementById("streakToggleBtn");
+    const streakPanel = document.getElementById("streakPanel");
+    const streakCountEl = document.getElementById("streakCount");
+    const totalReadCountEl = document.getElementById("totalReadCount");
+    const streakGrid = document.getElementById("streakGrid");
+
+    function getReadSet() {
+      try {
+        return new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
+      } catch {
+        return new Set();
+      }
+    }
+
+    function saveReadSet(set) {
+      localStorage.setItem(READ_KEY, JSON.stringify([...set].sort()));
+    }
+
+    function getTodayStr() {
+      const d = new Date();
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    }
+
+    function calcStreak(readSet) {
+      let streak = 0;
+      const d = new Date();
+      // 若今天還沒打卡，但昨天有，仍視為延續中的 streak
+      const todayStr = getTodayStr();
+      if (!readSet.has(todayStr)) {
+        d.setDate(d.getDate() - 1);
+      }
+      while (true) {
+        const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+        if (readSet.has(key)) {
+          streak++;
+          d.setDate(d.getDate() - 1);
+        } else {
+          break;
+        }
+      }
+      return streak;
+    }
+
+    function updateReadUI() {
+      const readSet = getReadSet();
+      const currentDate = availableDates[currentIndex];
+      const isDone = currentDate && readSet.has(currentDate);
+
+      markReadBtn.classList.toggle("done", isDone);
+      markReadBtn.textContent = isDone ? "✓ 已讀" : "☐ 未讀";
+
+      streakCountEl.textContent = calcStreak(readSet);
+      totalReadCountEl.textContent = readSet.size;
+
+      // 產生最近 28 天格子
+      const todayStr = getTodayStr();
+      const cells = [];
+      for (let i = 27; i >= 0; i--) {
+        const d = new Date();
+        d.setDate(d.getDate() - i);
+        const dateStr = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+        const hasData = availableDates.includes(dateStr);
+        const done = readSet.has(dateStr);
+        const cls = [
+          "streak-day",
+          done ? "done" : "",
+          dateStr === todayStr ? "today" : "",
+          !hasData ? "no-data" : ""
+        ].filter(Boolean).join(" ");
+        const label = `${d.getMonth() + 1}/${d.getDate()}`;
+        cells.push(`<div class="${cls}" data-date="${dateStr}" title="${dateStr}">${label}</div>`);
+      }
+      streakGrid.innerHTML = cells.join("");
+    }
+
+    markReadBtn.addEventListener("click", () => {
+      const currentDate = availableDates[currentIndex];
+      if (!currentDate) return;
+      const readSet = getReadSet();
+      if (readSet.has(currentDate)) {
+        readSet.delete(currentDate);
+      } else {
+        readSet.add(currentDate);
+      }
+      saveReadSet(readSet);
+      updateReadUI();
+    });
+
+    streakToggleBtn.addEventListener("click", () => {
+      streakPanel.classList.toggle("open");
+      if (streakPanel.classList.contains("open")) {
+        searchPanel.classList.remove("open");
+        updateReadUI();
+      }
+    });
+
+    streakGrid.addEventListener("click", (e) => {
+      const cell = e.target.closest(".streak-day");
+      if (!cell || cell.classList.contains("no-data")) return;
+      const idx = availableDates.indexOf(cell.dataset.date);
+      if (idx !== -1) {
+        currentIndex = idx;
+        loadDate(availableDates[currentIndex]);
+        streakPanel.classList.remove("open");
+      }
+    });
   </script>
 </body>
 </html>
