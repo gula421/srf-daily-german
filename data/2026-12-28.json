@@ -1,0 +1,558 @@
+{
+  "date": "2026-12-28",
+  "podcasts": [
+    {
+      "show": "heute morgen",
+      "title": "US-Militär greift Ziele in Kuba an",
+      "duration": "631",
+      "audio_url": "https://download-media.srf.ch/world/audio/HeuteMorgen_radio/2026/12/HeuteMorgen_radio_AUDI20261228_NR_0061_413a31865cee46cd9a5c880056926729.mp3?d=ap&assetId=eb875311-9a30-3511-8279-7ffb6e499c68"
+    }
+  ],
+  "articles": [
+    {
+      "id": "srf-2026-12-28-01",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/masernausbruch-in-basel-bag-wenige-masernfaelle-fuehren-zu-erheblichem-aufwand",
+      "title_de": "Masernausbruch in Basel: BAG warnt vor erheblichem Aufwand bei wenigen Fällen",
+      "title_zh": "巴塞爾麻疹爆發：瑞士聯邦衛生局警告少數病例即引發大量後續處置工作",
+      "summary_de": "Nach drei gemeldeten Masernfällen in den Kantonen Basel-Stadt und Basel-Landschaft mussten 73 Personen in Quarantäne. Das BAG betont, dass selbst wenige Fälle wegen hoher Ansteckungsgefahr und aufwendiger Kontaktverfolgung zu grossem Aufwand für die Gesundheitsbehörden führen.",
+      "summary_zh": "在巴塞爾城市州與巴塞爾鄉村州通報三起麻疹病例後，共有 73 人接受隔離。瑞士聯邦公共衛生局強調，由於高度傳染性與繁重的接觸者追蹤工作，即使只有極少數病例，也會給衛生主管機關帶來巨大的處置負擔。",
+      "key_points": [
+        {
+          "de": "Wenige Masernfälle können durch aufwendige Kontaktverfolgung hohe Ressourcen verlangen.",
+          "zh": "極少數的麻疹病例便可能因繁重的接觸者追蹤而消耗大量資源。"
+        },
+        {
+          "de": "Trotz hoher Durchimpfungsquote sind lokale Ausbrüche durch importierte Fälle jederzeit möglich.",
+          "zh": "儘管疫苗接種率很高，但因境外移入病例，局部疫情仍可能隨時爆發。"
+        },
+        {
+          "de": "Masern sind hochansteckend und können zu schweren gesundheitlichen Komplikationen führen.",
+          "zh": "麻疹具有高度傳染性，且可能引發嚴重的健康併發症。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "der",
+          "word": "Aufwand",
+          "plural": "die Aufwände",
+          "zh": "處置工作、成本、精力投入",
+          "example_de": "Der administrative Aufwand für dieses Projekt ist sehr hoch.",
+          "example_zh": "這個專案的行政處置成本非常高。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Quarantäne",
+          "plural": "die Quarantänen",
+          "zh": "隔離",
+          "example_de": "Nach dem Kontakt mit dem Virus musste er zwei Wochen in Quarantäne.",
+          "example_zh": "在接觸病毒後，他必須進行兩週的隔離。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Durchimpfungsquote",
+          "plural": "die Durchimpfungsquoten",
+          "zh": "疫苗接種率",
+          "example_de": "Eine hohe Durchimpfungsquote schützt die gesamte Bevölkerung.",
+          "example_zh": "高疫苗接種率能保護全體群眾。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Komplikation",
+          "plural": "die Komplikationen",
+          "zh": "併發症",
+          "example_de": "Bei einer schweren Grippe können unerwartete Komplikationen auftreten.",
+          "example_zh": "罹患嚴重流感時可能會出現意料之外的併發症。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Impflücke",
+          "plural": "die Impflücken",
+          "zh": "疫苗接種漏洞（防護漏洞）",
+          "example_de": "Behörden versuchen, bestehende Impflücken schnell zu schliessen.",
+          "example_zh": "主管機關正努力快速補強現有的疫苗接種漏洞。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "einschleppen",
+          "forms": "schleppt ein · schleppte ein · hat eingeschleppt",
+          "zh": "移入、帶入（疾病或外來物）",
+          "example_de": "Das Virus wurde wahrscheinlich aus dem Ausland eingeschleppt.",
+          "example_zh": "該病毒很可能是從國外移入的。",
+          "is_review": false
+        },
+        {
+          "infinitive": "zirkulieren",
+          "forms": "zirkuliert · zirkulierte · ist zirkuliert",
+          "zh": "傳播、流傳、循環",
+          "example_de": "Das Falschgerücht zirkulierte tagelang in den sozialen Medien.",
+          "example_zh": "這則不實謠言在社群媒體上流傳了好幾天。",
+          "is_review": false
+        },
+        {
+          "infinitive": "begeben",
+          "forms": "begibt sich · begab sich · hat sich begeben",
+          "zh": "前往、進入（某種狀態）",
+          "example_de": "Aus Sicherheitsgründen begaben sich alle Kontaktpersonen in Isolation.",
+          "example_zh": "基於安全考量，所有接觸者皆自主進行隔離。",
+          "is_review": false
+        },
+        {
+          "infinitive": "ausführen",
+          "forms": "führt aus · führte aus · hat ausgeführt",
+          "zh": "詳細說明、闡述",
+          "example_de": "Der Sprecher führte die neuen Richtlinien im Detail aus.",
+          "example_zh": "發言人詳細說明了新的指導方針。",
+          "is_review": false
+        },
+        {
+          "infinitive": "aussetzen",
+          "forms": "setzt aus · setzte aus · hat ausgesetzt",
+          "zh": "使遭受、暴露於",
+          "example_de": "Niemand sollte ungeschützt der prallen Sonne ausgesetzt sein.",
+          "example_zh": "任何人都不應該在毫無防護的情況下暴曬於烈日之下。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "erheblich",
+          "forms": "erheblicher · am erheblichsten",
+          "zh": "相當大的、顯著的",
+          "example_de": "Der Ausfall führte zu erheblichen finanziellen Verlusten.",
+          "example_zh": "這次故障導致了相當大的財務損失。",
+          "is_review": false
+        },
+        {
+          "word": "hochansteckend",
+          "forms": "",
+          "zh": "高度傳染性的",
+          "example_de": "Masern sind eine hochansteckende Krankheitsform.",
+          "example_zh": "麻疹是一種具有高度傳染性的疾病形態。",
+          "is_review": false
+        },
+        {
+          "word": "endemisch",
+          "forms": "",
+          "zh": "地方性的、風土性的",
+          "example_de": "Manche Krankheiten sind in tropischen Regionen endemisch.",
+          "example_zh": "某些疾病在熱帶地區屬於地方性流行病。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Drei Masernfälle wurden am 15. Dezember in den Kantonen Basel-Stadt und Basel-Landschaft bekannt.",
+          "zh": "12 月 15 日，巴塞爾城市州與巴塞爾鄉村州通報了三起麻疹病例。"
+        },
+        {
+          "de": "Wichtig sei in einem solchen Fall eine rasche Umsetzung von Massnahmen, wie dies die betroffenen Kantone gemacht hätten, teilte das BAG auf Anfrage der Nachrichtenagentur Keystone-SDA hin mit.",
+          "zh": "瑞士聯邦公共衛生局在回應新聞通訊社 Keystone-SDA 的詢問時表示，在此類情況下，迅速實施防疫措施至關重要，正如受影響的各州所做的那樣。"
+        },
+        {
+          "de": "Solange das Virus aber in anderen Ländern zirkuliere, könne es eingeschleppt werden und insbesondere dort zu Ausbrüchen führen, wo Impflücken bestünden.",
+          "zh": "然而只要該病毒仍存在於其他國家傳播，就可能被帶入本國，特別是在存在疫苗接種漏洞的地方引發爆發。"
+        },
+        {
+          "de": "In Quarantäne müssen Personen, die einem Maserninfektionsrisiko ausgesetzt waren, nicht gegen Masern geimpft sind oder die Krankheit nicht bereits durchgemacht haben.",
+          "zh": "凡是曾暴露於麻疹感染風險中、未接種過麻疹疫苗且先前未曾患過此病的人員，均必須接受隔離。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "in Quarantäne müssen",
+          "zh": "必須進行隔離",
+          "example_de": "Nach der Auslandsreise musste die gesamte Familie in Quarantäne.",
+          "example_zh": "出國旅遊回來後，全家人都必須進行隔離。",
+          "is_review": false
+        },
+        {
+          "de": "Kontaktverfolgung durchführen",
+          "zh": "進行接觸者追蹤",
+          "example_de": "Die Gesundheitsbehörde muss schnell eine Kontaktverfolgung durchführen.",
+          "example_zh": "衛生主管機關必須快速進行接觸者追蹤。",
+          "is_review": false
+        },
+        {
+          "de": "einem Risiko ausgesetzt sein",
+          "zh": "面臨風險 / 暴露於風險中",
+          "example_de": "Ungeimpfte Personen sind einem höheren Infektionsrisiko ausgesetzt.",
+          "example_zh": "未接種疫苗的人士面臨著更高的感染風險。",
+          "is_review": false
+        },
+        {
+          "de": "eine Krankheit durchmachen",
+          "zh": "經歷過/罹患過某疾病",
+          "example_de": "Wer die Windpocken bereits durchgemacht hat, ist meist immun.",
+          "example_zh": "已經得過水痘的人通常具備免疫力。",
+          "is_review": false
+        }
+      ]
+    },
+    {
+      "id": "srf-2026-12-28-02",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/dialog/saunakultur-nackt-oder-bedeckt-der-sauna-roestigraben-in-der-schweiz",
+      "title_de": "Saunakultur – Nackt oder bedeckt? Der Sauna-Röstigraben in der Schweiz",
+      "title_zh": "三溫暖文化：裸體還是遮蓋？瑞士的「三溫暖 rösti 鴻溝」",
+      "summary_de": "In der Schweiz gibt es einen deutlichen Unterschied bei der Saunakultur: Während in der Deutschschweiz das Nacktsaunen dominiert, bevorzugen Menschen in der Westschweiz meist Badekleidung. Experten führen dies auf unterschiedliche historische Entwicklungen der Freikörperkultur zurück.",
+      "summary_zh": "瑞士在三溫暖文化上有顯著差異：德語區民眾傾向裸體入浴，而法語區民眾則多偏好穿著泳裝。專家指出，這源於各地對「自由身體文化」（FKK）歷史發展的不同背景。",
+      "key_points": [
+        {
+          "de": "Die Saunakultur unterscheidet sich stark zwischen der Deutschschweiz und der Romandie.",
+          "zh": "瑞士德語區與法語區之間的三溫暖文化存在巨大差異。"
+        },
+        {
+          "de": "Historische Bewegungen wie die Lebensreform haben die Nacktsauna in der Deutschschweiz geprägt.",
+          "zh": "生活改革運動等歷史因素，形塑了德語區的裸體三溫暖習慣。"
+        },
+        {
+          "de": "Trotz kultureller Unterschiede bieten heute immer mehr Thermen flexible Lösungen für beide Vorlieben an.",
+          "zh": "儘管存在文化差異，如今越來越多溫泉設施提供靈活方案，滿足不同偏好。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "die",
+          "word": "Freikörperkultur",
+          "plural": "die Freikörperkulturen",
+          "zh": "自由身體文化（FKK）",
+          "example_de": "Die Freikörperkultur hat in Deutschland eine lange Tradition.",
+          "example_zh": "自由身體文化在德國擁有悠久的傳統。",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Missverständnis",
+          "plural": "die Missverständnisse",
+          "zh": "誤解",
+          "example_de": "Es kam zu einem Missverständnis wegen der unterschiedlichen Regeln.",
+          "example_zh": "由於規則不同，導致了一場誤解。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Anekdote",
+          "plural": "die Anekdoten",
+          "zh": "軼事、趣聞",
+          "example_de": "Das ist keine bloße Anekdote, sondern ein echtes kulturelles Phänomen.",
+          "example_zh": "這不僅僅是一則軼事，而是一個真實的文化現象。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Vorzug",
+          "plural": "die Vorzüge",
+          "zh": "優點、好處",
+          "example_de": "Er erklärte den Gästen die Vorzüge des Nacktsaunierens.",
+          "example_zh": "他向客人解釋了裸體三溫暖的好處。",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Umfeld",
+          "plural": "die Umfelder",
+          "zh": "環境、社交圈",
+          "example_de": "Unser soziales Umfeld prägt unsere Gewohnheiten stark.",
+          "example_zh": "我們的社交環境深刻地影響了我們的習慣。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "bevorzugen",
+          "forms": "bevorzugt · bevorzugte · hat bevorzugt",
+          "zh": "偏好",
+          "example_de": "Ich bevorzuge es, im Sommer in die Berge zu fahren.",
+          "example_zh": "我偏好在夏天去山區旅遊。",
+          "is_review": false
+        },
+        {
+          "infinitive": "etw. anstarren",
+          "forms": "starrt an · starrte an · hat angestarrt",
+          "zh": "盯著看（帶有不禮貌意味）",
+          "example_de": "Man sollte andere Leute nicht böse anstarren.",
+          "example_zh": "人不應該惡狠狠地盯著別人看。",
+          "is_review": false
+        },
+        {
+          "infinitive": "kündigen",
+          "forms": "kündigt · kündigte · hat gekündigt",
+          "zh": "解約、辭職",
+          "example_de": "Die Kunden drohten, ihre Abonnements zu kündigen.",
+          "example_zh": "顧客威脅要取消他們的訂閱服務。",
+          "is_review": false
+        },
+        {
+          "infinitive": "etw. heranziehen",
+          "forms": "zieht heran · zog heran · hat herangezogen",
+          "zh": "引用、運用（作為證據或解釋）",
+          "example_de": "Man kann nicht einfach die Religion als Erklärung heranziehen.",
+          "example_zh": "不能單純引用宗教作為解釋。",
+          "is_review": false
+        },
+        {
+          "infinitive": "etw. spiegeln",
+          "forms": "spiegelt · spiegelte · hat gespiegelt",
+          "zh": "反映",
+          "example_de": "Diese Unterschiede spiegeln sich in der Sprache wider.",
+          "example_zh": "這些差異反映在語言之中。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "textilfrei",
+          "forms": "textilfreier · am textilfreiesten",
+          "zh": "無紡織物的（即裸體的）",
+          "example_de": "In diesem Bereich ist textilfreies Saunieren Pflicht.",
+          "example_zh": "在這個區域，裸體三溫暖是強制規定的。",
+          "is_review": false
+        },
+        {
+          "word": "gesundheitsfördernd",
+          "forms": "gesundheitsfördernder · am gesundheitsförderndsten",
+          "zh": "促進健康的",
+          "example_de": "Regelmäßige Bewegung ist sehr gesundheitsfördernd.",
+          "example_zh": "規律運動非常促進健康。",
+          "is_review": false
+        },
+        {
+          "word": "etabliert",
+          "forms": "etablierter · am etabliertesten",
+          "zh": "已確立的、成熟的",
+          "example_de": "Diese Methode ist in der Branche bereits fest etabliert.",
+          "example_zh": "這種方法在業界已經相當成熟。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Mehr als die Hälfte der Deutschschweizerinnen und Deutschschweizer setzt sich bevorzugt nackt in die Sauna.",
+          "zh": "超過半數的瑞士德語區民眾傾向裸體進入三溫暖。"
+        },
+        {
+          "de": "Das kann zu Missverständnissen führen.",
+          "zh": "這可能會導致誤解。"
+        },
+        {
+          "de": "Ich wäre vorsichtig, einfache Erklärungen wie Tradition, Religion oder Umgangsformen mit dem Körper in der lateinischen Schweiz zu schnell heranzuziehen.",
+          "zh": "對於過快將傳統、宗教或拉丁語系瑞士對身體的禮儀等簡單解釋拿來運用，我會持保留態度。"
+        },
+        {
+          "de": "Für Saunameister Agica Hrncic steht im Vordergrund, dass die Menschen überhaupt den Weg in die Sauna finden.",
+          "zh": "對三溫暖大師 Agica Hrncic 而言，最重要的是人們願意踏進三溫暖。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "etw. in den Vordergrund stellen",
+          "zh": "將某事置於首位 / 重視某事",
+          "example_de": "Wir stellen die Qualität unserer Arbeit in den Vordergrund.",
+          "example_zh": "我們將工作品質視為首要任務。",
+          "is_review": false
+        },
+        {
+          "de": "sich ein Bild von etw. machen",
+          "zh": "對某事形成看法 / 了解某事",
+          "example_de": "Man sollte sich ein eigenes Bild von der Situation machen.",
+          "example_zh": "人應該對當前局勢形成自己的看法。",
+          "is_review": false
+        },
+        {
+          "de": "bis zu einem gewissen Grad",
+          "zh": "在某種程度上",
+          "example_de": "Das stimmt bis zu einem gewissen Grad.",
+          "example_zh": "這在某種程度上是正確的。",
+          "is_review": false
+        },
+        {
+          "de": "sich in etw. wagen",
+          "zh": "鼓起勇氣嘗試某事",
+          "example_de": "Er hat sich endlich in die Nacktsauna gewagt.",
+          "example_zh": "他終於鼓起勇氣嘗試了裸體三溫暖。",
+          "is_review": false
+        }
+      ]
+    },
+    {
+      "id": "srf-2026-12-28-03",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/neuer-trainer-des-fc-aarau-giorgio-contini-wir-sprechen-nicht-mehr-vom-aufstieg",
+      "title_de": "Neuer Trainer des FC Aarau – Giorgio Contini: «Wir sprechen nicht mehr vom Aufstieg»",
+      "title_zh": "阿勞足球俱樂部新教練——喬治·孔蒂尼：「我們不再談論升級了」",
+      "summary_de": "Giorgio Contini übernimmt das Traineramt beim FC Aarau. Nach einer schwierigen Hinrunde liegt der Fokus des neuen Trainers nicht auf dem Aufstieg, sondern primär auf dem Ligaerhalt.",
+      "summary_zh": "喬治·孔蒂尼接任阿勞足球俱樂部教練職位。在經歷了艱難的上半賽季後，這位新教練的重心不在於升級，而是優先確保留在聯賽中。",
+      "key_points": [
+        {
+          "de": "Giorgio Contini ist der neue Trainer des FC Aarau.",
+          "zh": "喬治·孔蒂尼是阿勞足球俱樂部的新教練。"
+        },
+        {
+          "de": "Das kurzfristige Ziel ist der Ligaerhalt, nicht der Aufstieg.",
+          "zh": "短期目標是保級，而非升級。"
+        },
+        {
+          "de": "Contini bringt viel Erfahrung aus verschiedenen Schweizer Vereinen mit.",
+          "zh": "孔蒂尼帶來了在瑞士各球會累積的豐富經驗。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "der",
+          "word": "Ligaerhalt",
+          "plural": "Ligaerhalte",
+          "zh": "保級（留在聯賽中）",
+          "example_de": "Der Ligaerhalt hat in dieser Saison oberste Priorität.",
+          "example_zh": "保級是本賽季的首要任務。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Clubführung",
+          "plural": "Clubführungen",
+          "zh": "球會管理層",
+          "example_de": "Die Clubführung hat sich zu einer Krisensitzung getroffen.",
+          "example_zh": "球會管理層召開了緊急會議。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Vorsprung",
+          "plural": "Vorsprünge",
+          "zh": "領先優勢",
+          "example_de": "Der Vorsprung auf den zweiten Platz ist leider geschmolzen.",
+          "example_zh": "與第二名的領先優勢遺憾地縮小了。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Vergangenheit",
+          "plural": "Vergangenheiten",
+          "zh": "過去",
+          "example_de": "Man sollte die Fehler der Vergangenheit nicht wiederholen.",
+          "example_zh": "我們不應該重蹈過去的覆轍。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "ersetzen",
+          "forms": "ersetzt · ersetzte · hat ersetzt",
+          "zh": "替換、取代",
+          "example_de": "Er ersetzt den verletzten Spieler in der zweiten Halbzeit.",
+          "example_zh": "他在下半場替換了受傷的球員。",
+          "is_review": false
+        },
+        {
+          "infinitive": "schmelzen",
+          "forms": "schmilzt · schmolz · ist geschmolzen",
+          "zh": "融化、縮減",
+          "example_de": "Die Hoffnung auf einen Sieg ist schnell geschmolzen.",
+          "example_zh": "獲勝的希望很快就破滅了。",
+          "is_review": false
+        },
+        {
+          "infinitive": "reizen",
+          "forms": "reizt · reizte · hat gereizt",
+          "zh": "吸引、引起興趣",
+          "example_de": "Die neue Aufgabe reizt mich sehr.",
+          "example_zh": "這項新任務非常吸引我。",
+          "is_review": false
+        },
+        {
+          "infinitive": "planen",
+          "forms": "plant · plante · hat geplant",
+          "zh": "計畫",
+          "example_de": "Wir haben für das nächste Jahr eine Reise geplant.",
+          "example_zh": "我們計畫明年去旅行。",
+          "is_review": false
+        },
+        {
+          "infinitive": "zählen",
+          "forms": "zählt · zählte · hat gezählt",
+          "zh": "計算、重要",
+          "example_de": "Am Ende zählt nur das Ergebnis.",
+          "example_zh": "最後只有結果才是最重要的。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "kriselnd",
+          "forms": "kriselnder · am kriselndsten",
+          "zh": "陷入危機的",
+          "example_de": "Der kriselnde Verein sucht dringend nach neuen Lösungen.",
+          "example_zh": "這家陷入危機的球會正急於尋找新的解決方案。",
+          "is_review": false
+        },
+        {
+          "word": "attraktiv",
+          "forms": "attraktiver · am attraktivsten",
+          "zh": "有吸引力的",
+          "example_de": "Die Mannschaft spielt einen sehr attraktiven Fussball.",
+          "example_zh": "這支球隊踢出的足球非常有觀賞性。",
+          "is_review": false
+        },
+        {
+          "word": "konsequent",
+          "forms": "konsequenter · am konsequentesten",
+          "zh": "堅持不懈的、前後一致的",
+          "example_de": "Man muss bei der Arbeit konsequent bleiben.",
+          "example_zh": "工作時必須保持前後一致、堅持到底。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Contini scheint auf dem Papier der richtige Mann für die kriselnden Aargauer zu sein.",
+          "zh": "從紙面數據來看，孔蒂尼似乎是拯救陷入危機的阿爾高球隊的正確人選。"
+        },
+        {
+          "de": "Wir sprechen nicht mehr von einem Aufstieg, der mal geplant war.",
+          "zh": "我們不再談論曾經計畫過的升級了。"
+        },
+        {
+          "de": "Da muss man ruhig und konsequent bleiben.",
+          "zh": "在這種情況下，必須保持冷靜並堅持到底。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "etw. in Anspruch nehmen",
+          "zh": "使用、利用某物",
+          "example_de": "Wir können diese Dienstleistung jederzeit in Anspruch nehmen.",
+          "example_zh": "我們可以隨時使用這項服務。",
+          "is_review": false
+        },
+        {
+          "de": "sich einer Herausforderung stellen",
+          "zh": "面對一項挑戰",
+          "example_de": "Er ist bereit, sich dieser neuen Herausforderung zu stellen.",
+          "example_zh": "他準備好面對這項新挑戰了。",
+          "is_review": false
+        },
+        {
+          "de": "etw. im Nachhinein erfahren",
+          "zh": "事後才得知某事",
+          "example_de": "Ich habe erst im Nachhinein von der Änderung erfahren.",
+          "example_zh": "我事後才得知這項變更。",
+          "is_review": false
+        },
+        {
+          "de": "auf dem Papier",
+          "zh": "理論上、從表面上看",
+          "example_de": "Auf dem Papier sieht der Plan sehr gut aus.",
+          "example_zh": "理論上這個計畫看起來很不錯。",
+          "is_review": false
+        }
+      ]
+    }
+  ]
+}

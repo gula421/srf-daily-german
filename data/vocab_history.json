@@ -177,7 +177,7 @@
   },
   "N:Herausforderung": {
     "first_seen": "2026-12-27",
-    "count": 2
+    "count": 3
   },
   "N:Wassermangel": {
     "first_seen": "2026-12-27",
@@ -449,6 +449,206 @@
   },
   "C:einen Kompromiss vorschlagen": {
     "first_seen": "2026-12-27",
+    "count": 1
+  },
+  "N:Aufwand": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "N:Quarantäne": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "N:Durchimpfungsquote": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "N:Komplikation": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "N:Impflücke": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "V:einschleppen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "V:zirkulieren": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "V:begeben": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "V:ausführen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "V:aussetzen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "A:erheblich": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "A:hochansteckend": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "A:endemisch": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "C:in Quarantäne müssen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "C:Kontaktverfolgung durchführen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "C:einem Risiko ausgesetzt sein": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "C:eine Krankheit durchmachen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "N:Freikörperkultur": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "N:Missverständnis": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "N:Anekdote": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "N:Vorzug": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "N:Umfeld": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "V:bevorzugen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "V:etw. anstarren": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "V:kündigen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "V:etw. heranziehen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "V:etw. spiegeln": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "A:textilfrei": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "A:gesundheitsfördernd": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "A:etabliert": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "C:etw. in den Vordergrund stellen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "C:sich ein Bild von etw. machen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "C:bis zu einem gewissen Grad": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "C:sich in etw. wagen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "N:Ligaerhalt": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "N:Clubführung": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "N:Vorsprung": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "N:Vergangenheit": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "V:ersetzen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "V:schmelzen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "V:reizen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "V:planen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "V:zählen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "A:kriselnd": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "A:attraktiv": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "A:konsequent": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "C:etw. in Anspruch nehmen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "C:sich einer Herausforderung stellen": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "C:etw. im Nachhinein erfahren": {
+    "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "C:auf dem Papier": {
+    "first_seen": "2026-12-28",
     "count": 1
   }
 }
