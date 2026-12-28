@@ -1,12 +1,13 @@
 import os
 import json
+import time
 import datetime
+import urllib.request
 import feedparser
+from bs4 import BeautifulSoup
 from pydantic import BaseModel
 from google import genai
 from google.genai import types
-import urllib.request
-from bs4 import BeautifulSoup
 
 # --- 1. 定義 Structured Output Schema ---
 class BilingualText(BaseModel):
@@ -60,13 +61,15 @@ class ArticleAnalysis(BaseModel):
 
 # --- 2. 抓取 SRF 新聞與 Podcast RSS ---
 NEWS_RSS = "https://www.srf.ch/news/bnf/rss/1890"  # SRF Schweiz
-PODCAST_RSS = "https://www.srf.ch/feed/podcast/sd/179ababb-4b36-40b2-951d-92d5c207fe9f.xml"  # SRF heute morgen
-
+PODCAST_RSS = "https://www.srf.ch/feed/podcast/sd/179ababb-4b36-40b2-951d-92d5c207fe9f.xml"
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 
 def fetch_latest_podcast():
     try:
-        feed = feedparser.parse(PODCAST_RSS)
+        req = urllib.request.Request(PODCAST_RSS, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            xml_data = resp.read()
+        feed = feedparser.parse(xml_data)
         print(f"Podcast entries found: {len(feed.entries)}")
         if not feed.entries:
             return []
@@ -112,7 +115,7 @@ def fetch_article_full_text(url, max_chars=3500):
         paragraphs = [
             p.get_text(" ", strip=True)
             for p in soup.find_all("p")
-            if len(p.get_text(strip=True)) > 40  # 過濾掉導覽列與短按鈕文字
+            if len(p.get_text(strip=True)) > 40
         ]
         full_text = "\n".join(paragraphs)
         return full_text[:max_chars]
@@ -133,6 +136,7 @@ def fetch_top_news(limit=3):
             "link": link
         })
     return articles
+
 
 # --- 3. 載入與更新單字歷史（去重邏輯） ---
 DATA_DIR = "data"
@@ -165,7 +169,6 @@ def deduplicate_items(items, key_prefix, key_field, history, today_str, min_keep
             item["is_review"] = False
             fresh.append(item)
 
-    # 如果新字太少，保留最多 min_keep 個舊字作為複習
     if len(fresh) < min_keep and reviews:
         needed = min_keep - len(fresh)
         fresh.extend(reviews[:needed])
@@ -178,16 +181,28 @@ SYSTEM_INSTRUCTION = """你是一位專業的德文老師，服務的學生母�
 【語言硬性規定】
 1. 所有中文欄位（包含 zh、summary_zh、example_zh、title_zh）**必須 100% 使用台灣繁體中文**。
 2. 嚴格禁止出現任何簡體字（例如不可出現：信息、视频、通过、实现、经济、讨论、发展、认为、影响、提供、针对、相关、问题、变化、提高、应该、已经、这里、这个、们、个、与、为、对、会、来、说、这、学、读、听）。
-3. 詞彙請用台灣習慣用語（例如：「資訊」而非「信息」、「透過」而非「通过」、「提出」而非「推出」過度濫用）。"""
+3. 詞彙請用台灣習慣用語（例如：「資訊」而非「信息」、「透過」而非「通过」）。"""
 
 def main():
+    api_key = os.environ.get("GEMINI_API_KEY")
+    if not api_key:
+        raise ValueError(
+            "找不到 GEMINI_API_KEY！請確認環境變數或 GitHub Secret 已設定。"
+        )
+
     os.makedirs(DATA_DIR, exist_ok=True)
     today_str = datetime.date.today().isoformat()
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    client = genai.Client(api_key=api_key)
 
     podcasts = fetch_latest_podcast()
     news_items = fetch_top_news(limit=3)
     vocab_history = load_json(HISTORY_FILE, {})
+
+    candidate_models = [
+        "gemini-3.5-flash-lite",
+        "gemini-2.5-flash-lite",
+        "gemini-2.0-flash",
+    ]
 
     analyzed_articles = []
 
@@ -205,26 +220,48 @@ def main():
 3. **例句區分**：
    - 每個單字／動詞／形容詞／組塊的 `example_de` 與 `example_zh`：請造一個**「簡短、自然、日常生活或職場討論最常用的句子」**，讓人可以直接背下來用。
 4. **原文經典句子 (`article_sentences`)**：
-   - 請從下方「新聞原文」中**原封不動挑選 3–5 個最有代表性、包含道地德文用法或經典結構的句子**（不要只挑平淡的陳述句），並附上準確的台灣繁體中文翻譯。
+   - 請從下方「新聞原文」中**原封不動挑選 3–5 個最有代表性、包含道地德文用法或經典結構的句子**，並附上準確的台灣繁體中文翻譯。
 
 新聞標題：{news['title']}
 新聞原文：
 {news['full_text']}
 """
+        response = None
+        last_err = None
 
-        response = client.models.generate_content(
-            model="gemini-3.5-flash-lite",
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                system_instruction=SYSTEM_INSTRUCTION,
-                response_mime_type="application/json",
-                response_schema=ArticleAnalysis,
-                temperature=0.3,
-            ),
-        )
+        for model_name in candidate_models:
+            try:
+                print(f"[{idx}/{len(news_items)}] 嘗試使用模型：{model_name}")
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        system_instruction=SYSTEM_INSTRUCTION,
+                        response_mime_type="application/json",
+                        response_schema=ArticleAnalysis,
+                        temperature=0.3,
+                    ),
+                )
+                print(f"[{idx}/{len(news_items)}] 成功：{model_name}")
+                break
+            except Exception as e:
+                last_err = e
+                err_str = str(e)
+                if "404" in err_str:
+                    print(f"模型 {model_name} 不可用 (404)，直接切換下一個...")
+                    continue
+                elif "503" in err_str or "429" in err_str:
+                    print(f"模型 {model_name} 暫時高負載/限流，等待 15 秒後切換下一個模型...")
+                    time.sleep(15)
+                    continue
+                else:
+                    raise
+
+        if response is None:
+            raise RuntimeError(f"所有備用模型皆失敗，最後錯誤：{last_err}")
+
         data = json.loads(response.text)
 
-        # 本機去重（零 token 消耗）
         data["nouns"] = deduplicate_items(data["nouns"], "N", "word", vocab_history, today_str)
         data["verbs"] = deduplicate_items(data["verbs"], "V", "infinitive", vocab_history, today_str)
         data["adjectives"] = deduplicate_items(data["adjectives"], "A", "word", vocab_history, today_str, min_keep=1)
@@ -238,7 +275,10 @@ def main():
         }
         analyzed_articles.append(article_entry)
 
-    # 儲存當天 JSON
+        # 每篇新聞之間固定休息 10 秒，避免撞到免費方案 RPM 限制
+        if idx < len(news_items):
+            time.sleep(10)
+
     daily_output = {
         "date": today_str,
         "podcasts": podcasts,
@@ -246,11 +286,8 @@ def main():
     }
     daily_path = os.path.join(DATA_DIR, f"{today_str}.json")
     save_json(daily_path, daily_output)
-
-    # 儲存歷史單字表
     save_json(HISTORY_FILE, vocab_history)
 
-    # 更新日期索引 index.json
     index_list = load_json(INDEX_FILE, [])
     if today_str not in index_list:
         index_list.insert(0, today_str)
