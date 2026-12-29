@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-29",
+  "podcasts": [
+    {
+      "show": "heute morgen",
+      "title": "Kuba zwischen Sorge und Hoffnung",
+      "duration": "522",
+      "audio_url": "https://download-media.srf.ch/world/audio/HeuteMorgen_radio/2026/12/HeuteMorgen_radio_AUDI20261229_NR_0064_a890b95eded546d68a1f5b79f83da83d.mp3?d=ap&assetId=8eb5ddd1-ab16-33b6-99bc-bc04b90f27b0"
+    }
+  ],
+  "articles": [
+    {
+      "id": "srf-2026-12-29-01",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/oberste-bergfuehrerin-der-welt-in-den-bergen-ist-man-als-ganzer-mensch-gefordert",
+      "title_de": "Oberste Bergführerin der Welt – «In den Bergen ist man als ganzer Mensch gefordert»",
+      "title_zh": "全球最高階嚮導：在山林中，人能獲得全方位的挑戰與成長",
+      "summary_de": "Rita Christen, die erste Schweizerin an der Spitze der Internationalen Vereinigung der Bergführerverbände, spricht über die Herausforderungen ihres Berufs, die Auswirkungen des Klimawandels auf die Alpen und ihre persönliche Genesung nach einem Hirnschlag.",
+      "summary_zh": "麗塔·克里斯汀（Rita Christen）是首位擔任國際高山嚮導協會聯盟主席的瑞士人。她在訪談中談及嚮導職業的挑戰、氣候變遷對阿爾卑斯山的影響，以及她在中風後重返山林的復健歷程。",
+      "key_points": [
+        {
+          "de": "Der Frauenanteil im Bergführerberuf ist aufgrund der langen Ausbildungszeit und der Vereinbarkeit mit der Familienplanung sehr gering.",
+          "zh": "由於培訓期長且需兼顧家庭規劃，高山嚮導職業中的女性比例極低。"
+        },
+        {
+          "de": "Die Berge bieten einen Gegenentwurf zum Leistungsdruck und Konsumstreben des modernen Alltags.",
+          "zh": "山林提供了現代日常生活中，對抗績效壓力與消費主義的一種反思與出口。"
+        },
+        {
+          "de": "Der Klimawandel erschwert die Risikobeurteilung, da bisherige Erfahrungswerte in den Bergen nicht mehr zuverlässig sind.",
+          "zh": "氣候變遷使風險評估變得困難，因為過去的經驗法則在現今的山區環境已不再完全適用。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "der",
+          "word": "Einschnitt",
+          "plural": "Einschnitte",
+          "zh": "轉折點、重大變故",
+          "example_de": "Der Unfall war ein tiefer Einschnitt in seinem Leben.",
+          "example_zh": "那場意外是他人生中一個重大的轉折點。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Risikobeurteilung",
+          "plural": "Risikobeurteilungen",
+          "zh": "風險評估",
+          "example_de": "Eine sorgfältige Risikobeurteilung ist bei diesem Projekt unerlässlich.",
+          "example_zh": "在這個專案中，謹慎的風險評估是不可或缺的。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Leistungsdruck",
+          "plural": "Leistungsdrücke",
+          "zh": "績效壓力",
+          "example_de": "Viele Angestellte leiden unter dem hohen Leistungsdruck im Büro.",
+          "example_zh": "許多上班族都承受著辦公室內沉重的績效壓力。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Befriedigung",
+          "plural": "Befriedigungen",
+          "zh": "滿足感",
+          "example_de": "Es gibt mir große Befriedigung, anderen Menschen zu helfen.",
+          "example_zh": "幫助他人讓我感到非常滿足。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "präsidieren",
+          "forms": "präsidiert · präsidierte · hat präsidiert",
+          "zh": "主持、擔任主席",
+          "example_de": "Sie präsidiert seit zwei Jahren den Verband.",
+          "example_zh": "她擔任該協會主席已經兩年了。",
+          "is_review": false
+        },
+        {
+          "infinitive": "kollidieren",
+          "forms": "kollidiert · kollidierte · ist kollidiert",
+          "zh": "衝突、碰撞",
+          "example_de": "Berufliche Ziele kollidieren oft mit privaten Wünschen.",
+          "example_zh": "職業目標經常與個人願望產生衝突。",
+          "is_review": false
+        },
+        {
+          "infinitive": "meistern",
+          "forms": "meistert · meisterte · hat gemeistert",
+          "zh": "克服、精通",
+          "example_de": "Sie hat die schwierige Situation souverän gemeistert.",
+          "example_zh": "她冷靜地克服了那種困難的情況。",
+          "is_review": false
+        },
+        {
+          "infinitive": "widerstehen",
+          "forms": "widersteht · widerstand · hat widerstanden",
+          "zh": "反映、體現",
+          "example_de": "Das Verhalten der Kinder spiegelt die Erziehung der Eltern wider.",
+          "example_zh": "孩子的行為反映了父母的教養方式。",
+          "is_review": false
+        },
+        {
+          "infinitive": "anwenden",
+          "forms": "wendet an · wandte an · hat angewandt",
+          "zh": "應用、運用",
+          "example_de": "Man muss die Theorie in der Praxis anwenden.",
+          "example_zh": "必須將理論應用在實務中。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "grandios",
+          "forms": "grandioser · am grandiosesten",
+          "zh": "宏偉的、極好的",
+          "example_de": "Wir hatten eine grandiose Aussicht vom Gipfel.",
+          "example_zh": "我們從山頂看到了宏偉的景色。",
+          "is_review": false
+        },
+        {
+          "word": "spirituell",
+          "forms": "spiritueller · am spirituellsten",
+          "zh": "精神上的、心靈的",
+          "example_de": "Yoga hilft mir, eine spirituelle Balance zu finden.",
+          "example_zh": "瑜伽幫助我找到心靈的平衡。",
+          "is_review": false
+        },
+        {
+          "word": "selbständig",
+          "forms": "selbständiger · am selbständigsten",
+          "zh": "獨立的",
+          "example_de": "Nach der Reha konnte er wieder selbständig gehen.",
+          "example_zh": "復健後，他又能獨立行走了。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Beim Bergsteigen ist man als ganzer Mensch gefordert: körperlich durch die Tour, technisch im Umgang mit den Gefahren.",
+          "zh": "在登山時，人會受到全方位的挑戰：體能上來自路程的考驗，技術上則來自對危險的應對。"
+        },
+        {
+          "de": "Wenn man eine Herausforderung mutig meistert, bringt das tiefe Befriedigung.",
+          "zh": "當人勇敢地克服挑戰時，會帶來深層的滿足感。"
+        },
+        {
+          "de": "Unser Erfahrungswissen lässt sich nicht mehr eins zu eins anwenden.",
+          "zh": "我們過去累積的經驗知識，已無法再直接套用（在現今的環境中）。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "an der Spitze stehen",
+          "zh": "處於領導地位",
+          "example_de": "Sie steht seit Jahren an der Spitze des Unternehmens.",
+          "example_zh": "她多年來一直處於公司的領導地位。",
+          "is_review": false
+        },
+        {
+          "de": "etw. (Akk) zur Verfügung haben",
+          "zh": "擁有某物可供使用",
+          "example_de": "Wir haben für das Projekt nur wenig Zeit zur Verfügung.",
+          "example_zh": "我們能用於這個專案的時間不多。",
+          "is_review": false
+        },
+        {
+          "de": "im Umgang mit etw. (Dat)",
+          "zh": "在處理某事時",
+          "example_de": "Er ist sehr erfahren im Umgang mit schwierigen Kunden.",
+          "example_zh": "他在處理棘手客戶方面非常有經驗。",
+          "is_review": false
+        }
+      ]
+    },
+    {
+      "id": "srf-2026-12-29-02",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/in-35-tagen-ueber-den-atlantik-schweizer-messen-sich-am-haertesten-ruderwettkampf-der-welt",
+      "title_de": "In 35 Tagen über den Atlantik – Schweizer messen sich am härtesten Ruderwettkampf der Welt",
+      "title_zh": "三十五天橫渡大西洋：瑞士選手挑戰全球最艱難划船賽",
+      "summary_de": "Beim World's Toughest Row müssen die Teilnehmenden eine Strecke von 4800 Kilometern über den Atlantik rudern. Es gilt als das härteste Ruderrennen der Welt, bei dem die Athleten an ihre körperlichen Grenzen gehen.",
+      "summary_zh": "在「世界最艱難划船賽」中，參賽者必須划船橫跨大西洋，總航程達四千八百公里。這項賽事被譽為全球最嚴苛的划船挑戰，參賽選手必須挑戰體能的極限。",
+      "key_points": [
+        {
+          "de": "Die Teilnehmenden bewältigen eine Distanz von 4800 Kilometern auf dem offenen Ozean.",
+          "zh": "參賽者需在開放海域克服四千八百公里的航程。"
+        },
+        {
+          "de": "Das Rennen gilt als die größte physische Herausforderung für Rudersportler weltweit.",
+          "zh": "這場賽事被視為全球划船選手面臨的最大體能挑戰。"
+        },
+        {
+          "de": "Schweizer Teams nehmen an diesem extremen Wettbewerb teil.",
+          "zh": "瑞士隊伍正參與這項極限競賽。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "die",
+          "word": "Distanz",
+          "plural": "die Distanzen",
+          "zh": "距離",
+          "example_de": "Wir müssen eine lange Distanz zurücklegen.",
+          "example_zh": "我們必須克服一段長距離。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Wettkampf",
+          "plural": "die Wettkämpfe",
+          "zh": "競賽",
+          "example_de": "Er bereitet sich intensiv auf den Wettkampf vor.",
+          "example_zh": "他正為這場競賽進行密集準備。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Grenze",
+          "plural": "die Grenzen",
+          "zh": "極限、邊界",
+          "example_de": "Die Athleten gehen an ihre körperlichen Grenzen.",
+          "example_zh": "運動員正挑戰他們的體能極限。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Teilnehmende",
+          "plural": "die Teilnehmenden",
+          "zh": "參賽者",
+          "example_de": "Alle Teilnehmenden haben das Ziel erreicht.",
+          "example_zh": "所有參賽者都抵達了終點。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "zurücklegen",
+          "forms": "legt zurück · legte zurück · hat zurückgelegt",
+          "zh": "走過、覆蓋（距離）",
+          "example_de": "Wir haben heute 50 Kilometer mit dem Fahrrad zurückgelegt.",
+          "example_zh": "我們今天騎腳踏車走完了五十公里。",
+          "is_review": false
+        },
+        {
+          "infinitive": "sich messen",
+          "forms": "misst sich · maß sich · hat sich gemessen",
+          "zh": "較量、比試",
+          "example_de": "Die besten Sportler messen sich in diesem Turnier.",
+          "example_zh": "頂尖運動員在這場錦標賽中一較高下。",
+          "is_review": false
+        },
+        {
+          "infinitive": "gelten als",
+          "forms": "gilt als · galt als · hat als ... gegolten",
+          "zh": "被視為",
+          "example_de": "Diese Region gilt als besonders sicher.",
+          "example_zh": "這個地區被視為特別安全。",
+          "is_review": false
+        },
+        {
+          "infinitive": "bewältigen",
+          "forms": "bewältigt · bewältigte · hat bewältigt",
+          "zh": "克服、完成",
+          "example_de": "Sie hat die schwierige Situation gut bewältigt.",
+          "example_zh": "她很好地克服了那個困難的情況。",
+          "is_review": false
+        },
+        {
+          "infinitive": "teilnehmen",
+          "forms": "nimmt teil · nahm teil · hat teilgenommen",
+          "zh": "參加",
+          "example_de": "Möchtest du an dem Workshop teilnehmen?",
+          "example_zh": "你想參加那個研討會嗎？",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "hart",
+          "forms": "härter · am härtesten",
+          "zh": "艱難的、硬的",
+          "example_de": "Das war ein hartes Training für uns.",
+          "example_zh": "那對我們來說是一場艱難的訓練。",
+          "is_review": false
+        },
+        {
+          "word": "extrem",
+          "forms": "extremer · am extremsten",
+          "zh": "極端的",
+          "example_de": "Die Wetterbedingungen waren extrem.",
+          "example_zh": "天氣狀況非常極端。",
+          "is_review": false
+        },
+        {
+          "word": "körperlich",
+          "forms": "",
+          "zh": "體能上的、身體的",
+          "example_de": "Er braucht eine körperliche Pause.",
+          "example_zh": "他需要身體上的休息。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Am World's Toughest Row im Atlantik müssen die Teilnehmenden insgesamt 4800 Kilometer rudernd zurücklegen.",
+          "zh": "在「世界最艱難划船賽」中，參賽者必須划船橫跨大西洋，總航程達四千八百公里。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "an die Grenzen gehen",
+          "zh": "達到極限",
+          "example_de": "Bei diesem Sport muss man oft an die Grenzen gehen.",
+          "example_zh": "從事這項運動時，人常需挑戰極限。",
+          "is_review": false
+        },
+        {
+          "de": "eine Strecke zurücklegen",
+          "zh": "走完一段路程",
+          "example_de": "Wir müssen eine weite Strecke zurücklegen.",
+          "example_zh": "我們必須走完一段長路。",
+          "is_review": false
+        },
+        {
+          "de": "sich auf einen Wettkampf vorbereiten",
+          "zh": "為競賽做準備",
+          "example_de": "Die Athleten bereiten sich monatelang auf den Wettkampf vor.",
+          "example_zh": "運動員為競賽準備了好幾個月。",
+          "is_review": false
+        },
+        {
+          "de": "an etwas teilnehmen",
+          "zh": "參加某事",
+          "example_de": "Ich möchte an diesem Projekt teilnehmen.",
+          "example_zh": "我想參加這個專案。",
+          "is_review": false
+        }
+      ]
+    },
+    {
+      "id": "srf-2026-12-29-03",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/gewinner-des-klimawandels-fisch-des-jahres-2027-der-wels-erobert-schweizer-gewaesser",
+      "title_de": "Gewinner des Klimawandels – Fisch des Jahres 2027: Der Wels erobert Schweizer Gewässer",
+      "title_zh": "氣候變遷的贏家——2027年度代表魚：歐洲鯰魚攻佔瑞士水域",
+      "summary_de": "Der Europäische Wels profitiert stark von der Erwärmung der Schweizer Gewässer und breitet sich massiv aus. Während kältebedürftige einheimische Fische leiden, stellt die Zunahme des Raubfisches ökologische Risiken dar, bietet aber gleichzeitig neue Chancen für die Gastronomie.",
+      "summary_zh": "歐洲鯰魚大幅受惠於瑞士水域的升溫並大量擴散。當需要寒冷環境的本土魚類受苦時，這種掠奪性魚類的增加帶來了生態風險，但也同時為餐飲業提供了新的機遇。",
+      "key_points": [
+        {
+          "de": "Innerhalb von zwanzig Jahren haben sich die Welsfänge der Schweizer Freizeitfischerei verzwanzigfacht.",
+          "zh": "在二十年內，瑞士休閒釣魚業的鯰魚捕獲量暴增了二十倍。"
+        },
+        {
+          "de": "Die zunehmende Verbreitung des Raubfisches birgt ökologische Risiken für ohnehin geschwächte Fischarten.",
+          "zh": "這種掠奪性魚類的日益擴散，對本已脆弱的魚類品種構成了生態風險。"
+        },
+        {
+          "de": "Drei von vier einheimischen Fischarten stehen auf der Roten Liste der gefährdeten Arten.",
+          "zh": "每四種本土魚類中就有三種名列紅皮書瀕危物種名單上。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "der",
+          "word": "Klimawandel",
+          "plural": "die Klimawandel",
+          "zh": "氣候變遷",
+          "example_de": "Der Klimawandel hat spürbare Auswirkungen auf unsere Umwelt.",
+          "example_zh": "氣候變遷對我們的環境有著顯著的影響。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Bestand",
+          "plural": "die Bestände",
+          "zh": "存量、數量",
+          "example_de": "Die Bestände dieser Fischart sind in den letzten Jahren stark gewachsen.",
+          "example_zh": "這種魚類的數量在過去幾年中大幅增長。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Nahrungsquelle",
+          "plural": "die Nahrungsquellen",
+          "zh": "食物來源",
+          "example_de": "Für viele Tiere dient der See als wichtige Nahrungsquelle.",
+          "example_zh": "對許多動物來說，這個湖泊是重要的食物來源。",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Risiko",
+          "plural": "die Risiken",
+          "zh": "風險",
+          "example_de": "Wir müssen dieses finanzielle Risiko unbedingt minimieren.",
+          "example_zh": "我們絕對必須將這項財務風險降到最低。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Vorschrift",
+          "plural": "die Vorschriften",
+          "zh": "規章、法規",
+          "example_de": "Die neuen Vorschriften sollen mehr Sicherheit am Arbeitsplatz garantieren.",
+          "example_zh": "新法規旨在確保工作場所的安全。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "profitieren",
+          "forms": "profitiert · profitierte · hat profitiert",
+          "zh": "獲益、受益",
+          "example_de": "Viele Unternehmen profitieren von der aktuellen wirtschaftlichen Entwicklung.",
+          "example_zh": "許多企業正受惠於當前的經濟發展。",
+          "is_review": false
+        },
+        {
+          "infinitive": "unternehmen",
+          "forms": "unternimmt · unternahm · hat unternommen",
+          "zh": "採取行動、從事",
+          "example_de": "Die Regierung muss jetzt schnell etwas gegen das Problem unternehmen.",
+          "example_zh": "政府現在必須針對這個問題迅速採取行動。",
+          "is_review": false
+        },
+        {
+          "infinitive": "besiedeln",
+          "forms": "besiedelt · besiedelte · hat besiedelt",
+          "zh": "定居、佔領、擴散至",
+          "example_de": "Neue Tierarten haben diesen Lebensraum in kurzer Zeit besiedelt.",
+          "example_zh": "新的動物物種在短時間內佔領了這個棲息地。",
+          "is_review": false
+        },
+        {
+          "infinitive": "bergen",
+          "forms": "birgt · barg · hat geborgen",
+          "zh": "隱藏、孕育（風險等）",
+          "example_de": "Diese Investition birgt ein hohes finanzielles Risiko.",
+          "example_zh": "這項投資隱含著高額的財務風險。",
+          "is_review": false
+        },
+        {
+          "infinitive": "begrüßen",
+          "forms": "begrüßt · begrüßte · hat begrüßt",
+          "zh": "樂見、歡迎",
+          "example_de": "Die Angestellten begrüßen die Einführung von flexiblen Arbeitszeiten.",
+          "example_zh": "員工們很樂見彈性工時的引入。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "einheimisch",
+          "forms": "einheimischer · am einheimischsten",
+          "zh": "本土的、本地的",
+          "example_de": "Auf dem Markt kaufen wir am liebsten einheimisches Gemüse.",
+          "example_zh": "我們最喜歡在市場購買本土的蔬菜。",
+          "is_review": false
+        },
+        {
+          "word": "gebietsfremd",
+          "forms": "gebietsfremder · am gebietsfremdesten",
+          "zh": "外來的、非本土的",
+          "example_de": "Gebietsfremde Pflanzen können das einheimische Ökosystem stören.",
+          "example_zh": "外來植物可能會破壞本土的生態系統。",
+          "is_review": false
+        },
+        {
+          "word": "verletzlich",
+          "forms": "verletzlicher · am verletzlichsten",
+          "zh": "脆弱的",
+          "example_de": "Nach dem langen Winter ist das Immunsystem oft besonders verletzlich.",
+          "example_zh": "經過漫長的冬天後，免疫系統通常特別脆弱。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Während viele Schweizer Gewässer sich seit 1960 um ein bis drei Grad erwärmten und kältebedürftige Arten wie Forellen und Äschen darunter litten, überlebe der Nachwuchs des wärmeliebenden Europäischen Welses häufiger und wachse schneller.",
+          "zh": "當許多瑞士水域自1960年以來升溫攝氏一到三度，且如鱒魚和茴魚等需要寒冷環境的物種為此受苦時，喜溫的歐洲鯰魚的後代卻能更常存活並生長得更快。"
+        },
+        {
+          "de": "Um den bis zu 150 Kilogramm schweren Fisch ranken sich seit Jahrhunderten Legenden und Schauergeschichten.",
+          "zh": "圍繞著這條重達150公斤的大魚，數個世紀以來流傳著各種傳說與恐怖故事。"
+        },
+        {
+          "de": "Drei von vier einheimischen Fischarten stehen auf der Roten Liste.",
+          "zh": "每四種本土魚類中就有三種名列紅皮書名單上。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "ein Zeichen setzen",
+          "zh": "樹立榜樣、表態",
+          "example_de": "Mit dem Verzicht auf Plastikmüll wollen wir ein Zeichen für den Umweltschutz setzen.",
+          "example_zh": "透過放棄使用塑膠垃圾，我們希望能為環境保護做出表態。",
+          "is_review": false
+        }
+      ]
+    }
+  ]
+}

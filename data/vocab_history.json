@@ -177,7 +177,7 @@
   },
   "N:Herausforderung": {
     "first_seen": "2026-12-27",
-    "count": 3
+    "count": 5
   },
   "N:Wassermangel": {
     "first_seen": "2026-12-27",
@@ -301,7 +301,7 @@
   },
   "C:eine Rolle spielen": {
     "first_seen": "2026-12-27",
-    "count": 4
+    "count": 6
   },
   "C:einen Anlauf auf etw. nehmen": {
     "first_seen": "2026-12-27",
@@ -365,11 +365,11 @@
   },
   "C:Kritik an etw. üben": {
     "first_seen": "2026-12-27",
-    "count": 2
+    "count": 3
   },
   "C:zur Verfügung stehen": {
     "first_seen": "2026-12-27",
-    "count": 3
+    "count": 4
   },
   "N:Maßnahme": {
     "first_seen": "2026-12-27",
@@ -649,6 +649,186 @@
   },
   "C:auf dem Papier": {
     "first_seen": "2026-12-28",
+    "count": 1
+  },
+  "N:Einschnitt": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "N:Risikobeurteilung": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "N:Leistungsdruck": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "N:Befriedigung": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "V:präsidieren": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "V:kollidieren": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "V:meistern": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "V:widerstehen": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "V:anwenden": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "A:grandios": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "A:spirituell": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "A:selbständig": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "C:an der Spitze stehen": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "C:etw. (Akk) zur Verfügung haben": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "C:im Umgang mit etw. (Dat)": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "N:Distanz": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "N:Wettkampf": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "N:Grenze": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "N:Teilnehmende": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "V:zurücklegen": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "V:sich messen": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "V:gelten als": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "V:bewältigen": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "V:teilnehmen": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "A:hart": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "A:extrem": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "A:körperlich": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "C:an die Grenzen gehen": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "C:eine Strecke zurücklegen": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "C:sich auf einen Wettkampf vorbereiten": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "C:an etwas teilnehmen": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "N:Klimawandel": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "N:Bestand": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "N:Nahrungsquelle": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "N:Risiko": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "N:Vorschrift": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "V:profitieren": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "V:unternehmen": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "V:besiedeln": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "V:bergen": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "V:begrüßen": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "A:einheimisch": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "A:gebietsfremd": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "A:verletzlich": {
+    "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "C:ein Zeichen setzen": {
+    "first_seen": "2026-12-29",
     "count": 1
   }
 }
