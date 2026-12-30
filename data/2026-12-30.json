@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-30",
+  "podcasts": [
+    {
+      "show": "heute morgen",
+      "title": "«Gute Gespräche» zwischen USA und Kuba",
+      "duration": "537",
+      "audio_url": "https://download-media.srf.ch/world/audio/HeuteMorgen_radio/2026/12/HeuteMorgen_radio_AUDI20261230_NR_0034_3b8d0d4b0eba4c7c95cad4ddd3d7c12c.mp3?d=ap&assetId=2a7b4179-2ab2-364c-aaa5-2f0b3367576c"
+    }
+  ],
+  "articles": [
+    {
+      "id": "srf-2026-12-30-01",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/wegen-verschuldung-unter-druck-svp-nationalrat-alois-huber-tritt-aus-bauernverband-zurueck",
+      "title_de": "Wegen Verschuldung unter Druck – SVP-Nationalrat Alois Huber tritt aus Bauernverband zurück",
+      "title_zh": "因債務壓力沉重，瑞士人民黨國民院議員阿洛伊斯·胡伯退出農民協會",
+      "summary_de": "Der SVP-Nationalrat Alois Huber ist aufgrund hoher Schulden und zahlreicher Betreibungen von seinem Amt als Vizepräsident des Schweizer Bauernverbands zurückgetreten. Er begründete diesen Schritt mit der starken Belastung für sich und seine Familie durch die mediale Berichterstattung.",
+      "summary_zh": "瑞士人民黨國民院議員阿洛伊斯·胡伯因債務高築及多次遭債權人追討，辭去了瑞士農民協會副主席一職。他表示，媒體近期的報導對他及其家人造成了巨大壓力，這是促使他提前辭職的原因。",
+      "key_points": [
+        {
+          "de": "Alois Huber tritt wegen hoher Schulden von seinem Amt im Bauernverband zurück.",
+          "zh": "阿洛伊斯·胡伯因債務高築，辭去了農民協會的職務。"
+        },
+        {
+          "de": "Gegen den Politiker wurden aufgrund von Steuerschulden zahlreiche Betreibungen eingeleitet.",
+          "zh": "由於稅務債務，該名政治人物遭到了多次債權追討。"
+        },
+        {
+          "de": "Die mediale Aufmerksamkeit hat Huber zu diesem vorzeitigen Rücktritt bewogen.",
+          "zh": "媒體的關注促使胡伯做出了提前辭職的決定。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "die",
+          "word": "Verschuldung",
+          "plural": "die Verschuldungen",
+          "zh": "負債、債務狀況",
+          "example_de": "Die hohe Verschuldung des Unternehmens besorgt die Investoren.",
+          "example_zh": "該公司的高額負債令投資者感到擔憂。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Betreibung",
+          "plural": "die Betreibungen",
+          "zh": "債權追討、強制執行（瑞士法律用語）",
+          "example_de": "Wegen unbezahlter Rechnungen wurde eine Betreibung eingeleitet.",
+          "example_zh": "由於帳單未付，已啟動了債權追討程序。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Steuerschuld",
+          "plural": "die Steuerschulden",
+          "zh": "稅務債務",
+          "example_de": "Er muss seine Steuerschulden bis Ende des Monats begleichen.",
+          "example_zh": "他必須在月底前結清他的稅務債務。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Rücktritt",
+          "plural": "die Rücktritte",
+          "zh": "辭職、退位",
+          "example_de": "Der Minister erklärte gestern überraschend seinen Rücktritt.",
+          "example_zh": "部長昨天出人意料地宣布了他的辭職。",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Engagement",
+          "plural": "die Engagements",
+          "zh": "投入、參與、承諾",
+          "example_de": "Wir danken Ihnen für Ihr großes Engagement bei diesem Projekt.",
+          "example_zh": "我們感謝您在此專案中的巨大投入。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "einleiten",
+          "forms": "leitet ein · leitete ein · hat eingeleitet",
+          "zh": "啟動、發起（程序）",
+          "example_de": "Die Polizei hat Ermittlungen gegen den Verdächtigen eingeleitet.",
+          "example_zh": "警方已針對該名嫌疑人啟動調查。",
+          "is_review": false
+        },
+        {
+          "infinitive": "einreichen",
+          "forms": "reicht ein · reichte ein · hat eingereicht",
+          "zh": "提交、遞交（文件）",
+          "example_de": "Haben Sie Ihre Steuererklärung schon rechtzeitig eingereicht?",
+          "example_zh": "您已經準時提交您的報稅單了嗎？",
+          "is_review": false
+        },
+        {
+          "infinitive": "belasten",
+          "forms": "belastet · belastete · hat belastet",
+          "zh": "造成負擔、使受壓",
+          "example_de": "Der ständige Termindruck belastet die Mitarbeiter sehr.",
+          "example_zh": "持續的時程壓力對員工造成了很大的負擔。",
+          "is_review": false
+        },
+        {
+          "infinitive": "bewegen",
+          "forms": "bewegt · bewog · hat bewogen",
+          "zh": "促使、推動（某人做某事）",
+          "example_de": "Was hat dich dazu bewogen, diesen Beruf zu wählen?",
+          "example_zh": "是什麼促使你選擇這個職業的？",
+          "is_review": false
+        },
+        {
+          "infinitive": "begründen",
+          "forms": "begründet · begründete · hat begründet",
+          "zh": "說明理由、解釋",
+          "example_de": "Er konnte seine Entscheidung leider nicht überzeugend begründen.",
+          "example_zh": "他遺憾地無法令人信服地解釋他的決定。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "vorzeitig",
+          "forms": "vorzeitiger · am vorzeitigsten",
+          "zh": "提前的、早期的",
+          "example_de": "Wegen des schlechten Wetters mussten wir unsere Reise vorzeitig beenden.",
+          "example_zh": "因為天氣惡劣，我們不得不提前結束行程。",
+          "is_review": false
+        },
+        {
+          "word": "langjährig",
+          "forms": "",
+          "zh": "長期的、多年的",
+          "example_de": "Wir feiern heute die langjährige Zusammenarbeit mit unserem Partner.",
+          "example_zh": "我們今天慶祝與合作夥伴的長期合作關係。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Für knapp 1.5 Millionen Franken wurden Betreibungen eingeleitet – vor allem für Steuerschulden und AHV‑Beiträge.",
+          "zh": "針對近一百五十萬瑞郎的債務已啟動追討程序，主要涉及稅務債務與養老保險費用。"
+        },
+        {
+          "de": "Jahrelang hatte er demnach keine Steuererklärung eingereicht.",
+          "zh": "據稱，他多年來都沒有提交過報稅單。"
+        },
+        {
+          "de": "Dies hat mich zum vorzeitigen Rücktritt bewogen.",
+          "zh": "這促使我做出了提前辭職的決定。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "unter Druck stehen",
+          "zh": "處於壓力之下",
+          "example_de": "Der Manager steht wegen der schlechten Zahlen unter Druck.",
+          "example_zh": "經理因業績數字不佳而處於壓力之下。",
+          "is_review": false
+        },
+        {
+          "de": "sich um die Nachfolge kümmern",
+          "zh": "處理接班人問題",
+          "example_de": "Der Vorstand muss sich bald um die Nachfolge des Geschäftsführers kümmern.",
+          "example_zh": "董事會必須儘快處理執行長的接班人問題。",
+          "is_review": false
+        }
+      ]
+    },
+    {
+      "id": "srf-2026-12-30-02",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/abstimmung-ueber-foie-gras-ein-ja-wuerde-wohl-den-stopfleber-schmuggel-befeuern",
+      "title_de": "Abstimmung über Foie gras – Ein Ja würde wohl den Stopfleber-Schmuggel befeuern",
+      "title_zh": "關於鵝肝的公投：若通過禁令，恐將助長鵝肝走私",
+      "summary_de": "Die Schweiz stimmt im Februar über ein Importverbot für Foie gras ab. Während das Produkt in der Romandie als unverzichtbare Festtagsspezialität gilt, ist es in der Deutschschweiz kaum verbreitet. Experten und Konsumenten befürchten, dass ein Verbot lediglich den illegalen Schmuggel aus dem Ausland fördern könnte.",
+      "summary_zh": "瑞士將於二月針對鵝肝進口禁令進行公投。鵝肝在瑞士法語區被視為節慶不可或缺的佳餚，但在德語區卻鮮少人食用。專家與消費者擔心，若實施禁令，恐怕只會助長從國外走私的非法行為。",
+      "key_points": [
+        {
+          "de": "Die Schweizer Bevölkerung entscheidet im Februar über ein mögliches Importverbot für Foie gras.",
+          "zh": "瑞士民眾將於二月決定是否禁止進口鵝肝。"
+        },
+        {
+          "de": "Es gibt einen deutlichen kulturellen Unterschied zwischen der Romandie und der Deutschschweiz bezüglich des Konsums.",
+          "zh": "在鵝肝消費方面，瑞士法語區與德語區存在顯著的文化差異。"
+        },
+        {
+          "de": "Kritiker warnen, dass ein Verbot den Schmuggel des Luxusprodukts aus dem Ausland befeuern könnte.",
+          "zh": "批評者警告，禁令可能會助長該奢侈品從國外走私的行為。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "die",
+          "word": "Stopfmast",
+          "plural": "die Stopfmasten",
+          "zh": "強制灌食（鵝肝生產方式）",
+          "example_de": "Tierschützer kritisieren die grausame Praxis der Stopfmast.",
+          "example_zh": "動物保護人士批評強制灌食這種殘忍的作法。",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Importverbot",
+          "plural": "die Importverbote",
+          "zh": "進口禁令",
+          "example_de": "Das geplante Importverbot sorgt für hitzige politische Debatten.",
+          "example_zh": "計畫中的進口禁令引發了激烈的政治辯論。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Delikatesse",
+          "plural": "die Delikatessen",
+          "zh": "珍饈、美食",
+          "example_de": "Diese seltene Pilzart gilt als eine echte Delikatesse.",
+          "example_zh": "這種稀有的菇類被視為真正的珍饈。",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Gewissen",
+          "plural": "die Gewissen",
+          "zh": "良心",
+          "example_de": "Er hat ein reines Gewissen, weil er immer ehrlich handelt.",
+          "example_zh": "他問心無愧，因為他總是誠實行事。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Verzehr",
+          "plural": "die Verzehre",
+          "zh": "食用、消費（食物）",
+          "example_de": "Der Verzehr von rohem Fleisch ist nicht für jeden geeignet.",
+          "example_zh": "食用生肉並不適合每一個人。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "befeuern",
+          "forms": "befeuert · befeuerte · hat befeuert",
+          "zh": "助長、加劇",
+          "example_de": "Die hohen Preise befeuern die Inflation im Land.",
+          "example_zh": "高物價加劇了國內的通貨膨脹。",
+          "is_review": false
+        },
+        {
+          "infinitive": "verraten",
+          "forms": "verrät · verriet · hat verraten",
+          "zh": "透露、洩漏",
+          "example_de": "Sie hat mir das Geheimnis ihres Erfolgs verraten.",
+          "example_zh": "她向我透露了她成功的祕訣。",
+          "is_review": false
+        },
+        {
+          "infinitive": "sich leisten",
+          "forms": "leistet sich · leistete sich · hat sich geleistet",
+          "zh": "負擔得起、給予自己（某種享受）",
+          "example_de": "Nach dem harten Projekt leiste ich mir einen Urlaub.",
+          "example_zh": "辛苦完成專案後，我給自己安排了一趟假期。",
+          "is_review": false
+        },
+        {
+          "infinitive": "aufwerfen",
+          "forms": "wirft auf · warf auf · hat aufgeworfen",
+          "zh": "提出（問題）、引起（疑慮）",
+          "example_de": "Diese neue Technologie wirft viele ethische Fragen auf.",
+          "example_zh": "這項新科技引發了許多倫理問題。",
+          "is_review": false
+        },
+        {
+          "infinitive": "florieren",
+          "forms": "floriert · florierte · hat floriert",
+          "zh": "興盛、繁榮",
+          "example_de": "Dank der guten Lage floriert das Geschäft in der Innenstadt.",
+          "example_zh": "由於地理位置優越，市中心的生意相當興隆。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "ausgeprägt",
+          "forms": "ausgeprägter · am ausgeprägtesten",
+          "zh": "顯著的、鮮明的",
+          "example_de": "Er hat einen ausgeprägten Sinn für Gerechtigkeit.",
+          "example_zh": "他有著鮮明的正義感。",
+          "is_review": false
+        },
+        {
+          "word": "ethisch",
+          "forms": "ethischer · am ethischsten",
+          "zh": "倫理的、道德的",
+          "example_de": "Wir müssen die ethischen Aspekte dieser Entscheidung prüfen.",
+          "example_zh": "我們必須審視這項決策的倫理層面。",
+          "is_review": false
+        },
+        {
+          "word": "unverzichtbar",
+          "forms": "unverzichtbarer · am unverzichtbarsten",
+          "zh": "不可或缺的",
+          "example_de": "Ein guter Kaffee ist für mich am Morgen unverzichtbar.",
+          "example_zh": "對我來說，早晨一杯好咖啡是不可或缺的。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Dass die Gänse gemästet werden, um eine möglichst grosse Leber zu produzieren, wüssten wohl alle hier.",
+          "zh": "為了生產盡可能大的肝臟而對鵝進行填餵，這裡的人想必都知道。"
+        },
+        {
+          "de": "Ein Ja wäre für die Romandie schwer verkraftbar, schlimmer noch als eine Ablehnung der Bilateralen Verträge mit der EU.",
+          "zh": "對於法語區而言，投下贊成票將難以承受，甚至比拒絕與歐盟簽署雙邊協定更糟。"
+        },
+        {
+          "de": "Er wisse, dass der Verzehr von Foie gras ethische Fragen aufwerfe.",
+          "zh": "他知道食用鵝肝會引發倫理上的問題。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "Schlange stehen",
+          "zh": "排隊",
+          "example_de": "Vor dem Kino mussten wir lange Schlange stehen.",
+          "example_zh": "我們在電影院前必須排很長的隊。",
+          "is_review": false
+        },
+        {
+          "de": "ein schlechtes Gewissen haben",
+          "zh": "感到愧疚、良心不安",
+          "example_de": "Ich habe ein schlechtes Gewissen, weil ich den Termin vergessen habe.",
+          "example_zh": "我因為忘記了約定而感到愧疚。",
+          "is_review": false
+        },
+        {
+          "de": "etw. auf sich zukommen lassen",
+          "zh": "順其自然、靜觀其變",
+          "example_de": "Wir können jetzt nichts tun, wir müssen es auf uns zukommen lassen.",
+          "example_zh": "我們現在什麼也做不了，只能靜觀其變。",
+          "is_review": false
+        }
+      ]
+    },
+    {
+      "id": "srf-2026-12-30-03",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/wasserschutz-verunmoeglicht-bau-aargauer-rechencenter-von-der-natur-gebodigt",
+      "title_de": "Wasserschutz verunmöglicht Bau – Aargauer Rechencenter von der Natur gebodigt",
+      "title_zh": "水質保護使工程無法進行：阿爾高州資料中心遭到大自然擊敗",
+      "summary_de": "Ein geplantes US-Rechencenter in Schneisingen im Aargau wurde vom Gemeinderat gestoppt. Grund dafür ist der strenge Grundwasservorkommensschutz, da das schwere Gebäude auf dem sumpfigen Boden zu viele Pfähle erfordert hätte, was den natürlichen Grundwasserstrom gefährdet.",
+      "summary_zh": "美國企業原定在阿爾高州施奈辛根興建資料中心計畫，遭到當地市議會駁回。主要原因是嚴格的地下水保護規範，因為沉重的建築物在泥炭地基上需要打入大量基樁，這會破壞天然的地下水流。",
+      "key_points": [
+        {
+          "de": "Das US-Unternehmen Stack Infrastructure wollte im Aargau ein großes Rechencenter errichten.",
+          "zh": "美國企業 Stack Infrastructure 原本想在阿爾高州建造一座大型資料中心。"
+        },
+        {
+          "de": "Der Gemeinderat wies das Baugesuch wegen des strengen Grundwasserschutzes ab.",
+          "zh": "市議會因為嚴格的地下水保護規定而駁回了建築申請。"
+        },
+        {
+          "de": "Der Torfboden erfordert viele Pfähle, die den wichtigen Grundwasserstrom blockieren würden.",
+          "zh": "泥炭地需要許多基樁，這會阻擋重要的地下水流。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "der",
+          "word": "Grundwasserschutz",
+          "plural": "die Grundwasserschutze",
+          "zh": "地下水保護",
+          "example_de": "Strenger Grundwasserschutz kann bestimmte Bauprojekte verhindern.",
+          "example_zh": "嚴格的地下水保護可能會阻止特定的建築工程。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Widerstand",
+          "plural": "die Widerstände",
+          "zh": "反對、阻力",
+          "example_de": "Gegen das neue Projekt gibt es heftigen Widerstand aus der Bevölkerung.",
+          "example_zh": "針對這項新計畫，來自民間有強烈的反對聲浪。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Ausnahmebewilligung",
+          "plural": "die Ausnahmebewilligungen",
+          "zh": "特許、例外許可",
+          "example_de": "Die Behörde hat keine Ausnahmebewilligung für das Vorhaben erteilt.",
+          "example_zh": "當局並未針對該計畫發放特許許可。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Grundwasserstrom",
+          "plural": "die Grundwasserströme",
+          "zh": "地下水流",
+          "example_de": "Große Bauarbeiten können den natürlichen Grundwasserstrom stören.",
+          "example_zh": "大型施工可能會干擾天然的地下水流。",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Gewerbegebiet",
+          "plural": "die Gewerbegebiete",
+          "zh": "商業區、工業區",
+          "example_de": "In diesem Gewerbegebiet planen viele Firmen neue Standorte.",
+          "example_zh": "許多公司正計劃在這個商業區設立新據點。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Abklärung",
+          "plural": "die Abklärungen",
+          "zh": "釐清、調查",
+          "example_de": "Nach genauen Abklärungen steht fest, dass hier nicht hoch gebaut werden darf.",
+          "example_zh": "經過詳細釐清後確認，這裡不得興建高樓。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "verunmöglichen",
+          "forms": "verunmöglicht · verunmöglichte · hat verunmöglicht",
+          "zh": "使不可能、阻撓",
+          "example_de": "Strengere Umweltauflagen verunmöglichen den Bau in diesem Bereich.",
+          "example_zh": "更嚴格的環保規定使該區域的建設變得不可能。",
+          "is_review": false
+        },
+        {
+          "infinitive": "abweisen",
+          "forms": "weist ab · wies ab · hat abgewiesen",
+          "zh": "駁回、拒絕",
+          "example_de": "Das Gericht hat den Einspruch der Firma sofort abgewiesen.",
+          "example_zh": "法院立即駁回了該公司的異議。",
+          "is_review": false
+        },
+        {
+          "infinitive": "unterbrechen",
+          "forms": "unterbricht · unterbrach · hat unterbrochen",
+          "zh": "中斷、打斷",
+          "example_de": "Die Bauarbeiten unterbrechen vorübergehend den Verkehr.",
+          "example_zh": "施工工程暫時中斷了交通。",
+          "is_review": false
+        },
+        {
+          "infinitive": "umdenken",
+          "forms": "denkt um · dachte um · hat umgedacht",
+          "zh": "改變思維、重新思考",
+          "example_de": "Wegen neuer Vorschriften müssen wir jetzt schnell umdenken.",
+          "example_zh": "由於新的法規，我們現在必須迅速改變思維。",
+          "is_review": false
+        },
+        {
+          "infinitive": "nachtrauern",
+          "forms": "trauert nach · trauerte nach · hat nachgetrauert",
+          "zh": "惋惜、悼念失去的事物",
+          "example_de": "Die Gemeinde trauert dem verlorenen Projekt nicht lange nach.",
+          "example_zh": "社區對失去的計畫並沒有感到過度惋惜。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "allfällig",
+          "forms": "allfälliger · am allfälligsten",
+          "zh": "可能發生的、萬一的（瑞士常用字）",
+          "example_de": "Wir müssen allfällige Probleme frühzeitig besprechen.",
+          "example_zh": "我們必須及早討論可能出現的問題。",
+          "is_review": false
+        },
+        {
+          "word": "ausschlaggebend",
+          "forms": "ausschlaggebender · am ausschlaggebendsten",
+          "zh": "決定性的、關鍵的",
+          "example_de": "Sein Engagement war ausschlaggebend für den Erfolg.",
+          "example_zh": "他的投入是成功的關鍵。",
+          "is_review": false
+        },
+        {
+          "word": "stabil",
+          "forms": "stabiler · am stabilsten",
+          "zh": "穩固的、穩定的",
+          "example_de": "Das Fundament muss auf diesem Boden besonders stabil sein.",
+          "example_zh": "在這種土壤上，地基必須特別穩固。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Der Grundwasserschutz kam allfälligem Widerstand zuvor.",
+          "zh": "地下水保護搶先一步化解了可能出現的反對聲浪。"
+        },
+        {
+          "de": "Ausschlaggebend war insbesondere der Schutz des Grundwasservorkommens auf dem vorgesehenen Areal.",
+          "zh": "決定性因素特別在於保護預定用地上的地下水蘊藏量。"
+        },
+        {
+          "de": "Die Gemeinde Schneisingen muss deshalb umdenken bei der Entwicklung des Gewerbegebiets.",
+          "zh": "因此，施奈辛根市必須在商業區的開發上重新調整思維。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "eine Ausnahmebewilligung erteilen",
+          "zh": "發放特許許可",
+          "example_de": "Die Behörden haben sich geweigert, eine Ausnahmebewilligung zu erteilen.",
+          "example_zh": "當局拒絕發放特許許可。",
+          "is_review": false
+        },
+        {
+          "de": "ein Baugesuch abweisen",
+          "zh": "駁回建築申請",
+          "example_de": "Es ist selten, dass der Gemeinderat ein solches Baugesuch abweist.",
+          "example_zh": "市議會駁回此類建築申請的情況相當罕見。",
+          "is_review": false
+        },
+        {
+          "de": "Widerstand gegen etwas leisten",
+          "zh": "對某事進行抵抗或反對",
+          "example_de": "Die Anwohner wollen entschlossen Widerstand gegen das Projekt leisten.",
+          "example_zh": "當地居民打算堅決抵抗這項計畫。",
+          "is_review": false
+        },
+        {
+          "de": "das weitere Vorgehen prüfen",
+          "zh": "評估下一步的作法",
+          "example_de": "Nach dem Rückschlag müssen wir jetzt das weitere Vorgehen prüfen.",
+          "example_zh": "遭遇挫折後，我們現在必須評估下一步的作法。",
+          "is_review": false
+        }
+      ]
+    }
+  ]
+}

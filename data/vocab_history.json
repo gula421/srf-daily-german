@@ -301,7 +301,7 @@
   },
   "C:eine Rolle spielen": {
     "first_seen": "2026-12-27",
-    "count": 6
+    "count": 8
   },
   "C:einen Anlauf auf etw. nehmen": {
     "first_seen": "2026-12-27",
@@ -365,7 +365,7 @@
   },
   "C:Kritik an etw. üben": {
     "first_seen": "2026-12-27",
-    "count": 3
+    "count": 4
   },
   "C:zur Verfügung stehen": {
     "first_seen": "2026-12-27",
@@ -829,6 +829,198 @@
   },
   "C:ein Zeichen setzen": {
     "first_seen": "2026-12-29",
+    "count": 1
+  },
+  "N:Verschuldung": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Betreibung": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Steuerschuld": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Rücktritt": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Engagement": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "V:einleiten": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "V:einreichen": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "V:belasten": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "V:bewegen": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "V:begründen": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "A:vorzeitig": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "A:langjährig": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "C:unter Druck stehen": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "C:sich um die Nachfolge kümmern": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Stopfmast": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Importverbot": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Delikatesse": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Gewissen": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Verzehr": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "V:befeuern": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "V:verraten": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "V:sich leisten": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "V:aufwerfen": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "V:florieren": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "A:ausgeprägt": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "A:ethisch": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "A:unverzichtbar": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "C:Schlange stehen": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "C:ein schlechtes Gewissen haben": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "C:etw. auf sich zukommen lassen": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Grundwasserschutz": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Widerstand": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Ausnahmebewilligung": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Grundwasserstrom": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Gewerbegebiet": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Abklärung": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "V:verunmöglichen": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "V:abweisen": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "V:unterbrechen": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "V:umdenken": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "V:nachtrauern": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "A:allfällig": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "A:ausschlaggebend": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "A:stabil": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "C:eine Ausnahmebewilligung erteilen": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "C:ein Baugesuch abweisen": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "C:Widerstand gegen etwas leisten": {
+    "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "C:das weitere Vorgehen prüfen": {
+    "first_seen": "2026-12-30",
     "count": 1
   }
 }
