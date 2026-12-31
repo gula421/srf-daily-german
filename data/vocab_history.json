@@ -201,7 +201,7 @@
   },
   "V:umsetzen": {
     "first_seen": "2026-12-27",
-    "count": 2
+    "count": 3
   },
   "V:mithelfen": {
     "first_seen": "2026-12-27",
@@ -301,7 +301,7 @@
   },
   "C:eine Rolle spielen": {
     "first_seen": "2026-12-27",
-    "count": 8
+    "count": 9
   },
   "C:einen Anlauf auf etw. nehmen": {
     "first_seen": "2026-12-27",
@@ -365,7 +365,7 @@
   },
   "C:Kritik an etw. üben": {
     "first_seen": "2026-12-27",
-    "count": 4
+    "count": 5
   },
   "C:zur Verfügung stehen": {
     "first_seen": "2026-12-27",
@@ -377,7 +377,7 @@
   },
   "V:einschränken": {
     "first_seen": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "V:diktieren": {
     "first_seen": "2026-12-27",
@@ -745,7 +745,7 @@
   },
   "V:teilnehmen": {
     "first_seen": "2026-12-29",
-    "count": 1
+    "count": 2
   },
   "A:hart": {
     "first_seen": "2026-12-29",
@@ -857,7 +857,7 @@
   },
   "V:einreichen": {
     "first_seen": "2026-12-30",
-    "count": 1
+    "count": 2
   },
   "V:belasten": {
     "first_seen": "2026-12-30",
@@ -869,7 +869,7 @@
   },
   "V:begründen": {
     "first_seen": "2026-12-30",
-    "count": 1
+    "count": 2
   },
   "A:vorzeitig": {
     "first_seen": "2026-12-30",
@@ -1021,6 +1021,186 @@
   },
   "C:das weitere Vorgehen prüfen": {
     "first_seen": "2026-12-30",
+    "count": 1
+  },
+  "N:Initiative": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Nachfrage": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Grosshändler": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Kundschaft": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Unsicherheit": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Vorgabe": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "V:kurbeln": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "V:verzeichnen": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "V:erzeugen": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "V:streichen": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "A:übermässig": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "A:rappelvoll": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "A:optimistisch": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "C:einen Abbruch tun": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "C:gut vorbereitet sein auf": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "C:ins Auge fassen": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "C:im Voraus": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Vierschanzentournee": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Preisgeld": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Infrastruktur": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Veranstalter": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Anatomie": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "V:ankündigen": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "V:aufholen": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "A:traditionsreich": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "A:hochstehend": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "A:überzeugt": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "C:grünes Licht geben": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "C:sich selbst im Weg stehen": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Cyberangriff": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Vorsicht": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Schwachstelle": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Mitteilung": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Zweifel": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "V:entwenden": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "V:befürchten": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "V:betrügen": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "V:zurückführen": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "A:heikel": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "A:gefälscht": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "A:automatisiert": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "C:zur Vorsicht aufrufen": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "C:Zugriff auf etw. erlangen": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "C:eine Strafanzeige einreichen": {
+    "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "C:Zweifel hegen": {
+    "first_seen": "2026-12-31",
     "count": 1
   }
 }

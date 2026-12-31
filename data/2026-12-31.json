@@ -1,0 +1,518 @@
+{
+  "date": "2026-12-31",
+  "podcasts": [
+    {
+      "show": "heute morgen",
+      "title": "«Gute Gespräche» zwischen USA und Kuba",
+      "duration": "537",
+      "audio_url": "https://download-media.srf.ch/world/audio/HeuteMorgen_radio/2026/12/HeuteMorgen_radio_AUDI20261230_NR_0034_3b8d0d4b0eba4c7c95cad4ddd3d7c12c.mp3?d=ap&assetId=2a7b4179-2ab2-364c-aaa5-2f0b3367576c"
+    }
+  ],
+  "articles": [
+    {
+      "id": "srf-2026-12-31-01",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/knaller-und-raketen-feuerwerksinitiative-drohendes-verbot-kurbelt-verkauf-an",
+      "title_de": "Knaller und Raketen – Feuerwerksinitiative: Drohendes Verbot kurbelt Verkauf an",
+      "title_zh": "鞭炮與火箭：煙火倡議案：迫在眉睫的禁令反而刺激了銷量",
+      "summary_de": "Trotz des kürzlich beschlossenen Verbots von lautem Feuerwerk boomt das aktuelle Silvestergeschäft in der Schweiz. Viele Konsumenten kaufen noch einmal grosse Mengen ein, bevor die neuen Einschränkungen in Kraft treten, was die Händler trotz anhaltender Unsicherheiten über die genauen Bestimmungen optimistisch stimmt.",
+      "summary_zh": "儘管瑞士最近通過了禁止吵雜煙火的決議，當前的跨年檔期生意依然興隆。許多消費者在新的限制生效前大量囤貨，這讓商家儘管對具體規定仍感到不確定，卻依然保持樂觀。",
+      "key_points": [
+        {
+          "de": "Das Stimmvolk hat im November Ja gesagt zum Verbot von lautem Feuerwerk.",
+          "zh": "選民在十一月投票贊成禁止吵雜的煙火。"
+        },
+        {
+          "de": "Das drohende Verbot kurbelt den aktuellen Verkauf von Knallartikeln stark an.",
+          "zh": "迫在眉睫的禁令大幅刺激了目前爆竹類商品的銷量。"
+        },
+        {
+          "de": "Trotz guter Verkaufszahlen herrscht in der Branche Unsicherheit über künftige Vorgaben.",
+          "zh": "儘管銷售數字亮眼，業界對於未來的規範仍充滿不確定性。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "die",
+          "word": "Initiative",
+          "plural": "Initiativen",
+          "zh": "倡議、提案",
+          "example_de": "Die Bürger haben eine neue Initiative gestartet.",
+          "example_zh": "公民們發起了一項新的倡議。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Nachfrage",
+          "plural": "Nachfragen",
+          "zh": "需求",
+          "example_de": "Die Nachfrage nach Elektroautos steigt kontinuierlich.",
+          "example_zh": "電動車的需求正在持續增加。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Grosshändler",
+          "plural": "Grosshändler",
+          "zh": "批發商",
+          "example_de": "Der Grosshändler liefert Waren direkt an die Geschäfte.",
+          "example_zh": "批發商直接將貨物配送到店鋪。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Kundschaft",
+          "plural": "Kundschaften",
+          "zh": "顧客群、客源",
+          "example_de": "Das Geschäft legt grossen Wert auf zufriedene Kundschaft.",
+          "example_zh": "這家店非常重視滿意的顧客群。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Unsicherheit",
+          "plural": "Unsicherheiten",
+          "zh": "不確定性",
+          "example_de": "Die wirtschaftliche Lage sorgt für grosse Unsicherheit.",
+          "example_zh": "經濟情勢引起了極大的不確定性。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Vorgabe",
+          "plural": "Vorgaben",
+          "zh": "指導方針、規定",
+          "example_de": "Wir müssen die gesetzlichen Vorgaben strikt einhalten.",
+          "example_zh": "我們必須嚴格遵守法律規定。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "kurbeln",
+          "forms": "kurbelt an · kurbelte an · hat angekurbelt",
+          "zh": "刺激、推動",
+          "example_de": "Die Steuersenkung kurbelt die Wirtschaft an.",
+          "example_zh": "減稅政策刺激了經濟。",
+          "is_review": false
+        },
+        {
+          "infinitive": "verzeichnen",
+          "forms": "verzeichnete · hat verzeichnet",
+          "zh": "記錄、創下（數據）",
+          "example_de": "Das Unternehmen hat Rekordgewinne verzeichnet.",
+          "example_zh": "該公司創下了破紀錄的利潤。",
+          "is_review": false
+        },
+        {
+          "infinitive": "erzeugen",
+          "forms": "erzeugt · erzeugte · hat erzeugt",
+          "zh": "產生、製造",
+          "example_de": "Diese Solaranlagen erzeugen saubere Energie.",
+          "example_zh": "這些太陽能設備產生清潔能源。",
+          "is_review": false
+        },
+        {
+          "infinitive": "streichen",
+          "forms": "streicht · strich · hat gestrichen",
+          "zh": "刪除、取消",
+          "example_de": "Wir müssen dieses unrentable Projekt aus dem Plan streichen.",
+          "example_zh": "我們必須從計畫中刪除這個不具效益的專案。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "übermässig",
+          "forms": "übermässiger · am übermässigsten",
+          "zh": "過度的、過多的",
+          "example_de": "Er zeigt ein übermässiges Interesse an dem Projekt.",
+          "example_zh": "他對這個專案表現出過度的興趣。",
+          "is_review": false
+        },
+        {
+          "word": "rappelvoll",
+          "forms": "rappelvoller · am rappelvollsten",
+          "zh": "擠得水洩不通的、滿載的",
+          "example_de": "Am Samstagabend sind die Restaurants in der Innenstadt rappelvoll.",
+          "example_zh": "週六晚上市中心的餐廳都擠滿了人。",
+          "is_review": false
+        },
+        {
+          "word": "optimistisch",
+          "forms": "optimistischer · am optimistischsten",
+          "zh": "樂觀的",
+          "example_de": "Trotz der Krise blickt sie optimistisch in die Zukunft.",
+          "example_zh": "儘管面臨危機，她對未來依然保持樂觀。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "In den nächsten zwei Jahren müssen Bundesrat und Parlament die Feuerwerksinitiative umsetzen.",
+          "zh": "在接下來的兩年中，聯邦委員會與國會必須落實煙火倡議案。"
+        },
+        {
+          "de": "Der Nachfrage nach Feuerwerk tut dies allerdings keinen Abbruch.",
+          "zh": "然而，這對煙火的需求並沒有造成任何負面影響。"
+        },
+        {
+          "de": "Bei der Kundschaft gibt es aktuell eine ‹Jetzt erst recht›-Stimmung.",
+          "zh": "顧客群目前瀰漫著一股「越禁越要買」的氣氛。"
+        },
+        {
+          "de": "Für einen Importeur sei das schwierig.",
+          "zh": "對進口商而言，這點相當困難。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "einen Abbruch tun",
+          "zh": "造成損害、減損",
+          "example_de": "Das schlechte Wetter tut unserer guten Laune keinen Abbruch.",
+          "example_zh": "糟糕的天氣絲毫不減我們的興致。",
+          "is_review": false
+        },
+        {
+          "de": "gut vorbereitet sein auf",
+          "zh": "對……做好充分準備",
+          "example_de": "Wir sind auf alle möglichen Fragen gut vorbereitet.",
+          "example_zh": "我們對所有可能的問題都做好了充分準備。",
+          "is_review": false
+        },
+        {
+          "de": "ins Auge fassen",
+          "zh": "考慮、計畫",
+          "example_de": "Wir fassen einen Umzug in eine andere Stadt ins Auge.",
+          "example_zh": "我們正考慮搬到另一個城市去。",
+          "is_review": false
+        },
+        {
+          "de": "im Voraus",
+          "zh": "預先、事先",
+          "example_de": "Man muss die Tickets mindestens eine Woche im Voraus buchen.",
+          "example_zh": "必須至少在一個禮拜前預訂票券。",
+          "is_review": false
+        }
+      ]
+    },
+    {
+      "id": "srf-2026-12-31-02",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/premiere-im-skispringen-wieso-frauen-erst-jetzt-an-der-vierschanzentournee-teilnehmen",
+      "title_de": "Premiere im Skispringen – Wieso Frauen erst jetzt an der Vierschanzentournee teilnehmen",
+      "title_zh": "跳台滑雪的歷史首秀：為什麼女性直到現在才能參加跳台滑雪四站賽？",
+      "summary_de": "Erstmals in der Geschichte nehmen Frauen an der traditionsreichen Vierschanzentournee teil. Lange Zeit wurden finanzielle Gründe, Zeitplanprobleme und fehlende Infrastruktur als Argumente gegen die Teilnahme genannt. Obwohl der internationale Skiverband FIS die Tournee ankündigte, bevor alle Veranstalter grünes Licht gaben, war die Premiere sportlich ein grosser Erfolg, auch wenn bei Preisgeldern und Regulierungen noch Ungleichheiten bestehen.",
+      "summary_zh": "歷史上女性首次參加傳統的跳台滑雪四站賽。長期以來，官方一直以財務因素、賽程衝突以及缺乏基礎設施作為反對女性參賽的理由。儘管國際滑雪總會（FIS）在所有主辦方點頭前就宣布了這項賽事，但從競技層面來看，首秀取得了巨大的成功，不過在獎金和賽事規定方面仍存在不平等現象。",
+      "key_points": [
+        {
+          "de": "Erstmals in der Geschichte nehmen Frauen an der Vierschanzentournee teil.",
+          "zh": "女性歷史性地首次參加跳台滑雪四站賽。"
+        },
+        {
+          "de": "Finanzielle Gründe und fehlende Infrastruktur haben die Teilnahme lange verzögert.",
+          "zh": "財務因素和缺乏基礎設施長期以來延遲了女性的參賽。"
+        },
+        {
+          "de": "Trotz sportlichem Erfolg gibt es noch grosse Unterschiede bei den Preisgeldern.",
+          "zh": "儘管競技表現成功，但在獎金方面仍然存在巨大差距。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "die",
+          "word": "Vierschanzentournee",
+          "plural": "die Vierschanzentourneen",
+          "zh": "跳台滑雪四站賽",
+          "example_de": "Die Vierschanzentournee zieht jedes Jahr Millionen von Zuschauern an.",
+          "example_zh": "跳台滑雪四站賽每年吸引數百萬觀眾。",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Preisgeld",
+          "plural": "die Preisgelder",
+          "zh": "獎金",
+          "example_de": "Die Sportler fordern faire Preisgelder für Männer und Frauen.",
+          "example_zh": "運動員們要求男女享有公平的獎金。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Infrastruktur",
+          "plural": "die Infrastrukturen",
+          "zh": "基礎設施",
+          "example_de": "Ohne eine moderne Infrastruktur kann kein grosses Turnier stattfinden.",
+          "example_zh": "沒有現代化的基礎設施，就無法舉辦大型賽事。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Veranstalter",
+          "plural": "die Veranstalter",
+          "zh": "主辦方、承辦單位",
+          "example_de": "Die Veranstalter haben strenge Sicherheitsvorkehrungen getroffen.",
+          "example_zh": "主辦方已經採取了嚴格的安全預防措施。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Anatomie",
+          "plural": "die Anatomien",
+          "zh": "解剖學、身體結構",
+          "example_de": "Man muss die Unterschiede in der Anatomie beim Training berücksichtigen.",
+          "example_zh": "在訓練時必須考慮到身體結構上的差異。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "ankündigen",
+          "forms": "kündigt an · kündigte an · hat angekündigt",
+          "zh": "宣布、預告",
+          "example_de": "Die Regierung hat neue Massnahmen zur Wirtschaft angekündigt.",
+          "example_zh": "政府已經宣布了針對經濟的新措施。",
+          "is_review": false
+        },
+        {
+          "infinitive": "aufholen",
+          "forms": "holt auf · holte auf · hat aufgeholt",
+          "zh": "趕上、急起直追",
+          "example_de": "Das Team hat im letzten Quartal wirtschaftlich stark aufgeholt.",
+          "example_zh": "該團隊在上一季度經濟表現上急起直追。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "traditionsreich",
+          "forms": "traditionsreicher · am traditionsreichsten",
+          "zh": "歷史悠久的、傳統深厚的",
+          "example_de": "Dieses traditionsreiche Unternehmen feiert bald sein Jubiläum.",
+          "example_zh": "這家歷史悠久的公司很快就要慶祝週年慶了。",
+          "is_review": false
+        },
+        {
+          "word": "hochstehend",
+          "forms": "hochstehender · am hochstehendsten",
+          "zh": "高品質的、水準很高的",
+          "example_de": "Die Zuschauer sahen ein hochstehendes Fussballspiel.",
+          "example_zh": "觀眾們看到了一場水準極高的足球比賽。",
+          "is_review": false
+        },
+        {
+          "word": "überzeugt",
+          "forms": "überzeugter · am überzeugtesten",
+          "zh": "確信的、深信不疑的",
+          "example_de": "Ich bin überzeugt, dass wir dieses Projekt erfolgreich abschliessen werden.",
+          "example_zh": "我確信我們將能成功完成這個專案。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Die Vierschanzentournee dieses Jahr ist eine spezielle – erstmals nehmen Frauen daran teil.",
+          "zh": "今年的跳台滑雪四站賽非常特別——女性歷史性地首次參與其中。"
+        },
+        {
+          "de": "Der Hauptgrund war bisher sicherlich, dass mit Frauen-Skispringen noch kein Geld zu verdienen war.",
+          "zh": "主要的理由迄今肯定是因為女子跳台滑雪還賺不到錢。"
+        },
+        {
+          "de": "Der Internationale Skiverband FIS steht sich selbst im Weg.",
+          "zh": "國際滑雪總會（FIS）簡直是作繭自縛（阻礙了自己）。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "grünes Licht geben",
+          "zh": "亮綠燈、給予批准",
+          "example_de": "Der Vorstand hat endlich grünes Licht für das neue Projekt gegeben.",
+          "example_zh": "董事會終於為新專案亮起了綠燈（批准了新專案）。",
+          "is_review": false
+        },
+        {
+          "de": "sich selbst im Weg stehen",
+          "zh": "自找麻煩、作繭自縛",
+          "example_de": "Manchmal steht man sich mit seinen Sorgen selbst im Weg.",
+          "example_zh": "有時候人們會被自己的擔憂給絆住（自找麻煩）。",
+          "is_review": false
+        }
+      ]
+    },
+    {
+      "id": "srf-2026-12-31-03",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/wirtschaft/nach-cyberangriff-mobiliar-ruft-ihre-kunden-zur-vorsicht-auf",
+      "title_de": "Nach Cyberangriff – Mobiliar ruft ihre Kunden zur Vorsicht auf",
+      "title_zh": "網路攻擊事件後——莫比利亞保險公司呼籲客戶提高警覺",
+      "summary_de": "Bei der Schweizer Versicherung Mobiliar wurden bei einem Cyberangriff die Daten von rund 700'000 Kundinnen und Kunden entwendet. Das Unternehmen warnt vor möglichen Betrugsversuchen und rät zu erhöhter Vorsicht bei elektronischen Mitteilungen, während Experten auf eine welleartiger Zunahme solcher Angriffe durch künstliche Intelligenz verweisen.",
+      "summary_zh": "瑞士莫比利亞保險公司遭遇網路攻擊，多達約 70 萬名客戶的資料遭到竊取。該公司警告可能出現詐騙企圖，並建議對電子訊息提高警覺，同時專家指出人工智慧正導致此類攻擊浪潮不斷增加。",
+      "key_points": [
+        {
+          "de": "Bei der Mobiliar wurden die Daten von 700'000 Kundinnen und Kunden entwendet.",
+          "zh": "莫比利亞保險公司有 70 萬名客戶的資料遭到竊取。"
+        },
+        {
+          "de": "Das Unternehmen befürchtet Betrugsversuche durch gefälschte E-Mails oder SMS.",
+          "zh": "該公司擔憂會透過偽造的電子郵件或簡訊發生詐騙企圖。"
+        },
+        {
+          "de": "Das Bundesamt für Cybersicherheit rät zu besonderer Vorsicht bei digitalen Mitteilungen.",
+          "zh": "聯邦網路安全局建議對數位訊息保持特別警惕。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "der",
+          "word": "Cyberangriff",
+          "plural": "die Cyberangriffe",
+          "zh": "網路攻擊",
+          "example_de": "Wegen des Cyberangriffs mussten alle Computersysteme vorübergehend abgeschaltet werden.",
+          "example_zh": "由於這次網路攻擊，所有電腦系統被迫暫時關閉。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Vorsicht",
+          "plural": "-",
+          "zh": "小心、謹慎",
+          "example_de": "Bei verdächtigen E-Mails ist stets höchste Vorsicht geboten.",
+          "example_zh": "面對可疑的電子郵件，隨時都必須高度謹慎。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Schwachstelle",
+          "plural": "die Schwachstellen",
+          "zh": "漏洞、弱點",
+          "example_de": "IT-Experten haben eine gefährliche Schwachstelle im System entdeckt.",
+          "example_zh": "資訊科技專家在系統中發現了一個危險的漏洞。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Mitteilung",
+          "plural": "die Mitteilungen",
+          "zh": "通知、訊息",
+          "example_de": "Sie erhalten in Kürze eine offizielle Mitteilung per E-Mail.",
+          "example_zh": "您將很快收到一封官方的電子郵件通知。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Zweifel",
+          "plural": "die Zweifel",
+          "zh": "懷疑、疑慮",
+          "example_de": "Bei jeglichen Zweifeln sollten Sie den Kundenservice kontaktieren.",
+          "example_zh": "若有任何疑慮，您應該聯繫客服人員。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "entwenden",
+          "forms": "entwendet · entwendete · hat entwendet",
+          "zh": "偷竊、竊取",
+          "example_de": "Unbekannte Täter haben vertrauliche Dokumente aus dem Büro entwendet.",
+          "example_zh": "不明犯案人士從辦公室偷走了機密文件。",
+          "is_review": false
+        },
+        {
+          "infinitive": "befürchten",
+          "forms": "befürchtet · befürchtete · hat befürchtet",
+          "zh": "擔憂、害怕發生",
+          "example_de": "Die Geschäftsführung befürchtet einen großen finanziellen Schaden.",
+          "example_zh": "管理階層擔憂會造成巨大的財務損失。",
+          "is_review": false
+        },
+        {
+          "infinitive": "betrügen",
+          "forms": "betrügt · betrog · hat betrogen",
+          "zh": "欺騙、詐騙",
+          "example_de": "Kriminelle versuchen oft, ältere Menschen am Telefon zu betrügen.",
+          "example_zh": "罪犯經常試圖在電話中詐騙老年人。",
+          "is_review": false
+        },
+        {
+          "infinitive": "zurückführen",
+          "forms": "führt zurück · führte zurück · hat zurückgeführt",
+          "zh": "歸因於、將……追溯到",
+          "example_de": "Die Polizei führt den Vorfall auf einen technischen Defekt zurück.",
+          "example_zh": "警方將這起事件歸因於技術故障。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "heikel",
+          "forms": "heikler · am heikelsten",
+          "zh": "敏感的、棘手的",
+          "example_de": "Das Thema Datenschutz ist derzeit besonders heikel.",
+          "example_zh": "資料保護這個議題目前特別敏感。",
+          "is_review": false
+        },
+        {
+          "word": "gefälscht",
+          "forms": "",
+          "zh": "偽造的、假的",
+          "example_de": "Er fiel auf eine gefälschte Eintrittskarte herein.",
+          "example_zh": "他買到了一張偽造的入場券而受騙。",
+          "is_review": false
+        },
+        {
+          "word": "automatisiert",
+          "forms": "",
+          "zh": "自動化的",
+          "example_de": "Viele Routineaufgaben im Büro werden heutzutage automatisiert.",
+          "example_zh": "辦公室裡的許多日常事務現在都是自動化的。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Nun aber hat die Mobiliar die Zahl massiv nach oben korrigiert: Sie spricht inzwischen von 700'000 betroffenen Personen.",
+          "zh": "然而，莫比利亞保險公司現在大幅向上修正了這個數字：他們目前表示受影響的人數達 70 萬人。"
+        },
+        {
+          "de": "Gleichwohl hat das Unternehmen bei der Polizei eine Strafanzeige eingereicht – gegen Unbekannt.",
+          "zh": "儘管如此，該企業仍向警方提出了刑事告訴——針對不明人士。"
+        },
+        {
+          "de": "Diese Welle an Cyberangriffen führt das Bundesamt vor allem auf sogenannte KI-Agenten zurück.",
+          "zh": "聯邦局將這波網路攻擊浪潮主要歸因於所謂的人工智慧代理程式。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "zur Vorsicht aufrufen",
+          "zh": "呼籲提高警覺、呼籲小心",
+          "example_de": "Die Behörden rufen die Bevölkerung wegen des Sturms zur Vorsicht auf.",
+          "example_zh": "由於風暴來襲，當局呼籲民眾提高警覺。",
+          "is_review": false
+        },
+        {
+          "de": "Zugriff auf etw. erlangen",
+          "zh": "獲得對某事的存取權／訪問權",
+          "example_de": "Hacker versuchten, Zugriff auf die Kundendatenbank zu erlangen.",
+          "example_zh": "駭客企圖獲得客戶資料庫的存取權。",
+          "is_review": false
+        },
+        {
+          "de": "eine Strafanzeige einreichen",
+          "zh": "提出刑事告訴",
+          "example_de": "Nach dem Diebstahl hat sie sofort eine Strafanzeige eingereicht.",
+          "example_zh": "失竊發生後，她立刻提出了刑事告訴。",
+          "is_review": false
+        },
+        {
+          "de": "Zweifel hegen",
+          "zh": "心存懷疑、抱持疑問",
+          "example_de": "Einige Experten hegen Zweifel an der Wirksamkeit dieser Maßnahme.",
+          "example_zh": "某些專家對這項措施的有效性抱持懷疑態度。",
+          "is_review": false
+        }
+      ]
+    }
+  ]
+}
