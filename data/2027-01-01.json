@@ -1,0 +1,491 @@
+{
+  "date": "2027-01-01",
+  "podcasts": [
+    {
+      "show": "heute morgen",
+      "title": "«Gute Gespräche» zwischen USA und Kuba",
+      "duration": "537",
+      "audio_url": "https://download-media.srf.ch/world/audio/HeuteMorgen_radio/2026/12/HeuteMorgen_radio_AUDI20261230_NR_0034_3b8d0d4b0eba4c7c95cad4ddd3d7c12c.mp3?d=ap&assetId=2a7b4179-2ab2-364c-aaa5-2f0b3367576c"
+    }
+  ],
+  "articles": [
+    {
+      "id": "srf-2027-01-01-01",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/neu-freigegebenes-archiv-vor-30-jahren-die-schweiz-auf-der-aussenpolitischen-achterbahn",
+      "title_de": "Neu freigegebenes Archiv – Vor 30 Jahren: Die Schweiz auf der aussenpolitischen Achterbahn",
+      "title_zh": "新解密的檔案：三十年前的瑞士在外交雲霄飛車上",
+      "summary_de": "Das neu freigegebene Archiv der Forschungsstelle Dodis zeigt, dass sich die Schweiz vor 30 Jahren aussenpolitisch in einer schwierigen Phase befand. Während die Verhandlungen mit der EU steckten und die Krise um nachrichtenlose Vermögen zunahm, übernahm die Schweiz den OSZE-Vorsitz und intensivierte gleichzeitig die Kontakte zu asiatischen Wachstumsmärkten wie China.",
+      "summary_zh": "瑞士外交檔案研究中心（Dodis）新解密的檔案顯示，三十年前的瑞士在外交上處於艱難階段。正當與歐盟的談判陷入停滯、無人認領資產危機擴大之際，瑞士接任歐洲安全暨合作組織（OSZE）輪值主席國，同時加強了與中國等亞洲成長型市場的聯繫。",
+      "key_points": [
+        {
+          "de": "Die bilateralen Verhandlungen mit der EU waren im Jahr 1996 in eine Sackgasse geraten.",
+          "zh": "瑞士與歐盟的雙邊談判在1996年陷入了死胡同。"
+        },
+        {
+          "de": "Der OSZE-Vorsitz brachte der Schweiz internationale Anerkennung und einen wohltuenden Kontrast.",
+          "zh": "歐安組織的主席任期為瑞士帶來了國際肯定與令人寬慰的對比。"
+        },
+        {
+          "de": "Die Schweiz geriet wegen nachrichtenloser Vermögen und ihrer Rolle im Zweiten Weltkrieg massiv unter Druck.",
+          "zh": "瑞士因無人認領資產及其在第二次世界大戰中的角色而承受了巨大壓力。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "die",
+          "word": "Sackgasse",
+          "plural": "die Sackgassen",
+          "zh": "死胡同、困境",
+          "example_de": "Unsere Verhandlungen sind völlig in eine Sackgasse geraten.",
+          "example_zh": "我們的談判完全陷入了困境。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Kontrast",
+          "plural": "die Kontraste",
+          "zh": "對比",
+          "example_de": "Die ruhige Natur bildet einen schönen Kontrast zum lauten Stadtleben.",
+          "example_zh": "安靜的大自然與喧鬧的都市生活形成了美麗的對比。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Staatskrise",
+          "plural": "die Staatskrisen",
+          "zh": "國 家危機",
+          "example_de": "Das Land befindet sich nach den Wahlen in einer schweren Staatskrise.",
+          "example_zh": "該國在選舉後陷入嚴重的國家危機。",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Vermögen",
+          "plural": "die Vermögen",
+          "zh": "財產、資產",
+          "example_de": "Er hat sich durch harte Arbeit ein großes Vermögen aufgebaut.",
+          "example_zh": "他透過努力工作累積了龐大財產。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "hervorrufen",
+          "forms": "ruft hervor · rief hervor · hat hervorgerufen",
+          "zh": "引起、招致",
+          "example_de": "Die neuen Steuern haben heftige Reaktionen hervorgerufen.",
+          "example_zh": "新稅收引起了激烈的反應。",
+          "is_review": false
+        },
+        {
+          "infinitive": "überschatten",
+          "forms": "überschattet · überschattete · hat überschattet",
+          "zh": "使陰暗、使失色、籠罩",
+          "example_de": "Der Skandal hat die gesamte Feier überschattet.",
+          "example_zh": "這起醜聞為整個慶祝活動蒙上了陰影。",
+          "is_review": false
+        },
+        {
+          "infinitive": "bilanzieren",
+          "forms": "bilanziert · bilanzierte · hat bilanziert",
+          "zh": "總結、評估",
+          "example_de": "Zum Jahresende müssen wir unsere Ergebnisse bilanzieren.",
+          "example_zh": "年底時我們必須總結我們的成果。",
+          "is_review": false
+        },
+        {
+          "infinitive": "empfangen",
+          "forms": "empfängt · empfing · hat empfangen",
+          "zh": "接待、迎接",
+          "example_de": "Der Minister hat die Delegation im Rathaus empfangen.",
+          "example_zh": "部長在市政府接待了代表團。",
+          "is_review": false
+        },
+        {
+          "infinitive": "einsetzen",
+          "forms": "setzt ein · setzte ein · hat eingesetzt",
+          "zh": "設立、任命、投入",
+          "example_de": "Die Regierung hat eine Kommission zur Untersuchung eingesetzt.",
+          "example_zh": "政府已經成立了一個調查委員會。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "schleppend",
+          "forms": "schleppender · am schleppendsten",
+          "zh": "緩慢的、拖延的",
+          "example_de": "Die Verhandlungen verlaufen leider sehr schleppend.",
+          "example_zh": "談判進展不幸地非常緩慢。",
+          "is_review": false
+        },
+        {
+          "word": "wohltuend",
+          "forms": "wohltuender · am wohltuendsten",
+          "zh": "舒暢的、令人寬慰的",
+          "example_de": "Seine ruhige Art war in dieser stressigen Situation sehr wohltuend.",
+          "example_zh": "在這種緊張的情況下，他沉穩的態度讓人感到十分寬慰。",
+          "is_review": false
+        },
+        {
+          "word": "bedeutsam",
+          "forms": "bedeutsamer · am bedeutsamsten",
+          "zh": "重大的、意味深長的",
+          "example_de": "Das ist ein sehr bedeutsamer Schritt für unsere Firma.",
+          "example_zh": "這對我們公司來說是意義重大的一步。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Europapolitisch steckte die Schweiz 1996 noch immer in einer Sackgasse.",
+          "zh": "在歐洲政策方面，瑞士在1996年仍然陷入死胡同。"
+        },
+        {
+          "de": "Angesichts der schleppenden Verhandlungen mit der EU war es für die Schweiz ein wohltuender Kontrast, dass sie 1996 den Vorsitz der Organisation für Sicherheit und Zusammenarbeit in Europa übernahm.",
+          "zh": "面對與歐盟進展緩慢的談判，瑞士在1996年接任歐洲安全暨合作組織（OSZE）的主席職務，對瑞士而言是一個令人寬慰的對比。"
+        },
+        {
+          "de": "Doch die aussenpolitischen Erfolge wurden überschattet von einer Staatskrise, die immer grössere Ausmasse annahm.",
+          "zh": "然而，這些外交上的成功卻被一場規模日益擴大的國家危機給蒙上了陰影。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "unter Druck geraten",
+          "zh": "陷入壓力、受到壓力",
+          "example_de": "Wegen der schlechten Zahlen ist das Management stark unter Druck geraten.",
+          "example_zh": "由於糟糕的數據，管理階層面臨了巨大的壓力。",
+          "is_review": false
+        },
+        {
+          "de": "Zweifel zum Ausdruck bringen",
+          "zh": "表達懷疑",
+          "example_de": "Mehrere Experten haben ihre Zweifel am neuen Konzept zum Ausdruck gebracht.",
+          "example_zh": "多位專家對新方案表達了他們的懷疑。",
+          "is_review": false
+        },
+        {
+          "de": "zum Handeln gezwungen sein",
+          "zh": "被迫採取行動",
+          "example_de": "Nach dem Skandal war die Firma zum Handeln gezwungen.",
+          "example_zh": "醜聞發生後，公司被迫採取行動。",
+          "is_review": false
+        }
+      ]
+    },
+    {
+      "id": "srf-2027-01-01-02",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/tragoedie-von-crans-montana-ein-jahr-nach-brandkatastrophe-gedenkfeier-steht-an",
+      "title_de": "Tragödie von Crans-Montana – Ein Jahr nach Brandkatastrophe: Gedenkfeier steht an",
+      "title_zh": "克朗斯蒙塔納悲劇 – 火災災難滿一週年：追悼會即將舉行",
+      "summary_de": "Ein Jahr nach der verheerenden Brandkatastrophe in Crans-Montana gedenken die Angehörigen und die Öffentlichkeit der Opfer. Eine offizielle Gedenkfeier ist geplant, um den Betroffenen Trost zu spenden und die Erinnerung wachzuhalten.",
+      "summary_zh": "在克朗斯蒙塔納毀滅性的火災災難滿一週年之際，家屬與社會大眾一同悼念罹難者。官方計劃舉辦追悼會，為受影響的人們提供慰藉並維持記憶。",
+      "key_points": [
+        {
+          "de": "Ein Jahr nach der Brandkatastrophe findet eine offizielle Gedenkfeier statt.",
+          "zh": "火災災難發生滿一週年之際，將舉辦官方追悼會。"
+        },
+        {
+          "de": "Die Angehörigen und die gesamte Öffentlichkeit gedenken der Opfer.",
+          "zh": "家屬與全體社會大眾共同悼念罹難者。"
+        },
+        {
+          "de": "Die Veranstaltung soll den Betroffenen Trost spenden.",
+          "zh": "該活動旨在為受影響者提供慰藉。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "die",
+          "word": "Tragödie",
+          "plural": "Tragödien",
+          "zh": "悲劇",
+          "example_de": "Diese schreckliche Tragödie hat das ganze Land erschüttert.",
+          "example_zh": "這場可怕的悲劇震撼了整個國家。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Brandkatastrophe",
+          "plural": "Brandkatastrophen",
+          "zh": "火災災難",
+          "example_de": "Die Ursache der Brandkatastrophe wird noch immer untersucht.",
+          "example_zh": "這場火災災難的原因仍在調查中。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Gedenkfeier",
+          "plural": "Gedenkfeiern",
+          "zh": "追悼會、紀念儀式",
+          "example_de": "An der Gedenkfeier nehmen zahlreiche Politiker teil.",
+          "example_zh": "許多政治人物參加了追悼會。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Angehörige",
+          "plural": "Angehörigen",
+          "zh": "家屬、親屬",
+          "example_de": "Die Polizei hat die Angehörigen sofort benachrichtigt.",
+          "example_zh": "警方已第一時間通知家屬。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Trost",
+          "plural": "-",
+          "zh": "慰藉、安慰",
+          "example_de": "Ihre Worte waren mir ein großer Trost in dieser schweren Zeit.",
+          "example_zh": "在這艱難的時刻，你的話語給了我很大的安慰。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "gedenken",
+          "forms": "gedenkt · gedachte · hat gedacht",
+          "zh": "悼念、緬懷",
+          "example_de": "Wir gedenken heute der Opfer des schweren Unglücks.",
+          "example_zh": "我們今天悼念這場嚴重不幸事件的罹難者。",
+          "is_review": false
+        },
+        {
+          "infinitive": "erschüttern",
+          "forms": "erschüttert · erschütterte · hat erschüttert",
+          "zh": "震撼、使動搖",
+          "example_de": "Die Nachrichten aus dem Krisengebiet haben uns tief erschüttert.",
+          "example_zh": "來自危機地區的消息讓我們深感震撼。",
+          "is_review": false
+        },
+        {
+          "infinitive": "benachrichtigen",
+          "forms": "benachrichtigt · benachrichtigte · hat benachrichtigt",
+          "zh": "通知、告知",
+          "example_de": "Bitte benachrichtigen Sie mich sofort, wenn es Neuigkeiten gibt.",
+          "example_zh": "如果有任何新消息，請立刻通知我。",
+          "is_review": false
+        },
+        {
+          "infinitive": "unterstatten",
+          "forms": "untersucht · untersuchte · hat untersucht",
+          "zh": "調查、檢查",
+          "example_de": "Experten untersuchen die genaue Ursache des Unfalls.",
+          "example_zh": "專家們正在調查事故的確切原因。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "verheerend",
+          "forms": "verheerender · am verheerendsten",
+          "zh": "毀滅性的、災難性的",
+          "example_de": "Das Unwetter hat verheerende Schäden hinterlassen.",
+          "example_zh": "這場暴風雨留下了毀滅性的災情。",
+          "is_review": false
+        },
+        {
+          "word": "offiziell",
+          "forms": "offizieller · am offiziellsten",
+          "zh": "官方的、正式的",
+          "example_de": "Es gibt noch keine offizielle Bestätigung für diese Information.",
+          "example_zh": "這項資訊目前還沒有官方證實。",
+          "is_review": false
+        },
+        {
+          "word": "schrecklich",
+          "forms": "schrecklicher · am schrecklichsten",
+          "zh": "可怕的、駭人聽聞的",
+          "example_de": "Das war eine schreckliche Erfahrung für alle Beteiligten.",
+          "example_zh": "對所有參與者來說，那是一次可怕的經驗。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Ein Jahr nach der Brandkatastrophe in Crans-Montana steht eine Gedenkfeier an.",
+          "zh": "在克朗斯蒙塔納發生火災災難滿一週年之際，即將舉行追悼會。"
+        },
+        {
+          "de": "Einige Elemente auf SRF.ch funktionieren nur mit aktiviertem JavaScript.",
+          "zh": "SRF.ch 上的某些元素必須啟用 JavaScript 才能正常運作。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "eine Gedenkfeier abhalten",
+          "zh": "舉行追悼會",
+          "example_de": "Die Gemeinde wird am Wochenende eine Gedenkfeier abhalten.",
+          "example_zh": "社區將於週末舉行追悼會。",
+          "is_review": false
+        },
+        {
+          "de": "Untersuchungen einleiten",
+          "zh": "展開調查",
+          "example_de": "Die Behörden haben sofort Untersuchungen eingeleitet.",
+          "example_zh": "官方隨即展開了調查。",
+          "is_review": false
+        },
+        {
+          "de": "Trost spenden",
+          "zh": "給予慰藉、安慰",
+          "example_de": "In dieser schweren Stunde möchte ich Ihnen mein Beileid aussprechen und Trost spenden.",
+          "example_zh": "在這艱難的時刻，我想向您表達哀悼並給予慰藉。",
+          "is_review": false
+        },
+        {
+          "de": "sich ein Bild machen",
+          "zh": "親自了解情況、留下印象",
+          "example_de": "Der Minister reiste in das Katastrophengebiet, um sich vor Ort ein Bild zu machen.",
+          "example_zh": "部長前往災區，以便親自了解當地情況。",
+          "is_review": false
+        }
+      ]
+    },
+    {
+      "id": "srf-2027-01-01-03",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/jahrestag-der-brandkatastrophe-neujahrsnacht-in-crans-montana-im-zeichen-des-gedenkens",
+      "title_de": "Jahrestag der Brandkatastrophe – Neujahrsnacht in Crans-Montana im Zeichen des Gedenkens",
+      "title_zh": "火災悲劇週年紀念：克朗莫塔納的跨年夜充滿追思氛圍",
+      "summary_de": "Die Neujahrsnacht stand in Crans-Montana im Zeichen des Gedenkens an die Opfer einer Brandkatastrophe vor einem Jahr. Mit Kirchenglocken, stillen Momenten und einer offiziellen Gedenkfeier gedachten Hinterbliebene, Behörden und internationale Politiker der Opfer.",
+      "summary_zh": "克朗莫塔納的跨年夜充滿了對一年前火災悲劇罹難者的追思氛圍。家屬、官方代表以及國際政治人物透過教堂鐘聲、默哀時刻與官方追悼會來悼念罹難者。",
+      "key_points": [
+        {
+          "de": "Um genau 1:27 Uhr läuteten die Kirchenglocken, um an den Ausbruch des Feuers zu erinnern.",
+          "zh": "凌晨一點二十七分整，教堂鐘聲響起，以紀念火災的發生時刻。"
+        },
+        {
+          "de": "Der Schweizer Bundespräsident und internationale Politiker drückten ihr Mitgefühl aus.",
+          "zh": "瑞士聯邦總統與國際政治人物紛紛表達哀悼之意。"
+        },
+        {
+          "de": "Italien hatte zuvor Versäumnisse bei den Ermittlungen der Schweizer Behörden kritisiert.",
+          "zh": "義大利先前曾批評瑞士當局在調查上有疏失。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "das",
+          "word": "Gedenken",
+          "plural": "das Gedenken",
+          "zh": "追思、紀念",
+          "example_de": "Die Veranstaltung findet zum Gedenken an die Opfer statt.",
+          "example_zh": "這場活動是為了紀念罹難者而舉辦的。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Hinterbliebene",
+          "plural": "die Hinterbliebenen",
+          "zh": "遺屬、家屬",
+          "example_de": "Die Hinterbliebenen fordern Gerechtigkeit und Aufklärung.",
+          "example_zh": "家屬要求正義與真相。",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Unglück",
+          "plural": "Unglücke",
+          "zh": "不幸事故、災難",
+          "example_de": "Niemand konnte dieses schreckliche Unglück verhindern.",
+          "example_zh": "沒有人能夠阻止這場可怕的不幸事故。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Ermittlung",
+          "plural": "Ermittlungen",
+          "zh": "調查",
+          "example_de": "Die Ermittlungen der Polizei dauern noch immer an.",
+          "example_zh": "警察的調查工作仍在持續進行中。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "ausbrechen",
+          "forms": "bricht aus · brach aus · ist ausgebrochen",
+          "zh": "爆發（火災、戰爭等）",
+          "example_de": "Plötzlich ist in der Küche ein Feuer ausgebrochen.",
+          "example_zh": "廚房裡突然爆發了一場火災。",
+          "is_review": false
+        },
+        {
+          "infinitive": "vorwerfen",
+          "forms": "wirft vor · warf vor · hat vorgeworfen",
+          "zh": "責備、指責",
+          "example_de": "Man wirft der Regierung vor, zu spät reagiert zu haben.",
+          "example_zh": "有人指責政府反應太慢。",
+          "is_review": false
+        },
+        {
+          "infinitive": "innehalten",
+          "forms": "hält inne · hielt inne · hat innegehalten",
+          "zh": "停下、沉思、默哀",
+          "example_de": "In diesem Moment sollten wir alle kurz innehalten.",
+          "example_zh": "在這個時刻，我們所有人都應該暫時停下腳步沉思。",
+          "is_review": false
+        },
+        {
+          "infinitive": "versammeln",
+          "forms": "versammelt · versammelte · hat versammelt",
+          "zh": "聚集、集合",
+          "example_de": "Viele Menschen haben sich vor dem Rathaus versammelt.",
+          "example_zh": "許多人聚集在市政府前面。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "betroffen",
+          "forms": "betroffener · am betroffensten",
+          "zh": "受影響的、受災的",
+          "example_de": "Die Hilfsorganisation unterstützt die betroffenen Familien.",
+          "example_zh": "該救援組織正全力協助受災家庭。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Die Neujahrsnacht stand im Zeichen des Gedenkens an die Opfer der Brandkatastrophe, bei der 41 Menschen ums Leben kamen.",
+          "zh": "跨年夜充滿了對火災悲劇罹難者的追思氛圍，該場悲劇共造成四1人喪生。"
+        },
+        {
+          "de": "Vor dem Unglücksort sei es ganz still gewesen, sagt Wallis-Korrespondentin Anna-Lisa Achtermann.",
+          "zh": "瓦萊州特派記者安娜-麗莎·阿赫特曼表示，事發現場非常安靜。"
+        },
+        {
+          "de": "Heute halte die ganze Schweiz im Gedenken an die Opfer inne, schrieb Cassis am Abend in einem Beitrag auf der Plattform X.",
+          "zh": "卡西斯當晚在社群平台 X 的發文中寫道，今天全瑞士都在悼念罹難者而停下腳步。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "im Zeichen des Gedenkens stehen",
+          "zh": "充滿追思氛圍、以紀念為主題",
+          "example_de": "Das gesamte Wochenende steht im Zeichen des Gedenkens.",
+          "example_zh": "整個週末都充滿了追思悼念的氛圍。",
+          "is_review": false
+        },
+        {
+          "de": "an der Seite von jemandem stehen",
+          "zh": "支持某人、與某人站在一起",
+          "example_de": "Wir werden in dieser schwierigen Zeit an Ihrer Seite stehen.",
+          "example_zh": "我們在這個艱難的時刻會與你們站在一起。",
+          "is_review": false
+        },
+        {
+          "de": "Vorwürfe erheben / Vorwürfe machen",
+          "zh": "提出指責、責難",
+          "example_de": "Die Opposition erhebt schwere Vorwürfe gegen den Minister.",
+          "example_zh": "反對黨對部長提出了嚴厲的指責。",
+          "is_review": false
+        }
+      ]
+    }
+  ]
+}

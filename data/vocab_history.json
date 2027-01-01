@@ -177,7 +177,7 @@
   },
   "N:Herausforderung": {
     "first_seen": "2026-12-27",
-    "count": 5
+    "count": 6
   },
   "N:Wassermangel": {
     "first_seen": "2026-12-27",
@@ -301,7 +301,7 @@
   },
   "C:eine Rolle spielen": {
     "first_seen": "2026-12-27",
-    "count": 9
+    "count": 10
   },
   "C:einen Anlauf auf etw. nehmen": {
     "first_seen": "2026-12-27",
@@ -617,7 +617,7 @@
   },
   "V:planen": {
     "first_seen": "2026-12-28",
-    "count": 1
+    "count": 2
   },
   "V:zählen": {
     "first_seen": "2026-12-28",
@@ -1201,6 +1201,178 @@
   },
   "C:Zweifel hegen": {
     "first_seen": "2026-12-31",
+    "count": 1
+  },
+  "N:Sackgasse": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "N:Kontrast": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "N:Staatskrise": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "N:Vermögen": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "V:hervorrufen": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "V:überschatten": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "V:bilanzieren": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "V:empfangen": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "V:einsetzen": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "A:schleppend": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "A:wohltuend": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "A:bedeutsam": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "C:unter Druck geraten": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "C:Zweifel zum Ausdruck bringen": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "C:zum Handeln gezwungen sein": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "N:Tragödie": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "N:Brandkatastrophe": {
+    "first_seen": "2027-01-01",
+    "count": 2
+  },
+  "N:Gedenkfeier": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "N:Angehörige": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "N:Trost": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "V:gedenken": {
+    "first_seen": "2027-01-01",
+    "count": 2
+  },
+  "V:erschüttern": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "V:benachrichtigen": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "V:unterstatten": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "A:verheerend": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "A:offiziell": {
+    "first_seen": "2027-01-01",
+    "count": 2
+  },
+  "A:schrecklich": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "C:eine Gedenkfeier abhalten": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "C:Untersuchungen einleiten": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "C:Trost spenden": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "C:sich ein Bild machen": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "N:Gedenken": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "N:Hinterbliebene": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "N:Unglück": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "N:Ermittlung": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "V:ausbrechen": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "V:vorwerfen": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "V:innehalten": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "V:versammeln": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "A:betroffen": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "C:im Zeichen des Gedenkens stehen": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "C:an der Seite von jemandem stehen": {
+    "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "C:Vorwürfe erheben / Vorwürfe machen": {
+    "first_seen": "2027-01-01",
     "count": 1
   }
 }
