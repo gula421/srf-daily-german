@@ -185,7 +185,7 @@
   },
   "N:Defizit": {
     "first_seen": "2026-12-27",
-    "count": 2
+    "count": 3
   },
   "N:Bedarf": {
     "first_seen": "2026-12-27",
@@ -201,7 +201,7 @@
   },
   "V:umsetzen": {
     "first_seen": "2026-12-27",
-    "count": 3
+    "count": 4
   },
   "V:mithelfen": {
     "first_seen": "2026-12-27",
@@ -301,7 +301,7 @@
   },
   "C:eine Rolle spielen": {
     "first_seen": "2026-12-27",
-    "count": 10
+    "count": 13
   },
   "C:einen Anlauf auf etw. nehmen": {
     "first_seen": "2026-12-27",
@@ -365,7 +365,7 @@
   },
   "C:Kritik an etw. üben": {
     "first_seen": "2026-12-27",
-    "count": 5
+    "count": 7
   },
   "C:zur Verfügung stehen": {
     "first_seen": "2026-12-27",
@@ -781,7 +781,7 @@
   },
   "N:Bestand": {
     "first_seen": "2026-12-29",
-    "count": 1
+    "count": 2
   },
   "N:Nahrungsquelle": {
     "first_seen": "2026-12-29",
@@ -1101,7 +1101,7 @@
   },
   "N:Infrastruktur": {
     "first_seen": "2026-12-31",
-    "count": 1
+    "count": 2
   },
   "N:Veranstalter": {
     "first_seen": "2026-12-31",
@@ -1373,6 +1373,194 @@
   },
   "C:Vorwürfe erheben / Vorwürfe machen": {
     "first_seen": "2027-01-01",
+    "count": 1
+  },
+  "N:Vorschlag": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "N:Steuererhöhung": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "N:Kompromiss": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "N:Gemeinde": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:beteiligen": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:einsparen": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:prüfen": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:ablehnen": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:sanieren": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:stagnieren": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "A:defizitär": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "A:obligatorisch": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "A:finanziell": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "C:ins Visier geraten": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "C:einen Vorschlag im Raum stehen": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "C:Kosten tragen": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "N:Abschuss": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "N:Population": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "N:Zuwanderung": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "N:Massnahme": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "N:Jagdgesetz": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:verkraften": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:widersprechen": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:sich wehren": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:orientieren": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:gefährden": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "A:mutmasslich": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "A:wiederholt": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "A:wesentlich": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "C:auf lange Sicht": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "C:Massnahmen ergreifen": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "N:Sauerstoff": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "N:Phosphor": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "N:Umsetzung": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "N:Wasserqualität": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "N:Landwirtschaft": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "N:Biodiversität": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:stocken": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:belüften": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:anreichern": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:ausbremsen": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "V:untersagen": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "A:künstlich": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "A:federführend": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "A:umstritten": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "C:Abhilfe schaffen": {
+    "first_seen": "2027-01-02",
+    "count": 1
+  },
+  "C:infrage stellen": {
+    "first_seen": "2027-01-02",
     "count": 1
   }
 }

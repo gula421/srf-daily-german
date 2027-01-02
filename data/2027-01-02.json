@@ -1,0 +1,540 @@
+{
+  "date": "2027-01-02",
+  "podcasts": [
+    {
+      "show": "heute morgen",
+      "title": "«Gute Gespräche» zwischen USA und Kuba",
+      "duration": "537",
+      "audio_url": "https://download-media.srf.ch/world/audio/HeuteMorgen_radio/2026/12/HeuteMorgen_radio_AUDI20261230_NR_0034_3b8d0d4b0eba4c7c95cad4ddd3d7c12c.mp3?d=ap&assetId=2a7b4179-2ab2-364c-aaa5-2f0b3367576c"
+    }
+  ],
+  "articles": [
+    {
+      "id": "srf-2027-01-02-01",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/solidaritaet-unter-gemeinden-hallenbaeder-sind-teuer-gemeinsam-gehts-besser",
+      "title_de": "Solidarität unter Gemeinden – Hallenbäder sind teuer – gemeinsam gehts besser",
+      "title_zh": "各行政區之間的互助合作——室內游泳池造價高昂——攜手合作效果更好",
+      "summary_de": "Da Hallenbäder für einzelne Gemeinden oft zu teuer und defizitär sind, diskutieren viele über Schliessungen oder Einschränkungen. Als Lösung gilt die regionale Zusammenarbeit, bei der sich mehrere Gemeinden finanziell an Bau- und Betriebskosten beteiligen.",
+      "summary_zh": "由於室內游泳池對單一行政區而言往往過於昂貴且呈現赤字，許多地方正在討論關閉或縮減相關設施。跨區合作被視為解決方案，讓多個行政區共同分擔建設與營運成本。",
+      "key_points": [
+        {
+          "de": "Hallenbäder sind für einzelne Gemeinden oft finanziell nicht tragbar.",
+          "zh": "室內游泳池對個別行政區而言，財務上往往難以負荷。"
+        },
+        {
+          "de": "Teure Infrastruktur wie Bäder gerät bei Sparmaßnahmen schnell ins Visier.",
+          "zh": "像游泳池這樣昂貴的基礎設施，在採取撙節措施時很快就會成為目標。"
+        },
+        {
+          "de": "Regionale Verbünde können helfen, die Betriebskosten gemeinsam zu tragen.",
+          "zh": "區域性聯合組織有助於共同分擔營運成本。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "der",
+          "word": "Vorschlag",
+          "plural": "Vorschläge",
+          "zh": "建議、提議",
+          "example_de": "Sein Vorschlag zur Senkung der Kosten fand große Zustimmung.",
+          "example_zh": "他降低成本的建議獲得了高度認同。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Steuererhöhung",
+          "plural": "Steuererhöhungen",
+          "zh": "調高稅收、加稅",
+          "example_de": "Die Bürger haben gegen die geplante Steuererhöhung protestiert.",
+          "example_zh": "市民們抗議計劃中的調高稅收。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Kompromiss",
+          "plural": "Kompromisse",
+          "zh": "妥協、折衷方案",
+          "example_de": "Beide Parteien mussten im Streit einen Kompromiss finden.",
+          "example_zh": "雙方必須在爭端中找到一個折衷方案。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Gemeinde",
+          "plural": "Gemeinden",
+          "zh": "行政區、市鎮",
+          "example_de": "Die Gemeinde plant den Bau eines neuen Kulturzentrums.",
+          "example_zh": "這個市鎮計畫興建一座新的文化中心。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "beteiligen",
+          "forms": "beteiligt · beteiligte · hat beteiligt",
+          "zh": "參與、分擔",
+          "example_de": "Mehrere Nachbargemeinden beteiligen sich an den Kosten.",
+          "example_zh": "幾個鄰近的市鎮共同分擔這些費用。",
+          "is_review": false
+        },
+        {
+          "infinitive": "einsparen",
+          "forms": "spart ein · sparte ein · hat eingespart",
+          "zh": "節省、撙節",
+          "example_de": "Die Verwaltung muss im nächsten Jahr drastisch einsparen.",
+          "example_zh": "行政部門明年必須大幅撙節開支。",
+          "is_review": false
+        },
+        {
+          "infinitive": "prüfen",
+          "forms": "prüft · prüfte · hat geprüft",
+          "zh": "審查、評估",
+          "example_de": "Der Stadtrat prüft derzeit verschiedene Möglichkeiten.",
+          "example_zh": "市議會目前正在評估各種可能性。",
+          "is_review": false
+        },
+        {
+          "infinitive": "ablehnen",
+          "forms": "lehnt ab · lehnte ab · hat abgelehnt",
+          "zh": "拒絕、否決",
+          "example_de": "Das Parlament hat den Haushaltsplan knapp abgelehnt.",
+          "example_zh": "議會險些否決了預算案。",
+          "is_review": false
+        },
+        {
+          "infinitive": "sanieren",
+          "forms": "saniert · sanierte · hat saniert",
+          "zh": "翻修、整修",
+          "example_de": "Das alte Schulgebäude muss dringend saniert werden.",
+          "example_zh": "這棟老舊的校舍迫切需要翻修。",
+          "is_review": false
+        },
+        {
+          "infinitive": "stagnieren",
+          "forms": "stagniert · stagnierte · ist stagniert",
+          "zh": "停滯",
+          "example_de": "Die Mitgliederzahlen in dem Verein stagnieren seit Monaten.",
+          "example_zh": "該協會的會員人數已經停滯好幾個月了。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "defizitär",
+          "forms": "defizitärer · am defizitärsten",
+          "zh": "赤字的、虧損的",
+          "example_de": "Viele öffentliche Verkehrsmittel arbeiten defizitär.",
+          "example_zh": "許多大眾運輸工具營運都處於虧損狀態。",
+          "is_review": false
+        },
+        {
+          "word": "obligatorisch",
+          "forms": "obligatorischer · am obligatorischsten",
+          "zh": "強制性的、義務的",
+          "example_de": "In der Schweiz ist der Schwimmunterricht in der Schule obligatorisch.",
+          "example_zh": "在瑞士，學校的游泳課程是強制性的。",
+          "is_review": false
+        },
+        {
+          "word": "finanziell",
+          "forms": "finanzieller · am finanziellsten",
+          "zh": "財務上的、金錢上的",
+          "example_de": "Das Projekt bietet eine große finanzielle Entlastung für die Stadt.",
+          "example_zh": "這個專案為城市提供了龐大的財務減輕。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Nicht jede Gemeinde kann sich Millionen für ein Hallenbad leisten.",
+          "zh": "並非每個行政區都能負擔得起興建室內游泳池所需的數百萬資金。"
+        },
+        {
+          "de": "Wenn Gemeinden sparen müssen, diskutiert man schnell die Ausgaben für Freizeit, Sport und Kultur.",
+          "zh": "當行政區必須撙節開支時，人們很快就會討論休閒、運動與文化的開銷。"
+        },
+        {
+          "de": "Hallenbäder sind eigentlich immer defizitär.",
+          "zh": "室內游泳池實際上總是處於虧損狀態。"
+        },
+        {
+          "de": "Nach der Einführung 2022 seien auswärtige Gäste trotz der höheren Eintrittspreise nicht ferngeblieben.",
+          "zh": "據指出，自 2022 年實施以來，外地訪客儘管票價較高，卻並未因此卻步。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "ins Visier geraten",
+          "zh": "成為目標、受到關注",
+          "example_de": "Wegen der hohen Kosten gerät das Kulturprogramm schnell ins Visier der Kritiker.",
+          "example_zh": "由於高昂的成本，這項文化計畫很快就成了批評者的目標。",
+          "is_review": false
+        },
+        {
+          "de": "einen Vorschlag im Raum stehen",
+          "zh": "存在一項提議、懸而未決的提案",
+          "example_de": "Für die Neugestaltung des Platzes steht ein neuer Vorschlag im Raum.",
+          "example_zh": "關於廣場的重新規劃，目前有一項新的提議正在討論中。",
+          "is_review": false
+        },
+        {
+          "de": "Kosten tragen",
+          "zh": "負擔費用",
+          "example_de": "Die beteiligten Firmen müssen die Kosten für die Reparatur tragen.",
+          "example_zh": "參與的公司必須負擔維修費用。",
+          "is_review": false
+        }
+      ]
+    },
+    {
+      "id": "srf-2027-01-02-02",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/wolfsabschuesse-schiesst-die-schweiz-zu-viele-woelfe-ab",
+      "title_de": "Wolfsabschüsse – Schiesst die Schweiz zu viele Wölfe ab?",
+      "title_zh": "撲殺狼隻——瑞士撲殺了太多狼嗎？",
+      "summary_de": "Die Schweiz schiesst derzeit verhältnismässig viele Wölfe ab, was bei Naturschützern und Experten auf heftige Kritik stösst. Während Umweltschützer argumentieren, dass diese hohen Abschusszahlen den Fortbestand der Population auf lange Sicht gefährden, verteidigt das Bundesamt für Umwelt (Bafu) die aktuelle Praxis.",
+      "summary_zh": "瑞士目前撲殺了相當數量的高比例狼隻，引發保育人士與專家的強烈批評。環球保育人士主張，如此高的撲殺數量長期而言將危及族群的存續，不過瑞士聯邦環境局則為目前的做法進行辯護。",
+      "key_points": [
+        {
+          "de": "Die Schweiz schiesst im Vergleich zu europäischen Richtwerten zu viele Wölfe ab.",
+          "zh": "與歐洲的參考標準相比，瑞士撲殺了太多的狼。"
+        },
+        {
+          "de": "Experten warnen vor einer Gefährdung des gesamten Wolfsbestandes auf lange Sicht.",
+          "zh": "專家警告長遠來看將對整體狼群數量造成危害。"
+        },
+        {
+          "de": "Das Bundesamt für Umwelt widerspricht der Kritik und betont die Bedeutung der Zuwanderung.",
+          "zh": "聯邦環境局反駁了這項批評，並強調了境外遷入的重要性。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "der",
+          "word": "Abschuss",
+          "plural": "Abschüsse",
+          "zh": "撲殺、擊落",
+          "example_de": "Die hohen Abschüsse von Wölfen werden in der Politik kontrovers diskutiert.",
+          "example_zh": "狼隻的高撲殺量在政壇中引發了爭議性的討論。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Population",
+          "plural": "Populationen",
+          "zh": "物種族群、群體",
+          "example_de": "Die lokale Population dieser Tiere hat sich im letzten Jahr stabilisiert.",
+          "example_zh": "這些動物的當地族群在去年已經趨於穩定。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Zuwanderung",
+          "plural": "Zuwanderungen",
+          "zh": "移入、遷入",
+          "example_de": "Die Zuwanderung von Fachkräften ist wichtig für die wirtschaftliche Entwicklung.",
+          "example_zh": "專業人才的移入對經濟發展非常重要。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Massnahme",
+          "plural": "Massnahmen",
+          "zh": "措施、辦法",
+          "example_de": "Die Regierung hat neue Massnahmen zur Bekämpfung der Teuerung beschlossen.",
+          "example_zh": "政府已經通過了對抗通膨的新措施。",
+          "is_review": false
+        },
+        {
+          "article": "das",
+          "word": "Jagdgesetz",
+          "plural": "Jagdgesetze",
+          "zh": "狩獵法",
+          "example_de": "Das Parlament stimmt heute über eine wichtige Änderung des Jagdgesetzes ab.",
+          "example_zh": "議會今天將對狩獵法的一項重要修正案進行表決。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "verkraften",
+          "forms": "verkraftet · verkraftete · hat verkraftet",
+          "zh": "承受、負荷",
+          "example_de": "Unser Team kann diesen zusätzlichen Arbeitsaufwand kaum noch verkraften.",
+          "example_zh": "我們團隊幾乎無法再承受這額外的工作負擔了。",
+          "is_review": false
+        },
+        {
+          "infinitive": "widersprechen",
+          "forms": "widerspricht · widersprach · hat widersprochen",
+          "zh": "反駁、持相反意見",
+          "example_de": "Ich muss dieser Aussage aus eigener Erfahrung vehement widersprechen.",
+          "example_zh": "根據我的親身經驗，我必須強烈反駁這項說法。",
+          "is_review": false
+        },
+        {
+          "infinitive": "sich wehren",
+          "forms": "wehrt sich · wehrte sich · hat sich gewehrt",
+          "zh": "抵抗、反抗、維權",
+          "example_de": "Die Anwohner wehren sich erfolgreich gegen den Bau der neuen Fabrik.",
+          "example_zh": "當地居民成功抵制新工廠的建設。",
+          "is_review": false
+        },
+        {
+          "infinitive": "orientieren",
+          "forms": "orientiert · orientierte · hat orientiert",
+          "zh": "以……為導向、使適應",
+          "example_de": "Unternehmen sollten sich stark an den Wünschen der Kunden orientieren.",
+          "example_zh": "企業應該高度以客戶的需求為導向。",
+          "is_review": false
+        },
+        {
+          "infinitive": "gefährden",
+          "forms": "gefährdet · gefährdete · hat gefährdet",
+          "zh": "危害、危及",
+          "example_de": "Solche unvorsichtigen Handlungen können den Erfolg des gesamten Projekts gefährden.",
+          "example_zh": "這種不小心的小動作可能會危及整個專案的成功。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "mutmasslich",
+          "forms": "mutmasslicher · am mutmasslichsten",
+          "zh": "假定的、推測的",
+          "example_de": "Die Polizei hat den mutmasslichen Täter noch am selben Abend festgenommen.",
+          "example_zh": "警方在當天晚上就逮捕了涉案嫌疑人。",
+          "is_review": false
+        },
+        {
+          "word": "wiederholt",
+          "forms": "",
+          "zh": "反覆的、多次的",
+          "example_de": "Wegen wiederholter technischer Probleme fiel das System gestern komplett aus.",
+          "example_zh": "由於反覆出現技術問題，該系統昨天完全當機。",
+          "is_review": false
+        },
+        {
+          "word": "wesentlich",
+          "forms": "wesentlicher · am wesentlichsten",
+          "zh": "顯著的、至關重要的",
+          "example_de": "Die neue Software ist wesentlich schneller als die vorherige Version.",
+          "example_zh": "這套新軟體比之前的版本顯著更快。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Wäre die Schweiz eine Insel, könnte der Wolf erneut aussterben.",
+          "zh": "假使瑞士是一座島嶼，狼隻可能會再次面臨絕種。"
+        },
+        {
+          "de": "Die Schweiz ist mit ihren Abschusszahlen nicht alleine in Europa.",
+          "zh": "就撲殺數量而言，瑞士在歐洲並非特例。"
+        },
+        {
+          "de": "Naturschutz- und Umweltverbände wehren sich gegen diese Revision.",
+          "zh": "自然保育與環境保護團體正極力反對這項修法。"
+        },
+        {
+          "de": "Im Grundsatz gilt: Die Regulierung darf den Wolf in der Schweiz nicht gefährden.",
+          "zh": "基本原則是：獵捕管理絕對不能危及狼隻在瑞士的生存。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "auf lange Sicht",
+          "zh": "從長遠來看",
+          "example_de": "Diese Investition wird sich auf lange Sicht definitiv für uns lohnen.",
+          "example_zh": "這筆投資長遠來看對我們絕對是划算的。",
+          "is_review": false
+        },
+        {
+          "de": "Massnahmen ergreifen",
+          "zh": "採取措施",
+          "example_de": "Die Firma muss sofort Massnahmen ergreifen, um die Kosten zu senken.",
+          "example_zh": "公司必須立刻採取措施以降低成本。",
+          "is_review": false
+        }
+      ]
+    },
+    {
+      "id": "srf-2027-01-02-03",
+      "category": "Schweiz",
+      "source_url": "https://www.srf.ch/news/schweiz/phosphor-und-kaum-sauerstoff-der-zugersee-soll-belueftet-werden-die-umsetzung-stockt",
+      "title_de": "Phosphor und kaum Sauerstoff – Der Zugersee soll belüftet werden – die Umsetzung stockt",
+      "title_zh": "磷含量高且幾乎缺乏氧氣：楚格湖計畫進行人工曝氣，但執行進度陷入停滯",
+      "summary_de": "Dem Zugersee geht es ökologisch schlecht, da sich in der Tiefe Phosphor ansammelt und Sauerstoff fehlt. Eine künstliche Seebelüftung soll die Wasserqualität verbessern, doch die Umsetzung stockt wegen politischer und finanzieller Differenzen zwischen den beteiligten Kantonen sowie alternativen Vorschlägen aus der Bevölkerung.",
+      "summary_zh": "楚格湖的生態情況惡化，深層水域累積了磷且嚴重缺氧。雖然計畫透過人工湖泊曝氣來改善水質，但由於參與各州之間的政治與財務分歧，以及來自民間的替代方案，導致執行進度停滯不前。",
+      "key_points": [
+        {
+          "de": "Im tiefen Wasser des Zugersees sammelt sich Phosphor an und es fehlt an Sauerstoff.",
+          "zh": "楚格湖的深層水域累積了磷，且缺乏氧氣。"
+        },
+        {
+          "de": "Eine künstliche Seebelüftung soll Abhilfe schaffen, aber die Kostenverteilung ist umstritten.",
+          "zh": "人工湖泊曝氣本應解決問題，但經費分攤引發爭議。"
+        },
+        {
+          "de": "Verschiedene politische Initiativen und Parteien bremsen die geplante Umsetzung aus.",
+          "zh": "不同的政治提案與政黨阻礙了既定計畫的執行。"
+        }
+      ],
+      "nouns": [
+        {
+          "article": "der",
+          "word": "Sauerstoff",
+          "plural": "-",
+          "zh": "氧氣",
+          "example_de": "Ohne ausreichenden Sauerstoff können Fische im See nicht überleben.",
+          "example_zh": "若沒有充足的氧氣，湖裡的魚類將無法生存。",
+          "is_review": false
+        },
+        {
+          "article": "der",
+          "word": "Phosphor",
+          "plural": "-",
+          "zh": "磷",
+          "example_de": "Der hohe Gehalt an Phosphor gefährdet das empfindliche Ökosystem.",
+          "example_zh": "過高的磷含量危害了脆弱的生態系統。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Umsetzung",
+          "plural": "Umsetzungen",
+          "zh": "實施、執行",
+          "example_de": "Die praktische Umsetzung dieses Projekts erfordert viel Zeit und Geld.",
+          "example_zh": "這個專案的實際執行需要許多時間與資金。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Wasserqualität",
+          "plural": "Wasserqualitäten",
+          "zh": "水質",
+          "example_de": "Durch strenge Umweltauflagen hat sich die Wasserqualität deutlich verbessert.",
+          "example_zh": "透過嚴格的環保規定，水質已經顯著改善。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Landwirtschaft",
+          "plural": "Landwirtschaften",
+          "zh": "農業",
+          "example_de": "Viele Nährstoffe in den Gewässern stammen direkt aus der Landwirtschaft.",
+          "example_zh": "水體中的許多營養鹽直接源自於農業。",
+          "is_review": false
+        },
+        {
+          "article": "die",
+          "word": "Biodiversität",
+          "plural": "-",
+          "zh": "生物多樣性",
+          "example_de": "Der Schutz der Biodiversität ist für unsere Zukunft von großer Bedeutung.",
+          "example_zh": "保護生物多樣性對我們的未來至關重要。",
+          "is_review": false
+        }
+      ],
+      "verbs": [
+        {
+          "infinitive": "stocken",
+          "forms": "stockt · stockte · hat gestockt",
+          "zh": "停滯、進展不順",
+          "example_de": "Wegen finanzieller Probleme stocken die Bauarbeiten am neuen Bahnhof.",
+          "example_zh": "由於財務問題，新車站的施工工程陷入停滯。",
+          "is_review": false
+        },
+        {
+          "infinitive": "belüften",
+          "forms": "belüftet · belüftete · hat belüftet",
+          "zh": "通風、曝氣",
+          "example_de": "Moderne Büros müssen regelmäßig belüftet werden, um das Klima zu verbessern.",
+          "example_zh": "現代辦公室必須定期通風，以改善室內空氣品質。",
+          "is_review": false
+        },
+        {
+          "infinitive": "anreichern",
+          "forms": "reichert an · reicherte an · hat angereichert",
+          "zh": "使富含、積聚",
+          "example_de": "Pflanzen reichern Nährstoffe aus dem Boden an.",
+          "example_zh": "植物會從土壤中吸收並積聚營養分。",
+          "is_review": false
+        },
+        {
+          "infinitive": "ausbremsen",
+          "forms": "bremst aus · bremste aus · hat ausgebremst",
+          "zh": "阻礙、減緩進度",
+          "example_de": "Unvorhergesehene Kosten können das gesamte Projekt ausbremsen.",
+          "example_zh": "預料之外的成本可能會拖慢整個專案的進度。",
+          "is_review": false
+        },
+        {
+          "infinitive": "untersagen",
+          "forms": "untersagt · untersagte · hat untersagt",
+          "zh": "禁止",
+          "example_de": "Die Stadt hat das Betreten des beschädigten Gebäudes streng untersagt.",
+          "example_zh": "市政府已嚴格禁止進入受損的建築物。",
+          "is_review": false
+        }
+      ],
+      "adjectives": [
+        {
+          "word": "künstlich",
+          "forms": "künstlicher · am künstlichsten",
+          "zh": "人工的、合成的",
+          "example_de": "Dieser See wird durch eine technische Anlage künstlich mit Sauerstoff versorgt.",
+          "example_zh": "這個湖泊是透過技術設備來人工補充氧氣的。",
+          "is_review": false
+        },
+        {
+          "word": "federführend",
+          "forms": "federführender · am federführendsten",
+          "zh": "主導的、負責主要的",
+          "example_de": "Unser Ministerium ist bei dieser Reform federführend.",
+          "example_zh": "我們部會在此次改革中扮演主導角色。",
+          "is_review": false
+        },
+        {
+          "word": "umstritten",
+          "forms": "umstrittener · am umstrittensten",
+          "zh": "有爭議的",
+          "example_de": "Die geplante Steuererhöhung bleibt in der Bevölkerung sehr umstritten.",
+          "example_zh": "計畫中的加稅措施在民間依然充滿爭議。",
+          "is_review": false
+        }
+      ],
+      "article_sentences": [
+        {
+          "de": "Als Erster der grossen Schweizer Seen soll der Zugersee künstlich belüftet werden.",
+          "zh": "楚格湖將成為瑞士大湖中第一個進行人工曝氣的湖泊。"
+        },
+        {
+          "de": "Der Kanton Zug will vorwärts machen mit der Belüftung, wird aber von verschiedenen Seiten ausgebremst.",
+          "zh": "楚格湖希望推進曝氣計畫，但卻遭到各方阻撓。"
+        },
+        {
+          "de": "Die schlechte Wasserqualität im See bedroht die Fische und die gesamte Biodiversität.",
+          "zh": "湖中惡化的水質威脅到了魚類以及整體的生物多樣性。"
+        }
+      ],
+      "chunks": [
+        {
+          "de": "Abhilfe schaffen",
+          "zh": "謀求對策、補救、改善狀況",
+          "example_de": "Die Regierung muss schnell handeln, um gegen den Wohnungsmangel Abhilfe zu schaffen.",
+          "example_zh": "政府必須迅速採取行動，以改善住宅短缺的問題。",
+          "is_review": false
+        },
+        {
+          "de": "infrage stellen",
+          "zh": "對...表示質疑、對...打問號",
+          "example_de": "Wir sollten diesen alten Vertrag noch einmal grundsätzlich infrage stellen.",
+          "example_zh": "我們應該再次全面質疑這份舊合約的合理性。",
+          "is_review": false
+        }
+      ]
+    }
+  ]
+}
